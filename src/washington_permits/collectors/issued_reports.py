@@ -116,7 +116,8 @@ def collect_reports(collector, session, today: date) -> CollectionResult:
         reader = PdfReader(BytesIO(pdf))
         if not 1 <= len(reader.pages) <= collector.max_pages:
             raise ValueError('issued-permit report page count outside verified limits')
-        pages = [page.extract_text() or '' for page in reader.pages]
+        extract_pages = getattr(collector, 'extract_pages', None)
+        pages = extract_pages(reader.pages) if extract_pages else [page.extract_text() or '' for page in reader.pages]
         rows, dates, unmatched = collector.parse(pages, report, hashlib.sha256(pdf).hexdigest())
         observed.update(dates)
         skipped += unmatched

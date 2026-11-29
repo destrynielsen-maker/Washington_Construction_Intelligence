@@ -10,7 +10,9 @@ def _write(title: str, site: str, permits: list[Permit], out: Path) -> None:
     ET.SubElement(channel,"title").text=title
     ET.SubElement(channel,"link").text=site
     ET.SubElement(channel,"description").text="Washington new-construction permit intelligence"
-    for p in sorted(permits,key=lambda x:(x.issued_date or "",x.score),reverse=True)[:250]:
+    # Match the persisted permit order for ties so an upstream failure cannot reorder equal leads.
+    ranked = sorted(permits, key=lambda p: (p.issued_date or "", p.score, p.jurisdiction, p.permit_number), reverse=True)
+    for p in ranked[:250]:
         item=ET.SubElement(channel,"item")
         ET.SubElement(item,"guid",{"isPermaLink":"false"}).text=p.key
         ET.SubElement(item,"title").text=f"[{p.jurisdiction}] {p.project_name or p.address or p.permit_number}"
