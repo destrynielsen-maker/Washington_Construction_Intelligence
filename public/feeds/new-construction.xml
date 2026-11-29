@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|pasco|b26-1329</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1329
+Issued: 2026-11-25
+Address: 6514 OCTAVE ST
+Contractor: AM CONSTRUCTION LLC
+Valuation: 283665.88
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pasco|b26-1325</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1325
+Issued: 2026-11-25
+Address: 1012 ROAD 64
+Contractor: AM CONSTRUCTION LLC
+Valuation: 343212.06
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|6814631-cn</guid>
       <title>[Seattle] Establish use as and construct 5 unit townhouse building  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6814631-CN</link>
@@ -719,6 +747,20 @@ Units: 5</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|okanogan county|26-0351</guid>
+      <title>[Okanogan County] New single-family dwelling</title>
+      <link>https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-0351
+Issued: 2026-11-06
+Address: Parcel 3326180045 · Okanogan
+Contractor: 
+Valuation: 565904.0
+Units: </description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7147492-cn</guid>
       <title>[Seattle] Construct new northwest one-family dwelling (Bldg 6)  per plan. (Establish use as housing for six detached dwelling units  per land use code. Construct 6 new one-family dwellings  per plan. Review and processing for 6 records under 7136280-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7147492-CN</link>
@@ -912,6 +954,20 @@ Address: 6753 12TH AVE SW
 Contractor: 
 Valuation: 475451.0
 Units: 2</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|okanogan county|26-0321</guid>
+      <title>[Okanogan County] New single-family dwelling</title>
+      <link>https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-0321
+Issued: 2026-11-04
+Address: Parcel 3023090002 · Methow
+Contractor: 
+Valuation: 290057.0
+Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1489,6 +1545,20 @@ Units: 2</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0094</guid>
+      <title>[Benton County] 3 BED, 2.5 BATH SINGLE STORY HOME</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0094
+Issued: 2026-10-26
+Address: 21518 S 2021 PR, KENNEWICK, WA 99337
+Contractor: CLIFF THORN CONSTRUCTION
+Valuation: 289000.0
+Units: 1</description>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7150993-cn</guid>
       <title>[Seattle] Construct new one-family dwelling (Unit 4)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150993-CN</link>
@@ -1643,6 +1713,20 @@ Units: 2</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0054</guid>
+      <title>[Benton County] SINGLE FAMILY DWELLING</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0054
+Issued: 2026-10-22
+Address: 8114 E HARVEST RIDGE LP, KENNEWICK, WA 99338
+Contractor: STELLAR HOMES LLC
+Valuation: 377000.0
+Units: 1</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7117580-cn</guid>
       <title>[Seattle] Construct east townhouse (Establish use as principal attached dwelling units  per land use code.  Construct (2) townhouses &amp; (1) two-family dwelling  per plan.  Review &amp; process for (3) records under 7117580-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7117580-CN</link>
@@ -1723,6 +1807,20 @@ Issued: 2026-10-19
 Address: 401 W DRAVUS ST
 Contractor: 
 Valuation: 291128.0
+Units: 1</description>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0026</guid>
+      <title>[Benton County] SINGLE FAMILY DWELLING</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0026
+Issued: 2026-10-19
+Address: 28231 W KELLY RD, BENTON CITY, WA 99320
+Contractor: MARKEL DEVELOPMENTS LLC
+Valuation: 287000.0
 Units: 1</description>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1934,6 +2032,20 @@ Address: 3602 38TH AVE W
 Contractor: 
 Valuation: 973463.0
 Units: 2</description>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0073</guid>
+      <title>[Benton County] STICK FRAME SFD</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDR-2026-0073
+Issued: 2026-10-14
+Address: 6129 S 1366 PR, PROSSER, WA 99350
+Contractor: 
+Valuation: 300000.0
+Units: 1</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2255,6 +2367,20 @@ Issued: 2026-10-07
 Address: 12017 10TH AVE NW
 Contractor: 
 Valuation: 781487.0
+Units: 1</description>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0099</guid>
+      <title>[Benton County] ONE STORY SINGLE FAMILY DWELLING</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0099
+Issued: 2026-10-07
+Address: 6506 W 825 PR, PROSSER, WA 99350
+Contractor: TIMELESS HOMES LLC
+Valuation: 329000.0
 Units: 1</description>
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2595,6 +2721,34 @@ Units: 2</description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0070</guid>
+      <title>[Benton County] CONSTRUCT A NEW 3533 SQFT SFR</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0070
+Issued: 2026-09-30
+Address: 7412 S HAYSTACK ST, KENNEWICK, WA 99338
+Contractor: BRANSON ROBERT HOMES
+Valuation: 480000.0
+Units: 1</description>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|bldr-2026-0062</guid>
+      <title>[Benton County] NEW SFD CONSTRUCTION</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-0062
+Issued: 2026-09-30
+Address: 6644 E 2ND ST, BENTON CITY, WA 99320
+Contractor: DISTINGUISHED HOMES
+Valuation: 294000.0
+Units: 1</description>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7136612-cn</guid>
       <title>[Seattle] Allow a detached housing unit maintaining an existing detached unit (no work) per the land use code. Construct a one-family dwelling  per plans</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136612-CN</link>
@@ -2872,6 +3026,34 @@ Address: 3105 S FERDINAND ST
 Contractor: 
 Valuation: 759816.0
 Units: 3</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|39876</guid>
+      <title>[Benton County] 6 BED 5.5 BATH 4550 SQFT W/ATTACHED GARAGE</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 39876
+Issued: 2026-09-22
+Address: 101125 COUNTRY WIND PR SE, KENNEWICK, WA 99338
+Contractor: URBAN STREET HOMES
+Valuation: 662000.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|benton county|40166</guid>
+      <title>[Benton County] 5 BEDS 2.5 BATHS 3000 SQFT W/ATTACHED GARAGE</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 40166
+Issued: 2026-09-22
+Address: 115508 SW DAVIS RD, PROSSER, WA 99350
+Contractor: 
+Valuation: 517000.0
+Units: 1</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3225,6 +3407,20 @@ Units: </description>
       <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|benton county|40029</guid>
+      <title>[Benton County] 4 BEDS 4.5 BATHS 4344 SQFT W/ATTACHED GARAGE</title>
+      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 40029
+Issued: 2026-09-11
+Address: 7423 S HAYSTACK ST, KENNEWICK, WA 99338
+Contractor: 
+Valuation: 587000.0
+Units: 1</description>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7135184-cn</guid>
       <title>[Seattle] Construct NORTH one-family dwelling  per plan. [Allow housing for new detached dwelling units  per land use code. Construct one-family dwellings  per plan. Shoring included. Existing one-family dwelling to remain. Review and processing for (2) construction records under 7086167-CN.]</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7135184-CN</link>
@@ -3307,202 +3503,6 @@ Contractor:
 Valuation: 1036765.0
 Units: 1</description>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7123731-cn</guid>
-      <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing two-unit dwelling to remain. Construct as two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7123731-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7123731-CN
-Issued: 2026-09-09
-Address: 6023 A 48TH AVE SW
-Contractor: 
-Valuation: 535652.0
-Units: 2</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7102926-cn</guid>
-      <title>[Seattle] Establish use as rowhouse  per land use code.  Construct as two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7102926-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7102926-CN
-Issued: 2026-09-09
-Address: 6340 4TH AVE NE
-Contractor: 
-Valuation: 829722.0
-Units: 2</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7103938-cn</guid>
-      <title>[Seattle] Construct east two-family dwelling (Establish use as duplex  per land use code. Construct (2) two-family dwellings  per plan. Review &amp; process for (2) records under 7068094-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7103938-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7103938-CN
-Issued: 2026-09-09
-Address: 4740 7TH AVE NE
-Contractor: 
-Valuation: 495013.0
-Units: 2</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|6700444-cn</guid>
-      <title>[Seattle] Construct east new one-family dwelling  per plan. (Establish use as single-family dwelling unit with a detached accessory dwelling unit  per land use code.  Construct two new one-family dwellings  per plan.  Review and processing for two records under 6700444-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6700444-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 6700444-CN
-Issued: 2026-09-09
-Address: 4727 23RD AVE SW
-Contractor: 
-Valuation: 532690.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7149680-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct as one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7149680-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7149680-CN
-Issued: 2026-09-09
-Address: 7926 13TH AVE SW
-Contractor: 
-Valuation: 265582.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7140240-cn</guid>
-      <title>[Seattle] Construct a one family dwelling  per plan. (Allow (2) new detached dwelling units  per the land use code. Construct (2) one-family dwellings and alterations to an existing one-family dwelling  per plan. Review and processing for three records under 7106793-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7140240-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7140240-CN
-Issued: 2026-09-09
-Address: 2813 SW ELMGROVE ST
-Contractor: 
-Valuation: 261903.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7126176-cn</guid>
-      <title>[Seattle] Construct new one family dwelling (House C)  per plan.  (Construct three new detached housing units  per Land Use Code.  Construct (3) new one family dwellings.  Review &amp; processing for 3 records under 7038619-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7126176-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7126176-CN
-Issued: 2026-09-09
-Address: 2522 28TH AVE W
-Contractor: 
-Valuation: 422607.0
-Units: </description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7126173-cn</guid>
-      <title>[Seattle] Construct new one family dwelling (House B)  per plan.  (Construct three new detached housing units  per Land Use Code.  Construct (3) new one family dwellings.  Review &amp; processing for 3 records under 7038619-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7126173-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7126173-CN
-Issued: 2026-09-09
-Address: 2520 28TH AVE W
-Contractor: 
-Valuation: 415823.0
-Units: </description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7119819-cn</guid>
-      <title>[Seattle] Construct new East one family dwelling (unit 3)  per plan.   (Establish use as single family residence with accessory dwelling units per land use code.  Construct 3 one family dwellings  per plan.  Review and processing for 3 records under 7102931-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7119819-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7119819-CN
-Issued: 2026-09-09
-Address: 5946 C 47TH AVE SW
-Contractor: 
-Valuation: 292457.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7119817-cn</guid>
-      <title>[Seattle] Construct new middle one family dwelling (unit 2)  per plan.   (Establish use as single family residence with accessory dwelling units per land use code.  Construct 3 one family dwellings  per plan.  Review and processing for 3 records under 7102931-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7119817-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7119817-CN
-Issued: 2026-09-09
-Address: 5946 B 47TH AVE SW
-Contractor: 
-Valuation: 292457.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7111168-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7111168-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7111168-CN
-Issued: 2026-09-09
-Address: 3310 S OTHELLO ST
-Contractor: 
-Valuation: 223237.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7106793-cn</guid>
-      <title>[Seattle] Construct a one family dwelling  per plan. (Allow (2) new detached dwelling units  per the land use code. Construct (2) one-family dwellings and alterations to an existing one-family dwelling  per plan. Review and processing for three records under 7106793-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7106793-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7106793-CN
-Issued: 2026-09-09
-Address: 2815 SW ELMGROVE ST
-Contractor: 
-Valuation: 240128.0
-Units: 1</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7038619-cn</guid>
-      <title>[Seattle] Construct new one family dwelling (House A)  per plan.  (Construct three new detached housing units  per Land Use Code.  Construct (3) new one family dwellings.  Review &amp; processing for 3 records under 7038619-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7038619-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7038619-CN
-Issued: 2026-09-09
-Address: 2518 28TH AVE W
-Contractor: 
-Valuation: 396630.0
-Units: 3</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121530-cn</guid>
-      <title>[Seattle] Construct NORTH two-family dwelling (Building B)  per plan. (Establish use as single-family residence and townhouse  per land use code. Construct (2) two-family dwellings  per plan. Review and processing for (2) records under 7098138-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121530-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7121530-CN
-Issued: 2026-09-08
-Address: 734 A N 98TH ST
-Contractor: 
-Valuation: 617487.0
-Units: </description>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

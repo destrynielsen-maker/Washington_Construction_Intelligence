@@ -1643,6 +1643,20 @@ Units: 2</description>
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|kittitas county|bp-26-00337</guid>
+      <title>[Kittitas County] New commercial building</title>
+      <link>https://www.co.kittitas.wa.us/uploads/cds/building/permit-reports/2026//20260901.pdf#page=1</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: BP-26-00337
+Issued: 2026-09-01
+Address: 344 LAKE EASTON STATE PARK RD
+Contractor: BELSAAS &amp; SMITH CONST INC
+Valuation: 461157.55
+Units: </description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7025065-cn</guid>
       <title>[Seattle] Construct east multi-family live/work structure and occupy  per plans.  (Establish use as multi-family live/work  per Land Use Code.  Construct same and occupy per plans.  Reviews and processing for two -CN's under 6641818)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7025065-CN</link>
@@ -3489,20 +3503,6 @@ Contractor:
 Valuation: 55514.0
 Units: </description>
       <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7104413-cn</guid>
-      <title>[Seattle] Establish use as two attached dwelling units  per Land Use Code. Construct new two family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7104413-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7104413-CN
-Issued: 2026-06-16
-Address: 506 20TH AVE
-Contractor: 
-Valuation: 512878.0
-Units: 2</description>
-      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

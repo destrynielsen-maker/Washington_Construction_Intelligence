@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:56:56+00:00",
+  "generated_at": "2026-11-29T06:14:15+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -26,6 +26,18 @@
       "top_score": 50
     },
     {
+      "contractor": "SIGNATURE HOMES & DESIGN LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 812000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "Hayden homes",
       "permits_90d": 2,
       "single_family": 2,
@@ -36,6 +48,42 @@
         "Kennewick"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "AM CONSTRUCTION LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 626877.94,
+      "jurisdictions": [
+        "Pasco"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "MARKEL DEVELOPMENTS LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 574000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "URBAN STREET HOMES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 662000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "D Hill Construction",
@@ -50,6 +98,66 @@
       "top_score": 50
     },
     {
+      "contractor": "TRINITY HOMES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 490000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "BRANSON ROBERT HOMES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 480000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "BELSAAS & SMITH CONST INC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 461157.55,
+      "jurisdictions": [
+        "Kittitas County"
+      ],
+      "top_score": 38
+    },
+    {
+      "contractor": "STELLAR HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 377000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "TIMELESS HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 329000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "PRO MADE HOMES LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -58,6 +166,42 @@
       "combined_valuation": 302371.58,
       "jurisdictions": [
         "Kennewick"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "DISTINGUISHED HOMES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 294000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "CLIFF THORN CONSTRUCTION",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 289000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "UPWEST HOMES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 254000.0,
+      "jurisdictions": [
+        "Benton County"
       ],
       "top_score": 20
     }
