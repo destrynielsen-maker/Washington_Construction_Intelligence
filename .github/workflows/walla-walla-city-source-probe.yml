@@ -1,0 +1,124 @@
+name: Walla Walla city permit source probe
+
+on:
+  push:
+    branches: [diagnostic/walla-walla-city-reports]
+    paths: ['.github/workflows/walla-walla-city-source-probe.yml']
+
+permissions: {}
+
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check official city archive and two newest issued reports
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from calendar import month_name
+          from collections import defaultdict
+          from hashlib import sha256
+          from html.parser import HTMLParser
+          from json import dumps
+          from re import fullmatch
+          from time import sleep
+          from urllib.error import HTTPError
+          from urllib.parse import urljoin, urlsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+          from urllib.robotparser import RobotFileParser
+
+          host = 'https://www.wallawallawa.gov'
+          index = (host + '/services/advanced-components/custom-pages/custom-documents-images-calendar'
+                   '/-sortn-EDate/-folder-31/-toggle-next7days/-sortd-desc')
+          agent = 'WashingtonConstructionIntelligence/0.1 (public permit reports)'
+
+          class DirectOnly(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          opener = build_opener(DirectOnly)
+
+          def request(label, url, limit):
+              try:
+                  with opener.open(Request(url, headers={'User-Agent': agent}), timeout=18) as response:
+                      body = response.read(limit + 1)
+                      if len(body) > limit:
+                          raise ValueError('official response exceeds probe size bound')
+                      media_type = response.headers.get_content_type()
+                      print(dumps({'check': label, 'http': response.status, 'bytes': len(body),
+                                   'content_type': media_type, 'pdf': body.startswith(b'%PDF-')}), flush=True)
+                      return response.status, body
+              except HTTPError as exc:
+                  print(dumps({'check': label, 'http': exc.code}), flush=True)
+                  return exc.code, b''
+
+          class ReportLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.href = None
+                  self.parts = []
+                  self.reports = defaultdict(set)
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      self.href = dict(attrs).get('href')
+                      self.parts = []
+
+              def handle_data(self, data):
+                  if self.href:
+                      self.parts.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag != 'a' or not self.href:
+                      return
+                  label = ' '.join(''.join(self.parts).split())
+                  target = urlsplit(urljoin(index, self.href))
+                  self.href = None
+                  match = fullmatch(r'([A-Za-z]+) (20\d{2}) Permits Issued', label)
+                  if (match and match[1] in month_name and target.scheme == 'https' and
+                          target.netloc == 'www.wallawallawa.gov' and not (target.query or target.fragment) and
+                          fullmatch(r'/home/showpublisheddocument/\d+/\d+', target.path)):
+                      period = int(match[2]), list(month_name).index(match[1])
+                      self.reports[period].add(target.geturl())
+
+          code, body = request('robots', host + '/robots.txt', 65_536)
+          if code not in (200, 404, 410):
+              raise SystemExit('Hosted crawler policy unavailable. Probe stopped at this response.')
+          policy = RobotFileParser()
+          if code == 200:
+              policy.parse(body.decode('utf-8-sig').splitlines())
+          else:
+              policy.allow_all = True
+
+          delay = policy.crawl_delay(agent) or 0
+          request_rate = policy.request_rate(agent)
+          if request_rate:
+              delay = max(delay, request_rate.seconds / request_rate.requests)
+          if delay > 45:
+              raise SystemExit('Publisher pacing exceeds the probe time budget.')
+
+          def allowed_request(label, url, limit):
+              if not policy.can_fetch(agent, url):
+                  raise SystemExit(f'Hosted publisher crawler policy excludes {label}.')
+              if delay:
+                  sleep(delay)
+              return request(label, url, limit)
+
+          code, body = allowed_request('archive', index, 1_500_000)
+          if code != 200:
+              raise SystemExit('Hosted archive request was blocked or unavailable.')
+          parser = ReportLinks()
+          parser.feed(body.decode('utf-8-sig'))
+          periods = sorted(parser.reports, reverse=True)[:2]
+          if len(periods) != 2 or any(len(parser.reports[period]) != 1 for period in periods):
+              raise SystemExit('Archive did not expose two unambiguous official monthly issued reports.')
+
+          for year, month in periods:
+              (url,) = parser.reports[year, month]
+              period = f'{year}-{month:02d}'
+              code, body = allowed_request(period, url, 24_000_000)
+              if code != 200 or not body.startswith(b'%PDF-'):
+                  raise SystemExit(f'{period} did not return an official native PDF.')
+              print(dumps({'period': period, 'url': url, 'sha256': sha256(body).hexdigest()}), flush=True)
+          PY
