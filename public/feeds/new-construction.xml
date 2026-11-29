@@ -1629,6 +1629,20 @@ Units: 1</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0186</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0186%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: BLD2026-0186
+Issued: 2026-10-23
+Address: 1700 N PEPPER LN, LIBERTY LAKE
+Contractor: 
+Valuation: 1506098
+Units: </description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7088950-cn</guid>
       <title>[Seattle] Establish use as single-family residence per the land use code. Construct a one-family dwelling including paving  site work and maintaining portions of existing foundation  per plans</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7088950-CN</link>
@@ -1961,6 +1975,20 @@ Issued: 2026-10-16
 Address: 7505 8TH AVE NW
 Contractor: 
 Valuation: 268046.0
+Units: 1</description>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0378</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0378%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0378
+Issued: 2026-10-16
+Address: 21010 E AUGUSTA AVE, LIBERTY LAKE
+Contractor: 
+Valuation: 454208.3
 Units: 1</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2553,6 +2581,20 @@ Units: 1</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0344</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0344%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0344
+Issued: 2026-10-06
+Address: 1797 N KRAMER PKWY, LIBERTY LAKE
+Contractor: 
+Valuation: 331176.1
+Units: 1</description>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7148543-cn</guid>
       <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct new one-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148543-CN</link>
@@ -2633,6 +2675,34 @@ Issued: 2026-10-02
 Address: 7934 34TH AVE SW
 Contractor: 
 Valuation: 368912.0
+Units: 1</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0398</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0398%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0398
+Issued: 2026-10-02
+Address: 2567 N RYDAL LN, LIBERTY LAKE
+Contractor: 
+Valuation: 248128.5
+Units: 1</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0350</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0350%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0350
+Issued: 2026-10-02
+Address: 2559 N RYDAL LN, LIBERTY LAKE
+Contractor: 
+Valuation: 248128.5
 Units: 1</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3183,6 +3253,202 @@ Units: </description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0315</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0315%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0315
+Issued: 2026-09-16
+Address: 2585 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 367379.5
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0314</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0314%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0314
+Issued: 2026-09-16
+Address: 2587 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 430381.8
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0313</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0313%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0313
+Issued: 2026-09-16
+Address: 2589 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 367379.5
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0312</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0312%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0312
+Issued: 2026-09-16
+Address: 2591 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 430381.8
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0311</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0311%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0311
+Issued: 2026-09-16
+Address: 2593 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 405980.3
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0310</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0310%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0310
+Issued: 2026-09-16
+Address: 2595 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 367379.5
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0309</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0309%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0309
+Issued: 2026-09-16
+Address: 2597 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 430381.8
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0308</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0308%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0308
+Issued: 2026-09-16
+Address: 2599 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 405980.3
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0305</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0305%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0305
+Issued: 2026-09-16
+Address: 2633 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 405980.3
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0304</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0304%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0304
+Issued: 2026-09-16
+Address: 2635 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 430381.8
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0303</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0303%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0303
+Issued: 2026-09-16
+Address: 2637 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 367379.5
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0302</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0302%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0302
+Issued: 2026-09-16
+Address: 2639 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 405980.3
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0301</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0301%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0301
+Issued: 2026-09-16
+Address: 2641 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 431036.4
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0300</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0300%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0300
+Issued: 2026-09-16
+Address: 2643 N BROADWING LANE, LIBERTY LAKE
+Contractor: 
+Valuation: 353715.5
+Units: 1</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7099169-cn</guid>
       <title>[Seattle] Construct new north two family dwelling  per plan. (Establish use as townhouse/multi-family with existing single family residence to remain per land use code. Construct new two family dwelling and new one family dwelling. Review and processing for 2 records under 7099169-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7099169-CN</link>
@@ -3225,284 +3491,18 @@ Units: 2</description>
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">WA|seattle|7141840-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct one-family dwelling  per plan</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141840-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7141840-CN
-Issued: 2026-09-15
-Address: 9305 38TH AVE NE
-Contractor: 
-Valuation: 315822.0
-Units: 1</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7139664-cn</guid>
-      <title>[Seattle] Construct East one family dwelling (unit 2)  per plan.   (Allow housing for detached dwelling units  per land use code. Existing detached dwelling to remain.  Construct 2 one family dwellings  per plan.  Project includes removal of detached garage.  Review and processing for 2 records under 7121805-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7139664-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7139664-CN
-Issued: 2026-09-15
-Address: 3823 SW 106TH ST
-Contractor: 
-Valuation: 307937.0
-Units: 1</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121805-cn</guid>
-      <title>[Seattle] Construct West one family dwelling (unit 1)  per plan.   (Allow housing for detached dwelling units  per land use code. Existing detached dwelling to remain.  Construct 2 one family dwellings  per plan.  Project includes removal of detached garage.  Review and processing for 2 records under 7121805-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121805-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7121805-CN
-Issued: 2026-09-15
-Address: 3825 SW 106TH ST
-Contractor: 
-Valuation: 307937.0
-Units: 1</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7148541-cn</guid>
-      <title>[Seattle] Establish use as housing for two attached dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148541-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7148541-CN
-Issued: 2026-09-14
-Address: 5306 NE 74TH ST
-Contractor: 
-Valuation: 740746.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138650-cn</guid>
-      <title>[Seattle] Construct new South one family dwelling (DADU)  per plan.  (Establish use as housing for detached dwelling units  per land use code. Existing detached dwelling to remain.  Construct (2) one family dwellings  per plan.   Review and process for 2 records under 7132331-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138650-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7138650-CN
-Issued: 2026-09-14
-Address: 723 B N 97TH ST
-Contractor: 
-Valuation: 302504.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7132331-cn</guid>
-      <title>[Seattle] Construct new north one family dwelling (SFR 2)  per plan.  Establish use as housing for detached dwelling units  per land use code.  Existing detached dwelling to remain.  Construct (2) one family dwellings  per plan.   Review and process for 2 records under 7132331-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7132331-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7132331-CN
-Issued: 2026-09-14
-Address: 723 A N 97TH ST
-Contractor: 
-Valuation: 282764.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128367-cn</guid>
-      <title>[Seattle] Construct SE one-family dwelling  per plan. (Establish use as housing for four (4) detached dwelling units  per land use code. Construct four (4) new one-family dwellings  per plan. Review and processing for four records under 7106889-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128367-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128367-CN
-Issued: 2026-09-14
-Address: 4117 SW ELMGROVE ST
-Contractor: 
-Valuation: 429757.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128366-cn</guid>
-      <title>[Seattle] Construct SW one-family dwelling  per plan. (Establish use as housing for four (4) detached dwelling units  per land use code. Construct four (4) new one-family dwellings  per plan. Review and processing for four records under 7106889-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128366-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128366-CN
-Issued: 2026-09-14
-Address: 4119 SW ELMGROVE ST
-Contractor: 
-Valuation: 442716.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128365-cn</guid>
-      <title>[Seattle] Construct NE one-family dwelling  per plan. (Establish use as housing for four (4) detached dwelling units  per land use code. Construct four (4) new one-family dwellings  per plan. Review and processing for four records under 7106889-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128365-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128365-CN
-Issued: 2026-09-14
-Address: 4115 SW ELMGROVE ST
-Contractor: 
-Valuation: 429757.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7106889-cn</guid>
-      <title>[Seattle] Construct NW one-family dwelling  per plan. (Establish use as housing for four (4) detached dwelling units  per land use code. Construct four (4) new one-family dwellings  per plan. Review and processing for four records under 7106889-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7106889-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7106889-CN
-Issued: 2026-09-14
-Address: 4121 SW ELMGROVE ST
-Contractor: 
-Valuation: 442716.0
-Units: 1</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7120276-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain (no work). Construct new one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7120276-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7120276-CN
-Issued: 2026-09-13
-Address: 10241 65TH AVE S
-Contractor: 
-Valuation: 149777.0
-Units: 1</description>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7123838-cn</guid>
-      <title>[Seattle] Allow housing for (1) detached dwelling  per land use code. Existing detached dwelling to remain. Construct one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7123838-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7123838-CN
-Issued: 2026-09-12
-Address: 3202 SW 97TH ST
-Contractor: 
-Valuation: 203615.0
-Units: 1</description>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7124300-cn</guid>
-      <title>[Seattle] Establish use as housing for single family residence and attached accessory dwelling unit  per land use code. Construct new two-family dwelling on partially existing foundation  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7124300-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7124300-CN
-Issued: 2026-09-11
-Address: 13726 41ST AVE NE
-Contractor: 
-Valuation: 543004.0
-Units: </description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|40029</guid>
-      <title>[Benton County] 4 BEDS 4.5 BATHS 4344 SQFT W/ATTACHED GARAGE</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 40029
-Issued: 2026-09-11
-Address: 7423 S HAYSTACK ST, KENNEWICK, WA 99338
-Contractor: 
-Valuation: 587000.0
-Units: 1</description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7135184-cn</guid>
-      <title>[Seattle] Construct NORTH one-family dwelling  per plan. [Allow housing for new detached dwelling units  per land use code. Construct one-family dwellings  per plan. Shoring included. Existing one-family dwelling to remain. Review and processing for (2) construction records under 7086167-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7135184-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7135184-CN
-Issued: 2026-09-11
-Address: 1738 NE 90TH ST
-Contractor: 
-Valuation: 303050.0
-Units: 1</description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7086167-cn</guid>
-      <title>[Seattle] Construct MIDDLE one-family dwelling  per plan. Shoring included. [Allow housing for new detached dwelling units  per land use code. Construct one-family dwellings  per plan. Shoring included. Existing one-family dwelling to remain. Review and processing for (2) construction records under 7086167-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7086167-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7086167-CN
-Issued: 2026-09-11
-Address: 1736 NE 90TH ST
-Contractor: 
-Valuation: 356789.0
-Units: 1</description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7131129-cn</guid>
-      <title>[Seattle] Establish use as housing for two attached dwelling units  per land use code. Existing detached dwelling to remain. Construct new two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7131129-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7131129-CN
-Issued: 2026-09-10
-Address: 3824 A 35TH AVE W
-Contractor: 
-Valuation: 592110.0
-Units: 2</description>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7115375-cn</guid>
-      <title>[Seattle] Construct EAST two-family dwelling  per plan. [Establish use as townhouse per land use code.. Construct two-family dwellings  per plan. Review and processing for (2) construction records under 7099413-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7115375-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7115375-CN
-Issued: 2026-09-10
-Address: 6710 14TH AVE NW
-Contractor: 
-Valuation: 629266.0
-Units: 2</description>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7068094-cn</guid>
-      <title>[Seattle] Construct west two-family dwelling (Establish use as duplex  per land use code.  Construct (2) two-family dwellings  per plan.  Review &amp; process for (2) records under 7068094-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7068094-CN</link>
-      <description>Category: MULTIFAMILY
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0063</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
 Score: 40
-Permit: 7068094-CN
-Issued: 2026-09-10
-Address: 4742 7TH AVE NE
+Permit: BLD2026-0063
+Issued: 2026-09-15
+Address: 19505 E  BROADWAY AVE, LIBERTY LAKE
 Contractor: 
-Valuation: 495013.0
-Units: 2</description>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7123517-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code.  Construct new one family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7123517-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: 7123517-CN
-Issued: 2026-09-10
-Address: 4220 NE 123RD ST
-Contractor: 
-Valuation: 1036765.0
-Units: 1</description>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+Valuation: 1690127
+Units: </description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -33,6 +33,20 @@ Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0186</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0186%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: BLD2026-0186
+Issued: 2026-10-23
+Address: 1700 N PEPPER LN, LIBERTY LAKE
+Contractor: 
+Valuation: 1506098
+Units: </description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7148933-cn</guid>
       <title>[Seattle] Install minor communication "small cell node" utility pole (Verizon)  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148933-CN</link>
@@ -45,6 +59,20 @@ Contractor:
 Valuation: 70000.0
 Units: </description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0063</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: BLD2026-0063
+Issued: 2026-09-15
+Address: 19505 E  BROADWAY AVE, LIBERTY LAKE
+Contractor: 
+Valuation: 1690127
+Units: </description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|seattle|7024352-cn</guid>

@@ -551,6 +551,20 @@ Units: 2</description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0186</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0186%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: BLD2026-0186
+Issued: 2026-10-23
+Address: 1700 N PEPPER LN, LIBERTY LAKE
+Contractor: 
+Valuation: 1506098
+Units: </description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7138853-cn</guid>
       <title>[Seattle] Establish use as housing for two attached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new two-family dwellings  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138853-CN</link>
@@ -1290,6 +1304,20 @@ Address: 9230 D 21ST AVE SW
 Contractor: 
 Valuation: 453900.0
 Units: 2</description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0063</guid>
+      <title>[Liberty Lake] New commercial building</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: BLD2026-0063
+Issued: 2026-09-15
+Address: 19505 E  BROADWAY AVE, LIBERTY LAKE
+Contractor: 
+Valuation: 1690127
+Units: </description>
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3475,34 +3503,6 @@ Contractor:
 Valuation: 324563.0
 Units: </description>
       <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7082198-cn</guid>
-      <title>[Seattle] Construct west two-family dwelling (Establish use as single-family residence &amp; allow attached accessory dwelling unit (AADU)  convert existing single-family residence to detached accessory dwelling unit (DADU)  per land use code.  Construct (1) two-family dwelling &amp; alterations to (e) one-family dwelling  per plan.  Review &amp; process for (2) records under 7082198-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7082198-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7082198-CN
-Issued: 2026-06-17
-Address: 10042 37TH AVE SW
-Contractor: 
-Valuation: 598010.0
-Units: 2</description>
-      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7094496-cn</guid>
-      <title>[Seattle] Construct alterations to east one-family dwelling (Establish use as single-family residence &amp; allow attached accessory dwelling unit (AADU)  convert existing single-family residence to detached accessory dwelling unit (DADU)  per land use code. Construct (1) two-family dwelling &amp; alterations to (e) one-family dwelling  per plan. Review &amp; process for (2) records under 7082198-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7094496-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7094496-CN
-Issued: 2026-06-17
-Address: 10044 37TH AVE SW
-Contractor: 
-Valuation: 55514.0
-Units: </description>
-      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
