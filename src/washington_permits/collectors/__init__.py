@@ -3,6 +3,7 @@ from .benton_county import BentonCountyPermitCollector
 from .grant_county import GrantCountyCollector
 from .kennewick import KennewickCollector
 from .kittitas_county import KittitasCountyPermitCollector
+from .liberty_lake import LibertyLakePermitCollector
 from .moses_lake import MosesLakeCollector
 from .okanogan_county import OkanoganCountyPermitCollector
 from .pasco import PascoPermitCollector
@@ -10,4 +11,4 @@ from .yakima_county import YakimaCountyCollector
 
 COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(), MosesLakeCollector(), GrantCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
-              BentonCountyPermitCollector()]
+              BentonCountyPermitCollector(), LibertyLakePermitCollector()]
