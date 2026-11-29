@@ -2931,6 +2931,20 @@ Units: 3</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|othello|bld2026-0088</guid>
+      <title>[Othello] New single-family dwelling</title>
+      <link>https://www.othellowa.gov/media/Building-and-Planning/Building%20Permit%20Reports/Building%20Permit%20Reports%202026/2026.09#page=1</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0088
+Issued: 2026-09-28
+Address: 1234 E MT HOOD ST, OTHELLO
+Contractor: 
+Valuation: 248062.93
+Units: 1</description>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7139510-cn</guid>
       <title>[Seattle] Construct north two-family dwelling (Establish use as housing for 2 attached dwelling units and two detached dwelling units  per land use code.  Construct (2) one-family dwellings &amp; (1) two-family dwellings  per plan.  Review &amp; processing for (3) records under 7123522-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7139510-CN</link>
@@ -3488,20 +3502,6 @@ Address: 9230 D 21ST AVE SW
 Contractor: 
 Valuation: 453900.0
 Units: 2</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0063</guid>
-      <title>[Liberty Lake] New commercial building</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: COMMERCIAL
-Score: 40
-Permit: BLD2026-0063
-Issued: 2026-09-15
-Address: 19505 E  BROADWAY AVE, LIBERTY LAKE
-Contractor: 
-Valuation: 1690127
-Units: </description>
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
