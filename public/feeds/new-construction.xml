@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|yakima county|bld2026-00535</guid>
+      <title>[Yakima County] New single family building</title>
+      <link>https://www.yakimacounty.us/DocumentCenter/View/46953/Building-Permits-Issued-November-23-27-2026</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-00535
+Issued: 2026-11-25
+Address: 57 CUTLER WAY, ZILLAH, WA 98953
+Contractor: 
+Valuation: 432714.87
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|6814631-cn</guid>
       <title>[Seattle] Establish use as and construct 5 unit townhouse building  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6814631-CN</link>
@@ -103,6 +117,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|yakima county|bld2026-00519</guid>
+      <title>[Yakima County] New single family building</title>
+      <link>https://www.yakimacounty.us/DocumentCenter/View/46953/Building-Permits-Issued-November-23-27-2026</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-00519
+Issued: 2026-11-24
+Address: 1011 HARRISON RD, SELAH, WA 98942
+Contractor: 
+Valuation: 370284.61
+Units: 1</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7136363-cn</guid>
       <title>[Seattle] Allow one detached dwelling unit  per land use code.  Existing one-family dwelling to remain.  Construct as one-family dwelling with attached garage  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136363-CN</link>
@@ -115,6 +143,34 @@ Contractor:
 Valuation: 203985.0
 Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|yakima county|bld2026-00532</guid>
+      <title>[Yakima County] New single family building</title>
+      <link>https://www.yakimacounty.us/DocumentCenter/View/46953/Building-Permits-Issued-November-23-27-2026</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-00532
+Issued: 2026-11-23
+Address: 781 GREEN VALLEY RD, MABTON, WA 98935
+Contractor: 
+Valuation: 353742.3
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|yakima county|bld2026-00139</guid>
+      <title>[Yakima County] New single family building</title>
+      <link>https://www.yakimacounty.us/DocumentCenter/View/46953/Building-Permits-Issued-November-23-27-2026</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-00139
+Issued: 2026-11-23
+Address: 642 S Wenas RD, Selah, WA 98942
+Contractor: 
+Valuation: 493528.06
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|seattle|7151776-cn</guid>
@@ -3447,62 +3503,6 @@ Contractor:
 Valuation: 431036.4
 Units: 1</description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0300</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0300%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0300
-Issued: 2026-09-16
-Address: 2643 N BROADWING LANE, LIBERTY LAKE
-Contractor: 
-Valuation: 353715.5
-Units: 1</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7099169-cn</guid>
-      <title>[Seattle] Construct new north two family dwelling  per plan. (Establish use as townhouse/multi-family with existing single family residence to remain per land use code. Construct new two family dwelling and new one family dwelling. Review and processing for 2 records under 7099169-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7099169-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7099169-CN
-Issued: 2026-09-15
-Address: 2720 NE 94TH ST
-Contractor: 
-Valuation: 500976.0
-Units: 3</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7093016-cn</guid>
-      <title>[Seattle] Construct middle one-family dwelling  per plan. (Establish use as single family residence with attached accessory dwelling units per land use code. Convert existing single family residence to DADU. Construct new one- and two-family dwellings  per plan. Review and processing for three records under 7083541-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7093016-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7093016-CN
-Issued: 2026-09-15
-Address: 9230 C 21ST AVE SW
-Contractor: 
-Valuation: 287314.0
-Units: 1</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7083541-cn</guid>
-      <title>[Seattle] Construct east two-family dwelling  per plan. (Establish use as single family residence with attached accessory dwelling units per land use code. Convert existing single family residence to DADU. Construct new one- and two-family dwellings  per plan. Review and processing for three records under 7083541-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7083541-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7083541-CN
-Issued: 2026-09-15
-Address: 9230 D 21ST AVE SW
-Contractor: 
-Valuation: 453900.0
-Units: 2</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
