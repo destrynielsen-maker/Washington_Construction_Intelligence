@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7110554-cn</guid>
+      <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing detached dwelling with AADU to remain. Construct east two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110554-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7110554-CN
+Issued: 2026-11-30
+Address: 13757 A 1ST AVE NW
+Contractor: 
+Valuation: 440576.0
+Units: 2</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|6814631-cn</guid>
       <title>[Seattle] Establish use as and construct 5 unit townhouse building  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6814631-CN</link>
@@ -3488,20 +3502,6 @@ Address: 10727 A PALATINE AVE N
 Contractor: 
 Valuation: 656741.0
 Units: 3</description>
-      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7130001-cn</guid>
-      <title>[Seattle] Construct new one family dwelling  per plan. (Establish use as townhouse per land use code. Construct new one and two family dwelling  per plans. Review and processing for two records under 7114992-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7130001-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7130001-CN
-Issued: 2026-06-18
-Address: 10727 C PALATINE AVE N
-Contractor: 
-Valuation: 324563.0
-Units: </description>
       <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

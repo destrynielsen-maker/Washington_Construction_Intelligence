@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7110554-cn</guid>
+      <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing detached dwelling with AADU to remain. Construct east two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110554-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7110554-CN
+Issued: 2026-11-30
+Address: 13757 A 1ST AVE NW
+Contractor: 
+Valuation: 440576.0
+Units: 2</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|6814631-cn</guid>
       <title>[Seattle] Establish use as and construct 5 unit townhouse building  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6814631-CN</link>
@@ -3489,20 +3503,6 @@ Contractor:
 Valuation: 455687.0
 Units: 4</description>
       <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7118694-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (S SFR)  per plan. (Establish use as two duplexes and two single family residences  per land use code. Construct two new two-family dwellings and two new one-family dwellings  per plan. Review and processing for two records under 7105821-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7118694-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7118694-CN
-Issued: 2026-06-15
-Address: 4213 42ND AVE S
-Contractor: 
-Valuation: 221369.0
-Units: 6</description>
-      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
