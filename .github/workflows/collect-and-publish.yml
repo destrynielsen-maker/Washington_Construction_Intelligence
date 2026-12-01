@@ -10,6 +10,7 @@ on:
       - "data/**"
       - "public/data/**"
       - "public/feeds/**"
+      - "public/planning.html"
 
 permissions:
   contents: write
@@ -39,15 +40,42 @@ jobs:
           if ! command -v pdftotext >/dev/null; then
             sudo apt-get update -qq && sudo apt-get install -y poppler-utils || echo "::warning::Kennewick PDF parser unavailable; collector will report error without blocking other sources"
           fi
+      - name: Stage the verified SEPA release
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m washington_permits.sepa_release \
+            --repo-root "$GITHUB_WORKSPACE" \
+            --staging-directory "$RUNNER_TEMP" \
+            --release-report "$RUNNER_TEMP/sepa-release.json"
       - name: Collect permits and generate outputs
         env:
           PYTHONPATH: src
         run: python -m washington_permits.main
+      - name: Verify the issued ledger before writing history
+        env:
+          PYTHONPATH: src
+        run: |
+          git show HEAD:data/permits.json > "$RUNNER_TEMP/issued-history-before.json"
+          python - "$RUNNER_TEMP/issued-history-before.json" data/permits.json <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+          from washington_permits.sepa_release import verify_issued_history
+
+          print(json.dumps(verify_issued_history(Path(sys.argv[1]), Path(sys.argv[2]))))
+          PY
+      - name: Archive the SEPA release proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: washington-sepa-release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/sepa-release.json
+          if-no-files-found: error
       - name: Save updated permit history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/permits.json public/data public/feeds
+          git add -- data/permits.json data/sepa-state.json public/data public/feeds public/planning.html
           if ! git diff --cached --quiet; then
             git commit -m "Update Washington permit intelligence"
             git push
