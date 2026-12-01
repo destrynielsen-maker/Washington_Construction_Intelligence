@@ -50,13 +50,19 @@ def parse_report(layout: str, *, today: date, digest: str) -> CollectionResult:
             raise ValueError("inconsistent Kennewick report period")
         period = week
         lines = page.splitlines()
-        headers = [(j, s) for j, line in enumerate(lines) if HEADER.fullmatch(s := line.lstrip())]
-        if len(headers) != 1:
-            raise ValueError("unexpected Kennewick column header")
+        headers = [j for j, line in enumerate(lines) if HEADER.fullmatch(line.lstrip())]
         footer = [s.split() for s in lines if FOOTER.fullmatch(s)]
         if footer != [[str(i), "of", str(len(pages))]]:
             raise ValueError("incomplete Kennewick page sequence")
-        j, header = headers[0]
+        if not headers and i == len(pages) and i > 1:
+            # The city sometimes emits a final page containing only the repeated report headings and footer.
+            content = [line.strip() for line in lines if line.strip() and not FOOTER.fullmatch(line)]
+            if (len(content) == 2 and "Permit Activity Report" in content
+                    and any(PERIOD.fullmatch(line) for line in content)):
+                continue
+        if len(headers) != 1:
+            raise ValueError("unexpected Kennewick column header")
+        j = headers[0]
         bounds = [lines[j].index(name) for name in ("Issue Date", "Number", "Type / Work Class", "Address", "Owner", "Contractor", "Valuation")]
         current = None
         rows = []

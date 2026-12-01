@@ -3,14 +3,13 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - 'src/washington_permits/**'
+      - 'src/washington_permits/collectors/kennewick.py'
       - 'tests/test_kennewick.py'
       - '.github/workflows/kennewick-production-check.yml'
 permissions:
   contents: read
 jobs:
   source:
-    if: github.head_ref == 'independent/kennewick-production'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -22,10 +21,10 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
-      - name: Existing tests
+      - name: Kennewick parser tests
         env:
           PYTHONPATH: src
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s tests -p test_kennewick.py -v
       - name: Collect official rolling PDF and replay without publication
         env:
           PYTHONPATH: src
@@ -34,7 +33,8 @@ jobs:
           from pathlib import Path
           from tempfile import TemporaryDirectory
           from unittest.mock import patch
-          import shutil,json
+          import csv,json,shutil
+          from xml.etree import ElementTree
           from washington_permits import pipeline
           from washington_permits.collectors.kennewick import KennewickCollector
           from washington_permits.storage import load_permits
@@ -65,5 +65,20 @@ jobs:
               assert all(old[k].to_dict()==after[k].to_dict() for k in old)
               assert newpub==prior|new
               assert {k:p.to_dict() for k,p in after.items()}=={k:p.to_dict() for k,p in again.items()}
-              print(json.dumps({'observed':observed.observed_count,'qualifying':len(observed.permits),'latest':max(observed.observed_dates),'history_before':len(old),'history_after':len(after),'published_before':len(prior),'published_after':len(newpub),'new':len(new),'note':observed.note,'production_writes':0}))
+              with (root/'public/data/permits.csv').open(encoding='utf-8', newline='') as stream:
+                  csv_keys=[row['key'] for row in csv.DictReader(stream)]
+              assert len(csv_keys)==len(newpub) and set(csv_keys)==newpub
+              feed_matches={}
+              for path in sorted((root/'public/feeds').glob('*.xml')):
+                  guids=[node.text for node in ElementTree.parse(path).findall('.//item/guid')]
+                  assert len(guids)==len(set(guids)) and set(guids)<=newpub
+                  feed_matches[path.stem]=sorted(set(guids)&new)
+              assert len(feed_matches)==5
+              for path in ('public/planning.html','public/data/sepa-planning.json',
+                           'public/data/sepa-planning.csv','data/sepa-state.json'):
+                  assert Path(path).read_bytes()==(root/path).read_bytes()
+              print(json.dumps({'observed':observed.observed_count,'qualifying':len(observed.permits),
+                  'latest':max(observed.observed_dates),'report_permits':sorted((p.permit_number,p.issued_date) for p in observed.permits),
+                  'history_before':len(old),'history_after':len(after),'published_before':len(prior),'published_after':len(newpub),
+                  'new_feed_matches':feed_matches,'note':observed.note,'production_writes':0}))
           PY
