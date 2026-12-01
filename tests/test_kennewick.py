@@ -24,8 +24,8 @@ SELF = columns('11/19/2026','BLDR-2026-0003','Residential / Detached Single Fami
                '104 EXAMPLE AVE','SAME NAME','same name','$1.00')
 
 
-def report(*rows, footer='1 of 1'):
-    return '\n'.join(('Permit Activity Report','11/16/2026 - 11/22/2026',HEADER,*rows,footer))+'\f'
+def report(*rows, footer='1 of 1', period='11/16/2026 - 11/22/2026'):
+    return '\n'.join(('Permit Activity Report',period,HEADER,*rows,footer))+'\f'
 
 
 def parse(layout):
@@ -55,6 +55,34 @@ class KennewickTests(unittest.TestCase):
         self.assertEqual(status['records_seen'],1)
         self.assertEqual(status['newest_permit_date'],'2026-11-20')
         self.assertEqual(status['qualifying_records'],0)
+
+    def test_final_title_and_footer_page_preserves_issued_rows(self):
+        period = '11/23/2026 - 11/29/2026'
+        issue = FIRST.replace('11/18/2026', '11/25/2026')
+        trailer = f'  Permit Activity Report\n\n  {period}\n\n  2 of 2\n\f'
+        result = parse_report(report(issue, WRAP, footer='1 of 2', period=period) + trailer,
+                              today=date(2026, 12, 1), digest='evidence')
+        self.assertEqual(result.observed_count, 1)
+        self.assertEqual(result.observed_dates, ['2026-11-25'])
+        self.assertEqual([permit.permit_number for permit in result.permits], ['BLDR-2026-0001'])
+        self.assertEqual(result.permits[0].raw['source_page'], 1)
+
+    def test_rejects_unrecognized_content_or_sequence_on_headerless_pages(self):
+        first = report(FIRST, WRAP, footer='1 of 2')
+        trailer = 'Permit Activity Report\n11/16/2026 - 11/22/2026\n2 of 2\n\f'
+        invalid_layouts = {
+            'heading drift': first + trailer.replace('2 of 2', 'Permit Number\n2 of 2'),
+            'row data without header': first + trailer.replace('2 of 2', f'{ROOF}\n2 of 2'),
+            'mismatched period': first + trailer.replace('11/22/2026', '11/23/2026'),
+            'mismatched footer': first + trailer.replace('2 of 2', '1 of 2'),
+            'first page without a header': trailer.replace('2 of 2', '1 of 2') + report(FIRST, WRAP, footer='2 of 2'),
+            'interior page without a header': first.replace('1 of 2', '1 of 3') + trailer.replace('2 of 2', '2 of 3')
+                                              + report(ROOF, footer='3 of 3'),
+            'zero report rows': report(footer='1 of 2') + trailer,
+        }
+        for label, malformed in invalid_layouts.items():
+            with self.subTest(label=label), self.assertRaises(ValueError):
+                parse(malformed)
 
     def test_rejects_schema_page_drift_and_date_errors(self):
         for malformed in [report(FIRST,WRAP,footer='1 of 2'), report(FIRST,WRAP).replace('Contractor','Applicant'),
