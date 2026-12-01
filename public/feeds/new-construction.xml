@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|pasco|b26-1358</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1358
+Issued: 2026-12-01
+Address: 5903 REDTAIL DR
+Contractor: STRIZHAK HAVEN RANCH LLC
+Valuation: 379387.15
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pasco|b26-1356</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1356
+Issued: 2026-12-01
+Address: 5823 REDTAIL DR
+Contractor: STRIZHAK HAVEN RANCH LLC
+Valuation: 311156.11
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7110554-cn</guid>
       <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing detached dwelling with AADU to remain. Construct east two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110554-CN</link>
@@ -173,6 +201,34 @@ Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|kennewick|bldr-2026-2846</guid>
+      <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
+      <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-2846
+Issued: 2026-11-25
+Address: 7052 W 24TH AVE
+Contractor: Hayden homes
+Valuation: 290802.56
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|kennewick|bldr-2026-1939</guid>
+      <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
+      <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-1939
+Issued: 2026-11-25
+Address: 4944 S OLSON CT
+Contractor: Next Gen Pro Builders LLC
+Valuation: 472868.68
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|yakima county|bld2026-00535</guid>
       <title>[Yakima County] New single family building</title>
       <link>https://www.yakimacounty.us/DocumentCenter/View/46953/Building-Permits-Issued-November-23-27-2026</link>
@@ -283,6 +339,20 @@ Contractor:
 Valuation: 203985.0
 Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|kennewick|bldr-2026-2923</guid>
+      <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
+      <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDR-2026-2923
+Issued: 2026-11-23
+Address: 10370 W CLEARWATER DR
+Contractor: PRO MADE HOMES LLC
+Valuation: 250000.0
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|yakima county|bld2026-00532</guid>
@@ -3433,76 +3503,6 @@ Contractor:
 Valuation: 193796.0
 Units: </description>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7099617-cn</guid>
-      <title>[Seattle] Construct northeast new one family dwelling  per plan. (Allow one new detached accessory dwelling unit and one new accessory structure  per land use code with existing single family to remain). Construct one new one family dwelling  per plan. Review and processing for two records under 7099617-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7099617-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7099617-CN
-Issued: 2026-09-17
-Address: 10236 A 56TH AVE S
-Contractor: 
-Valuation: 338158.0
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7148933-cn</guid>
-      <title>[Seattle] Install minor communication "small cell node" utility pole (Verizon)  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148933-CN</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 7148933-CN
-Issued: 2026-09-16
-Address: 335 THOMAS ST
-Contractor: 
-Valuation: 70000.0
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0315</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0315%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0315
-Issued: 2026-09-16
-Address: 2585 N BROADWING LANE, LIBERTY LAKE
-Contractor: 
-Valuation: 367379.5
-Units: 1</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0314</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0314%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0314
-Issued: 2026-09-16
-Address: 2587 N BROADWING LANE, LIBERTY LAKE
-Contractor: 
-Valuation: 430381.8
-Units: 1</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0313</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0313%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0313
-Issued: 2026-09-16
-Address: 2589 N BROADWING LANE, LIBERTY LAKE
-Contractor: 
-Valuation: 367379.5
-Units: 1</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-01T18:54:41+00:00",
+  "generated_at": "2026-12-01T23:52:52+00:00",
   "builders": [
+    {
+      "contractor": "Hayden homes",
+      "permits_90d": 3,
+      "single_family": 3,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 964715.3200000001,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 20
+    },
     {
       "contractor": "Ranchland Homes",
       "permits_90d": 3,
@@ -38,14 +50,14 @@
       "top_score": 20
     },
     {
-      "contractor": "Hayden homes",
+      "contractor": "STRIZHAK HAVEN RANCH LLC",
       "permits_90d": 2,
       "single_family": 2,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 673912.76,
+      "combined_valuation": 690543.26,
       "jurisdictions": [
-        "Kennewick"
+        "Pasco"
       ],
       "top_score": 20
     },
@@ -70,6 +82,18 @@
       "combined_valuation": 574000.0,
       "jurisdictions": [
         "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "PRO MADE HOMES LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 552371.5800000001,
+      "jurisdictions": [
+        "Kennewick"
       ],
       "top_score": 20
     },
@@ -110,6 +134,18 @@
       "top_score": 20
     },
     {
+      "contractor": "Next Gen Pro Builders LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 472868.68,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "STELLAR HOMES LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -130,18 +166,6 @@
       "combined_valuation": 329000.0,
       "jurisdictions": [
         "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "PRO MADE HOMES LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 302371.58,
-      "jurisdictions": [
-        "Kennewick"
       ],
       "top_score": 20
     },
