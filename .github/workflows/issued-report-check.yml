@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - 'src/washington_permits/collectors/**'
+      - 'src/washington_permits/sepa*'
       - 'tests/test_issued_reports.py'
+      - 'tests/test_sepa.py'
       - 'requirements.txt'
       - '.github/workflows/issued-report-check.yml'
 

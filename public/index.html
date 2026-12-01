@@ -3,7 +3,7 @@
 <title>Washington Construction Intelligence</title>
 <style>
 :root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033;background:#f5f7fb}*{box-sizing:border-box}body{margin:0}
-header{background:#172033;color:white;padding:28px max(20px,calc((100vw - 1500px)/2))}header h1{margin:0 0 6px;font-size:28px}header p{margin:0;opacity:.8}
+header{background:#172033;color:white;padding:28px max(20px,calc((100vw - 1500px)/2))}header h1{margin:0 0 6px;font-size:28px}header p{margin:0;opacity:.8}header nav{margin-top:10px}header nav a{color:#fff}
 main{max-width:1500px;margin:auto;padding:22px}.cards{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:12px;margin-bottom:18px}
 .card,.panel{background:white;border:1px solid #e1e6ef;border-radius:12px;box-shadow:0 1px 2px #00000008}.card{padding:16px}.label,.muted{color:#667085}.label{font-size:13px}.value{font-size:25px;font-weight:700;margin-top:6px}.panel{padding:16px;margin-bottom:16px}
 .filters{display:grid;grid-template-columns:1.4fr repeat(4,minmax(130px,.7fr));gap:10px}.advanced{display:grid;grid-template-columns:repeat(7,minmax(115px,1fr));gap:10px;margin-top:10px}
@@ -14,7 +14,7 @@ input,select,button{width:100%;padding:9px 10px;border:1px solid #cfd6e2;border-
 .table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{padding:0;color:#667085;border-bottom:1px solid #dfe5ee;text-align:left}th button{border:0;border-radius:0;background:transparent;text-align:left;padding:10px 8px;white-space:nowrap}td{padding:10px 8px;border-bottom:1px solid #edf0f5;vertical-align:top}.badge{display:inline-block;padding:3px 7px;border-radius:999px;background:#eef2f7;font-size:11px;font-weight:600}.nowrap{white-space:nowrap}a{color:#175cd3}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}.filters,.advanced{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cards,.filters,.advanced{grid-template-columns:1fr}main{padding:12px}}
 </style></head>
-<body><header><h1>Washington Construction Intelligence</h1><p>New single-family, multifamily and commercial building-permit leads</p></header><main>
+<body><header><h1>Washington Construction Intelligence</h1><p>New single-family, multifamily and commercial building-permit leads</p><nav aria-label="Washington intelligence"><a href="planning.html">Planning and SEPA</a></nav></header><main>
 <section class="cards"><div class="card"><div class="label">Qualifying permits</div><div class="value" id="total">—</div></div><div class="card"><div class="label">Single family</div><div class="value" id="single">—</div></div><div class="card"><div class="label">Multifamily</div><div class="value" id="multi">—</div></div><div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div><div class="card"><div class="label">Known valuation</div><div class="value" id="valuation">—</div></div></section>
 <section class="panel"><strong>Source coverage</strong><div class="muted" id="coverage">Loading…</div><div class="health-grid" id="sourceCards"></div></section>
 <section class="panel"><strong>RSS feeds</strong><div class="feeds"><a href="feeds/new-construction.xml">All new construction</a><a href="feeds/multifamily.xml">Multifamily</a><a href="feeds/single-family.xml">Single family</a><a href="feeds/commercial.xml">Commercial</a><a href="feeds/top-opportunities.xml">Top opportunities</a></div></section>

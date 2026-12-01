@@ -1,0 +1,51 @@
+name: Washington SEPA hosted acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/sepa*'
+      - 'tests/test_sepa*.py'
+      - 'scripts/verify_sepa_*.py'
+      - 'public/index.html'
+      - 'requirements.txt'
+      - '.github/workflows/sepa-acceptance.yml'
+      - '.github/workflows/collect-and-publish.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Read-only SEPA acceptance
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: src
+      SEPA_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      SEPA_PR_BASE: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Run collector and regression tests
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -v
+      - name: Verify official source, failure recovery and staged Chrome rendering
+        run: python scripts/verify_sepa_acceptance.py --scratch "$RUNNER_TEMP/wa-sepa-acceptance"
+      - name: Verify checkout and production data were untouched
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+      - name: Upload source and browser acceptance evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: washington-sepa-acceptance
+          path: ${{ runner.temp }}/wa-sepa-acceptance/evidence.json
+          if-no-files-found: error
+          retention-days: 14

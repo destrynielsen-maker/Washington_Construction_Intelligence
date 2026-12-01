@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eastern Washington Planning and SEPA</title>
+  <style>
+    :root { font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: #172033; background: #f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { padding: 26px max(20px, calc((100vw - 1456px) / 2)); background: #172033; color: white; }
+    h1 { margin: 0 0 5px; font-size: 28px; }
+    header p { margin: 0; color: #dbe3f2; }
+    main { max-width: 1500px; margin: auto; padding: 22px; }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    .cards, .freshness, .filters { display: grid; gap: 12px; }
+    [hidden] { display: none !important; }
+    .cards, .freshness { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .cards, .panel { margin-bottom: 16px; }
+    .card, .panel { padding: 16px; border: 1px solid #e1e6ef; border-radius: 12px; background: white; }
+    .muted, .card span, dt, th { color: #526079; }
+    .muted, .card span, dt { font-size: 13px; }
+    .card strong { display: block; font-size: 25px; margin-top: 5px; }
+    .freshness { margin: 12px 0 0; }
+    dd { margin: 3px 0 0; overflow-wrap: anywhere; }
+    .warning { color: #9a3412; font-weight: 600; }
+    .table-header, .exports { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .table-header { justify-content: space-between; }
+    .exports a { color: #175cd3; }
+    .filters { grid-template-columns: 1.4fr 1fr 1fr; margin: 14px 0; }
+    label { display: block; font-size: 13px; font-weight: 600; }
+    input, select { width: 100%; margin-top: 5px; padding: 8px; border: 1px solid #cfd6e2; border-radius: 8px; background: white; color: #172033; font: inherit; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 820px; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 8px; border-bottom: 1px solid #e1e6ef; text-align: left; vertical-align: top; }
+    td a { color: #175cd3; }
+    .nowrap { white-space: nowrap; }
+    .case-ids { max-width: 34ch; overflow-wrap: anywhere; }
+    .case-ids span { display: block; }
+    .badge { display: inline-block; padding: 4px 8px; border-radius: 10px; background: #eef2f7; font-weight: 600; }
+    .badge.application { background: #e6efff; color: #1849a9; }
+    .badge.environmental { background: #e3f6e9; color: #14532d; }
+    @media (max-width: 850px) { .cards, .freshness, .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { main { padding: 12px; } .filters, .freshness { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Eastern Washington Planning and SEPA</h1>
+    <p>Planning notices and environmental milestones from the Washington SEPA Register</p>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="freshness-heading">
+      <h2 id="freshness-heading">Source freshness</h2>
+      <div id="source-status" role="status">Loading the SEPA snapshot…</div>
+      <p id="freshness-note" class="warning" hidden></p>
+      <dl class="freshness" id="freshness" hidden>
+        <div><dt>Last successful refresh</dt><dd id="last-success">—</dd></div>
+        <div><dt>Last refresh attempt</dt><dd id="last-attempt">—</dd></div>
+        <div><dt>Latest SEPA document date</dt><dd id="latest-document">—</dd></div>
+        <div><dt>Latest register publication date</dt><dd id="latest-publication">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="cards" aria-label="Snapshot totals" id="totals" hidden>
+      <div class="card"><span>SEPA documents</span><strong id="document-count">—</strong></div>
+      <div class="card"><span>Linked local cases</span><strong id="case-count">—</strong></div>
+      <div class="card"><span>Planning application notices</span><strong id="application-count">—</strong></div>
+      <div class="card"><span>Environmental determinations</span><strong id="environmental-count">—</strong></div>
+    </section>
+
+    <section class="panel" aria-labelledby="milestones-heading" id="milestones" hidden>
+      <div class="table-header">
+        <h2 id="milestones-heading">SEPA milestones</h2>
+        <div class="exports">
+          <a href="data/sepa-planning.csv" download>Download all milestones (CSV)</a>
+          <a href="data/sepa-planning.json">View JSON snapshot</a>
+        </div>
+      </div>
+      <div class="filters">
+        <label>Search proposal or case
+          <input id="search" type="search" placeholder="Project, local case ID, or SEPA number">
+        </label>
+        <label>Milestone type
+          <select id="event-kind">
+            <option value="">All milestone types</option>
+            <option value="planning_application_notice">Planning application notice</option>
+            <option value="environmental_determination">Environmental determination</option>
+            <option value="unclassified_sepa_document">Unclassified SEPA document</option>
+          </select>
+        </label>
+        <label>Lead jurisdiction
+          <select id="jurisdiction"><option value="">All jurisdictions</option></select>
+        </label>
+      </div>
+      <p class="muted" id="matching-count" aria-live="polite"></p>
+      <div class="table-wrap" role="region" aria-label="Milestone table" tabindex="0">
+        <table>
+          <thead><tr>
+            <th scope="col">Proposal</th>
+            <th scope="col">Milestone</th>
+            <th scope="col">Lead agency and site county</th>
+            <th scope="col">Local case IDs</th>
+            <th scope="col">SEPA document date</th>
+            <th scope="col">Register publication date</th>
+            <th scope="col">Comment deadline</th>
+            <th scope="col">Source</th>
+          </tr></thead>
+          <tbody id="notice-rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script>
+    const types = new Map([
+      ['planning_application_notice', ['Planning application notice', 'application']],
+      ['environmental_determination', ['Environmental determination', 'environmental']],
+      ['unclassified_sepa_document', ['Unclassified SEPA document', '']]
+    ]);
+    const lookup = id => document.getElementById(id);
+    const search = lookup('search');
+    const kind = lookup('event-kind');
+    const jurisdiction = lookup('jurisdiction');
+    const rows = lookup('notice-rows');
+    const status = lookup('source-status');
+    const formatCount = new Intl.NumberFormat('en-US');
+    const formatTime = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' });
+
+    function setText(id, value) {
+      lookup(id).textContent = value || '—';
+    }
+
+    function clock(value) {
+      const date = value && new Date(value);
+      return date && Number.isFinite(date.getTime()) ? `${formatTime.format(date)} UTC` : null;
+    }
+
+    function addCell(row, value, className = '') {
+      const cell = row.insertCell();
+      cell.className = className;
+      cell.textContent = value || '—';
+      return cell;
+    }
+
+    function ecologyLink(notice) {
+      try {
+        const url = new URL(notice.source_url);
+        if (url.origin === 'https://apps.ecology.wa.gov' && !url.username && !url.password &&
+            url.pathname === '/separ/Main/SEPA/Record.aspx' && !url.hash &&
+            url.searchParams.size === 1 && /^\d+$/.test(notice.sepa_number) &&
+            url.searchParams.get('SEPANumber') === notice.sepa_number) {
+          return url.href;
+        }
+      } catch (error) {
+        // Keep a source number readable when a link is missing or malformed.
+        return null;
+      }
+      return null;
+    }
+
+    function kindOf(notice) {
+      return types.has(notice.event_kind) ? notice.event_kind : 'unclassified_sepa_document';
+    }
+
+    function noticeRow(notice) {
+      const row = document.createElement('tr');
+      row.dataset.documentId = notice.document_id;
+      const proposal = addCell(row, notice.proposal_name);
+      if (notice.proposal_type) {
+        const detail = document.createElement('div');
+        detail.className = 'muted';
+        detail.textContent = notice.proposal_type;
+        proposal.append(detail);
+      }
+      const [label, badgeType] = types.get(kindOf(notice));
+      const badge = document.createElement('span');
+      badge.textContent = label;
+      badge.className = `badge ${badgeType}`;
+      row.insertCell().append(badge);
+      const agency = addCell(row, notice.lead_agency);
+      if (notice.site_county) {
+        const county = document.createElement('div');
+        county.className = 'muted';
+        county.textContent = notice.site_county;
+        agency.append(county);
+      }
+      const cases = addCell(row, notice.local_file_numbers_raw, 'case-ids');
+      if (notice.local_case_ids.length) {
+        cases.replaceChildren(...notice.local_case_ids.map(id => {
+          const caseId = document.createElement('span');
+          caseId.textContent = id;
+          return caseId;
+        }));
+      }
+      addCell(row, notice.sepa_document_date, 'nowrap');
+      addCell(row, notice.registry_published_date, 'nowrap');
+      addCell(row, notice.comment_deadline, 'nowrap');
+      const source = addCell(row, notice.sepa_number, 'nowrap');
+      const href = ecologyLink(notice);
+      if (href) {
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = notice.sepa_number;
+        source.replaceChildren(link);
+      }
+      return row;
+    }
+
+    function render(notices) {
+      const query = search.value.trim().toLowerCase();
+      const matching = notices.filter(notice => {
+        const terms = [notice.proposal_name, notice.sepa_number, notice.local_file_numbers_raw, ...notice.local_case_ids];
+        return (!kind.value || kindOf(notice) === kind.value) &&
+          (!jurisdiction.value || notice.jurisdiction_id === jurisdiction.value) &&
+          (!query || terms.some(term => String(term ?? '').toLowerCase().includes(query)));
+      });
+      const rendered = document.createDocumentFragment();
+      matching.forEach(notice => rendered.append(noticeRow(notice)));
+      rows.replaceChildren(rendered);
+      const noun = matching.length === 1 ? 'milestone' : 'milestones';
+      setText('matching-count', `${formatCount.format(matching.length)} matching ${noun}`);
+    }
+
+    function renderHealth(health, notices) {
+      if (health.status === 'ok') {
+        status.textContent = 'Latest refresh succeeded.';
+      } else {
+        status.classList.add('warning');
+        status.textContent = health.last_success_at || notices.length
+          ? 'Latest refresh failed. Showing the last retained snapshot.'
+          : 'Latest refresh failed. No successful snapshot is available.';
+      }
+      setText('last-success', clock(health.last_success_at));
+      setText('last-attempt', clock(health.last_attempt_at));
+      setText('latest-document', health.latest_document_date);
+      setText('latest-publication', health.latest_publication_date);
+      const note = lookup('freshness-note');
+      if (health.freshness_status === 'stale') {
+        note.textContent = `The latest retained register publication is ${health.days_since_latest_publication} days old.`;
+        note.hidden = false;
+      } else if (health.freshness_status === 'unknown') {
+        note.textContent = 'Publication freshness could not be verified.';
+        note.hidden = false;
+      }
+      lookup('freshness').hidden = false;
+    }
+
+    async function loadSnapshot() {
+      try {
+        const response = await fetch('data/sepa-planning.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error('SEPA snapshot unavailable');
+        const data = await response.json();
+        if (data.schema_version !== 1 || !Array.isArray(data.notices) ||
+            !['ok', 'error'].includes(data.source_health?.status)) {
+          throw new Error('SEPA snapshot has an unsupported format');
+        }
+        const { notices, source_health: health } = data;
+        if (notices.some(notice => !notice.document_id || !Array.isArray(notice.local_case_ids)) ||
+            new Set(notices.map(notice => notice.document_id)).size !== notices.length) {
+          throw new Error('SEPA snapshot contains invalid document rows');
+        }
+        renderHealth(health, notices);
+        setText('document-count', formatCount.format(notices.length));
+        setText('case-count', formatCount.format(new Set(notices.flatMap(notice => notice.local_case_ids)).size));
+        setText('application-count', formatCount.format(notices.filter(notice => kindOf(notice) === 'planning_application_notice').length));
+        setText('environmental-count', formatCount.format(notices.filter(notice => kindOf(notice) === 'environmental_determination').length));
+        const agencies = new Map(notices.map(notice => [notice.jurisdiction_id, notice.lead_agency]));
+        [...agencies].sort(([, a], [, b]) => a.localeCompare(b)).forEach(([id, agency]) => {
+          jurisdiction.add(new Option(agency, id));
+        });
+        search.addEventListener('input', () => render(notices));
+        kind.addEventListener('change', () => render(notices));
+        jurisdiction.addEventListener('change', () => render(notices));
+        render(notices);
+        lookup('totals').hidden = false;
+        lookup('milestones').hidden = false;
+      } catch (error) {
+        status.classList.add('warning');
+        status.textContent = 'The SEPA snapshot could not be loaded. Try refreshing the page.';
+      }
+    }
+
+    loadSnapshot();
+  </script>
+</body>
+</html>

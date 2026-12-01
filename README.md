@@ -26,6 +26,8 @@ The City of Seattle public open-data feed exposes issued permit records with pro
 - RSS feeds for all new construction, single-family, multifamily, commercial, and top opportunities
 - rep-facing source directory
 
+The [SEPA staging guide](docs/SEPA_STAGING.md) covers the separate Eastern Washington planning dashboard and its CSV and JSON exports.
+
 ## Automation
 
 GitHub Actions runs every six hours, manually, and whenever code changes reach `main`. Bot-generated data/RSS commits are excluded from the push trigger to prevent loops.
