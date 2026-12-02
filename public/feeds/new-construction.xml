@@ -397,6 +397,20 @@ Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00466</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/ce169ad1-9333-471c-989c-b9c7364dc44f</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00466
+Issued: 2026-11-20
+Address: 3601 GRAPEVIEW ST Bldg Unit: 3 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-2947</guid>
       <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -719,6 +733,20 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01560</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/35dd48ff-c684-4216-994e-b00db1a4ef56</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01560
+Issued: 2026-11-16
+Address: 3486 ALLISON WAY RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7127952-cn</guid>
       <title>[Seattle] Construct new one-family dwelling (North SFR1)  per plan. [Establish use as housing for three detached dwelling units  per land use code. Construct as three one-family dwellings  per plan. Review and processing for three records under 7127952-CN).</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127952-CN</link>
@@ -757,6 +785,20 @@ Issued: 2026-11-13
 Address: 1020 NE 117TH ST
 Contractor: 
 Valuation: 312094.0
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01453</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/b2c11679-83f3-4731-aac4-09d21bef4c03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01453
+Issued: 2026-11-13
+Address: 242 ROCKWOOD DR RICHLAND WA 99352
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -883,6 +925,20 @@ Issued: 2026-11-10
 Address: 6331 38TH AVE SW
 Contractor: 
 Valuation: 303562.0
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01545</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/72974124-a4ce-4c51-95c4-b67b9c3d0314</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01545
+Issued: 2026-11-10
+Address: 2128 DULCIS AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3447,62 +3503,6 @@ Contractor:
 Valuation: 21654.0
 Units: </description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7131442-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per plan. Remove existing detached garage.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7131442-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7131442-CN
-Issued: 2026-09-18
-Address: 7029 7TH AVE NW
-Contractor: 
-Valuation: 228193.0
-Units: 1</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7136333-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (SFR3)  per plan. (Establish use as housing for two detached dwelling units  per land use code. Existing detached dwelling to remain (SFR1). Construct two new one-family dwellings  per plan. Review and processing for 2 records under 7127600-CN.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136333-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7136333-CN
-Issued: 2026-09-17
-Address: 9715 A EVANSTON AVE N
-Contractor: 
-Valuation: 284270.0
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7127600-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (SFR2)  per plan. (Establish use as housing for two detached dwelling units  per land use code. Existing detached dwelling to remain (SFR1). Construct two new one-family dwellings  per plan. Review and processing for 2 records under 7127600-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127600-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7127600-CN
-Issued: 2026-09-17
-Address: 9715 EVANSTON AVE N
-Contractor: 
-Valuation: 273116.0
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7118478-cn</guid>
-      <title>[Seattle] Construct southwest detached garage and accessory structure per plan. (Allow one new detached accessory dwelling unit and accessory structure  per land use code with existing single family to remain). Construct one new one-family dwelling and accessory structure  per plan. Review and processing for two records under 7099617-CN.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7118478-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7118478-CN
-Issued: 2026-09-17
-Address: 10236 B 56TH AVE S
-Contractor: 
-Valuation: 193796.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

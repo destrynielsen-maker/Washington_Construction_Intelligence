@@ -89,6 +89,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00466</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/ce169ad1-9333-471c-989c-b9c7364dc44f</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00466
+Issued: 2026-11-20
+Address: 3601 GRAPEVIEW ST Bldg Unit: 3 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7136526-cn</guid>
       <title>[Seattle] Establish use as office and warehouse (storage)  per land use code.  Construct new commercial building (Building A)  occupy per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136526-CN</link>
@@ -3488,20 +3502,6 @@ Address: 3610 COURTLAND PL S
 Contractor: 
 Valuation: 663362.0
 Units: 8</description>
-      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7114992-cn</guid>
-      <title>[Seattle] Construct new two family dwelling  per plan. (Establish use as townhouse per land use code. Construct new one and two family dwellings  per plans. Review and processing for two records under 7114992-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7114992-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7114992-CN
-Issued: 2026-06-18
-Address: 10727 A PALATINE AVE N
-Contractor: 
-Valuation: 656741.0
-Units: 3</description>
       <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
