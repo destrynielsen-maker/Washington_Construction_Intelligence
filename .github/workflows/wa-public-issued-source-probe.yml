@@ -1,0 +1,332 @@
+name: Washington public issued source probe
+
+on:
+  push:
+    branches: [diagnostic/wa-richland-issued-source]
+    paths: ['.github/workflows/wa-public-issued-source-probe.yml']
+
+permissions: {}
+
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify Richland public issued permit search
+        id: richland
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from collections import Counter
+          from copy import deepcopy
+          from datetime import date, datetime, timedelta
+          from hashlib import sha256
+          from http.cookiejar import CookieJar
+          from json import JSONDecodeError, dumps, loads
+          from re import fullmatch
+          from time import sleep
+          from urllib.error import HTTPError, URLError
+          from urllib.request import HTTPCookieProcessor, HTTPRedirectHandler, Request, build_opener
+          from urllib.robotparser import RobotFileParser
+
+          host = 'https://selfservice.ci.richland.wa.us'
+          home = host + '/energov_prod/selfservice/'
+          criteria_url = home + 'api/energov/search/criteria'
+          search_url = home + 'api/energov/search/search'
+          agent = 'WashingtonConstructionIntelligence/0.1 (public permit source diagnostic)'
+          page_size = 25
+          max_pages = 8
+          windows = ('2026-11-16', '2026-11-23'), ('2026-11-23', '2026-11-30')
+          restrictive_codes = {401, 403, 429}
+
+          class DirectOnly(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          opener = build_opener(DirectOnly, HTTPCookieProcessor(CookieJar()))
+
+          def log(**fields):
+              print(dumps(fields, sort_keys=True), flush=True)
+
+          def request(label, url, limit, *, body=None):
+              headers = {'User-Agent': agent, 'Accept': 'application/json, text/html, text/plain'}
+              if url in (criteria_url, search_url):
+                  headers.update({'tenantId': '1', 'tenantName': 'RichlandWAProd',
+                                  'Tyler-TenantUrl': 'RichlandWAProd', 'Tyler-Tenant-Culture': 'en-US'})
+              data = None
+              if body is not None:
+                  headers.update({'Content-Type': 'application/json; charset=UTF-8',
+                                  'Origin': host, 'Referer': home})
+                  data = dumps(body).encode('utf-8')
+              try:
+                  with opener.open(Request(url, headers=headers, data=data), timeout=8) as response:
+                      media_type = response.headers.get_content_type()
+                      content = response.read(limit + 1)
+                      if len(content) > limit:
+                          raise SystemExit(f'{label}: public response exceeds size bound')
+                      challenge = (response.headers.get('cf-mitigated', '').lower() == 'challenge'
+                                   or b'/cdn-cgi/challenge-platform/' in content)
+                      log(check=label, http=response.status, bytes=len(content),
+                          content_type=media_type, challenge=challenge)
+                      if challenge:
+                          raise SystemExit(f'{label}: access challenge; probe stopped')
+                      return response.status, content
+              except HTTPError as exc:
+                  log(check=label, http=exc.code)
+                  if exc.code in restrictive_codes or 300 <= exc.code < 400:
+                      raise SystemExit(f'{label}: denied, throttled, or redirected; probe stopped') from None
+                  return exc.code, b''
+              except (TimeoutError, URLError):
+                  log(check=label, transport='unavailable')
+                  return None, b''
+
+          def object_json(content):
+              try:
+                  record = loads(content)
+              except (JSONDecodeError, UnicodeDecodeError):
+                  return {}
+              return record if isinstance(record, dict) else {}
+
+          robots_code, robots = request('robots', host + '/robots.txt', 65_536)
+          policy = RobotFileParser()
+          if robots_code == 200:
+              rules = robots.decode('utf-8-sig', errors='replace').splitlines()
+              if any('<html' in line.lower() or '<!doctype' in line.lower() for line in rules[:5]):
+                  raise SystemExit('Richland robots policy response is not a robots document')
+              policy.parse(rules)
+          elif robots_code in {404, 410}:
+              policy.allow_all = True
+          else:
+              raise SystemExit('Richland robots policy could not be verified')
+          delay = policy.crawl_delay(agent) or 0
+          rate = policy.request_rate(agent)
+          if rate:
+              delay = max(delay, rate.seconds / rate.requests)
+          if delay > 4:
+              raise SystemExit('Richland crawler pacing exceeds the probe time budget')
+
+          def public_request(label, url, limit, *, body=None):
+              if not policy.can_fetch(agent, url):
+                  raise SystemExit(f'{label}: publisher robots policy excludes this route')
+              if delay:
+                  sleep(delay)
+              return request(label, url, limit, body=body)
+
+          home_status, _ = public_request('public_home', home, 1_500_000)
+          if home_status != 200:
+              raise SystemExit('Richland public permit portal was unavailable')
+          criteria_status, content = public_request('public_criteria', criteria_url, 1_500_000)
+          template = object_json(content).get('Result')
+          if (criteria_status != 200 or not isinstance(template, dict)
+                  or not isinstance(template.get('PermitCriteria'), dict)):
+              raise SystemExit('Richland did not return the expected anonymous permit search criteria')
+          log(check='criteria_schema', keys=sorted(template), permit_keys=sorted(template['PermitCriteria']))
+
+          def search_body(start, end, page):
+              body = deepcopy(template)
+              # The anonymous form sends these date-only selections as observed Mountain-local midnight.
+              last_day = (date.fromisoformat(end) - timedelta(days=1)).isoformat()
+              body.update(Keyword='', ExactMatch=True, SearchModule=2, FilterModule=1, SearchMainAddress=False,
+                          PageNumber=0, PageSize=0, SortBy='relevance', SortAscending=True)
+              body['PermitCriteria'].update(PermitTypeId='none', PermitStatusId='none',
+                                            IssueDateFrom=start + 'T07:00:00.000Z',
+                                            IssueDateTo=last_day + 'T07:00:00.000Z', SearchMainAddress=False,
+                                            EnableDescriptionSearch=False, PageNumber=page, PageSize=page_size,
+                                            SortBy='PermitNumber.keyword', SortAscending=False)
+              return body
+
+          def issue_date(value):
+              try:
+                  return datetime.fromisoformat(value).date().isoformat()
+              except (TypeError, ValueError):
+                  return None
+
+          def record_counts(result):
+              count, pages = (result.get(key) for key in ('TotalFound', 'TotalPages'))
+              if any(type(value) is not int or value < 0 for value in (count, pages)) or pages > max_pages:
+                  return None
+              required = (count + page_size - 1) // page_size
+              if pages != required and not (count == 0 and pages == 1):
+                  return None
+              return count, pages
+
+          def permit_label(value):
+              if isinstance(value, str) and fullmatch(r'[A-Za-z0-9 /&,().-]{1,60}', value.strip()):
+                  return value.strip()
+              return 'unclassified'
+
+          def bounded_search(label, start, end):
+              records = {}
+              expected = expected_pages = None
+              total = 0
+              missing_date = out_of_window = nonpermit = bad_id = duplicate = 0
+              earliest = latest = None
+              statuses, workclasses, permit_types = Counter(), Counter(), Counter()
+              single_family_controls, commercial_controls = {}, {}
+              for page in range(1, max_pages + 1):
+                  code, content = public_request(f'{label}_page_{page}', search_url, 2_000_000,
+                                                 body=search_body(start, end, page))
+                  if code != 200:
+                      return None
+                  payload = object_json(content)
+                  result = payload.get('Result') if payload.get('Success') is True else None
+                  rows = result.get('EntityResults') if isinstance(result, dict) else None
+                  if not isinstance(rows, list) or len(rows) > page_size or any(not isinstance(r, dict) for r in rows):
+                      log(check=label, outcome='unexpected_search_schema')
+                      return None
+                  reported = record_counts(result)
+                  if reported is None:
+                      log(check=label, outcome='unverified_search_count_or_page_bound')
+                      return None
+                  if page == 1:
+                      expected, expected_pages = reported
+                      log(check=label + '_schema', result_keys=sorted(result),
+                          row_keys=sorted({key for row in rows for key in row}))
+                  elif reported != (expected, expected_pages):
+                      log(check=label, outcome='inconsistent_search_count')
+                      return None
+                  total += len(rows)
+                  for row in rows:
+                      number, issued = row.get('CaseNumber'), issue_date(row.get('IssueDate'))
+                      if type(row.get('ModuleName')) is not int or row['ModuleName'] != 2:
+                          nonpermit += 1
+                      statuses[permit_label(row.get('CaseStatus'))] += 1
+                      workclasses[permit_label(row.get('CaseWorkclass'))] += 1
+                      permit_types[permit_label(row.get('CaseType'))] += 1
+                      if not issued:
+                          missing_date += 1
+                      else:
+                          earliest = min(earliest or issued, issued)
+                          latest = max(latest or issued, issued)
+                          if not start <= issued < end:
+                              out_of_window += 1
+                      if not isinstance(number, str) or not fullmatch(r'[A-Za-z0-9-]{6,40}', number):
+                          bad_id += 1
+                          continue
+                      if number in records:
+                          duplicate += 1
+                      records[number] = issued
+                      if row.get('CaseStatus') in ('Issued', 'Closed'):
+                          source_class = row.get('CaseType'), row.get('CaseWorkclass')
+                          if source_class == ('Single Family Dwelling', 'Single Family Dwelling'):
+                              single_family_controls[number] = issued
+                          elif source_class == ('New Commercial Construction', 'New Commercial'):
+                              commercial_controls[number] = issued
+                  if page >= expected_pages:
+                      break
+              complete = (expected is not None and expected == total and len(records) == total
+                          and not any((missing_date, out_of_window, nonpermit, bad_id, duplicate)))
+              log(check=label, start=start, end_exclusive=end, outcome='verified' if complete else 'unverified',
+                  rows=total, server_total=expected, unique_ids=len(records), earliest_issue=earliest,
+                  latest_issue=latest, missing_issue=missing_date, out_of_window=out_of_window,
+                  nonpermit=nonpermit, unsupported_ids=bad_id, duplicate_ids=duplicate,
+                  pages=page, server_pages=expected_pages, statuses=statuses,
+                  workclasses=workclasses, permit_types=permit_types,
+                  single_family_controls=sorted(single_family_controls.items())[:5] if complete else [],
+                  commercial_controls=sorted(commercial_controls.items())[:5] if complete else [],
+                  id_date_sha256=sha256(dumps(sorted(records.items())).encode()).hexdigest() if complete else None)
+              return records if complete else None
+
+          first, second = [bounded_search(f'window_{i}', start, end)
+                           for i, (start, end) in enumerate(windows, 1)]
+          if first is None or second is None or not (first or second) or first.keys() & second.keys():
+              raise SystemExit('Richland has no verified repeatable issued-permit search in both tested windows')
+          if bounded_search('window_1_repeat', *windows[0]) != first:
+              raise SystemExit('Richland repeat returned a different permit identity or issue date set')
+          log(outcome='repeatable_issued_scope_verified', distinct_permits=len(first) + len(second))
+          PY
+          printf 'eligible=true\n' >> "$GITHUB_OUTPUT"
+      - name: Check the next P1 issuer, West Richland
+        if: steps.richland.outputs.eligible != 'true'
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from json import dumps
+          from time import sleep
+          from urllib.error import HTTPError, URLError
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+          from urllib.robotparser import RobotFileParser
+
+          host = 'https://www.westrichland.org'
+          source = host + '/162/Development-Services-Resources'
+          agent = 'WashingtonConstructionIntelligence/0.1 (public permit source diagnostic)'
+
+          class DirectOnly(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          class LinkLabels(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.current = None
+                  self.labels = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a' and dict(attrs).get('href'):
+                      self.current = []
+
+              def handle_data(self, value):
+                  if self.current is not None:
+                      self.current.append(value)
+
+              def handle_endtag(self, tag):
+                  if tag == 'a' and self.current is not None:
+                      self.labels.append(' '.join(' '.join(self.current).casefold().split()))
+                      self.current = None
+
+          opener = build_opener(DirectOnly)
+
+          def fetch(url, limit):
+              try:
+                  with opener.open(Request(url, headers={'User-Agent': agent}), timeout=15) as response:
+                      data = response.read(limit + 1)
+                      if len(data) > limit or response.headers.get('cf-mitigated', '').lower() == 'challenge':
+                          return None, b''
+                      return response.status, data
+              except HTTPError as error:
+                  return error.code, b''
+              except (TimeoutError, URLError):
+                  return None, b''
+
+          code, content = fetch(host + '/robots.txt', 65_536)
+          policy = RobotFileParser()
+          if code == 200:
+              rules = content.decode('utf-8-sig', errors='replace').splitlines()
+              if any('<html' in line.casefold() or '<!doctype' in line.casefold() for line in rules[:5]):
+                  raise SystemExit('West Richland robots response is not a robots document')
+              policy.parse(rules)
+          elif code in {404, 410}:
+              policy.allow_all = True
+          else:
+              print(dumps({'issuer': 'West Richland', 'robots_http': code, 'outcome': 'source_not_verified'}))
+              raise SystemExit(0)
+          delay = policy.crawl_delay(agent) or 0
+          rate = policy.request_rate(agent)
+          if rate:
+              delay = max(delay, rate.seconds / rate.requests)
+          if not policy.can_fetch(agent, source) or delay > 4:
+              print(dumps({'issuer': 'West Richland', 'outcome': 'publisher_policy_limited'}))
+              raise SystemExit(0)
+          if delay:
+              sleep(delay)
+          code, content = fetch(source, 1_000_000)
+          if code != 200:
+              print(dumps({'issuer': 'West Richland', 'official_page_http': code, 'outcome': 'source_not_verified'}))
+              raise SystemExit(0)
+          parser = LinkLabels()
+          parser.feed(content.decode('utf-8', errors='replace'))
+          labels = set(parser.labels)
+          forms = {label for label in labels if 'permit application' in label or 'building application' in label}
+          issue_candidates = {label for label in labels if any(term in label for term in
+                              ('issued permit', 'permits issued', 'permit activity', 'permit search', 'permit lookup'))}
+          outcome = 'source_not_verified'
+          if issue_candidates:
+              outcome = 'candidate_requires_verification'
+          elif forms and b'Development Services Resources' in content:
+              outcome = 'no_issued_register_on_page'
+          print(dumps({'issuer': 'West Richland', 'official_page_http': code, 'application_form_links': len(forms),
+                      'issued_or_lookup_link_candidates': len(issue_candidates),
+                      'outcome': outcome}))
+          PY
