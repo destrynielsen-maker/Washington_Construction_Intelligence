@@ -1,0 +1,99 @@
+name: Richland issued permit check (no deployment)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/collectors/richland.py'
+      - 'tests/test_richland.py'
+      - '.github/workflows/richland-production-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Collect the official sample and replay with existing history
+        env:
+          PYTHONPATH: src
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python - <<'PY'
+          import csv
+          from datetime import date
+          import json
+          import os
+          from pathlib import Path
+          import shutil
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+          from xml.etree import ElementTree
+
+          from washington_permits import pipeline
+          from washington_permits.classify import classify_permit
+          from washington_permits.collectors.richland import RichlandPermitCollector
+          from washington_permits.models import Permit
+          from washington_permits.storage import load_permits
+
+          collector = next(source for source in pipeline.COLLECTORS if isinstance(source, RichlandPermitCollector))
+          observed = collector.collect(today=date(2026, 12, 1))
+          controls = {'BLDRC-2026-01560': ('2026-11-16', 'SINGLE_FAMILY'),
+                      'BLDCC-2026-00466': ('2026-11-20', 'COMMERCIAL')}
+          permits = {permit.permit_number: classify_permit(permit) for permit in observed.permits}
+          assert observed.observed_count >= len(permits) == len(observed.permits)
+          assert all((permits[number].issued_date, permits[number].classification) == expected
+                     for number, expected in controls.items())
+          assert all(permit.qualifies and permit.owner is None and permit.contractor is None
+                     for permit in permits.values())
+          collected = {permit.key for permit in permits.values()}
+          planning = ('data/sepa-state.json', 'public/planning.html',
+                      'public/data/sepa-planning.json', 'public/data/sepa-planning.csv')
+
+          with TemporaryDirectory() as scratch:
+              root = Path(scratch)
+              for directory in ('data', 'public'):
+                  shutil.copytree(directory, root / directory)
+              ledger = root / 'data/permits.json'
+              before = load_permits(ledger)
+              feeds = sorted((root / 'public/feeds').glob('*.xml'))
+              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', return_value=observed):
+                  pipeline.run(root)
+                  first = load_permits(ledger)
+                  first_feeds = [feed.read_bytes() for feed in feeds]
+                  pipeline.run(root)
+                  final = load_permits(ledger)
+
+              assert set(first) == set(final) == set(before) | collected
+              assert all(before[key].to_dict() == final[key].to_dict() for key in before.keys() - collected)
+              assert all(first[key].first_seen_at == final[key].first_seen_at for key in collected)
+              assert [feed.read_bytes() for feed in feeds] == first_feeds
+              published = json.loads((root / 'public/data/permits.json').read_text(encoding='utf-8'))['permits']
+              published_keys = [Permit.from_dict(row).key for row in published]
+              with (root / 'public/data/permits.csv').open(encoding='utf-8', newline='') as stream:
+                  assert [row['key'] for row in csv.DictReader(stream)] == published_keys
+              assert len(published_keys) == len(set(published_keys)) and collected <= set(published_keys)
+              matches = {}
+              for feed in feeds:
+                  guids = [node.text for node in ElementTree.parse(feed).findall('.//item/guid')]
+                  assert len(guids) == len(set(guids)) and set(guids) <= set(published_keys)
+                  matches[feed.stem] = sorted(set(guids) & collected)
+              assert len(matches) == 5
+              assert all(Path(path).read_bytes() == (root / path).read_bytes() for path in planning)
+              print(json.dumps({'tested_head': os.environ['PR_HEAD'], 'tested_base': os.environ['PR_BASE'],
+                                'tested_merge': os.environ['GITHUB_SHA'], 'observed': observed.observed_count,
+                                'latest_issue_date': max(observed.observed_dates), 'qualifying': len(permits),
+                                'controls': controls, 'prior_issued_retained': len(before),
+                                'feed_matches': matches, 'sepa_bytes_preserved': True, 'production_writes': 0}))
+          PY
