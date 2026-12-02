@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|seattle|7131980-cn</guid>
+      <title>[Seattle] Allow a (1) new detached dwelling unit maintaining (2) existing detached units (no work)  per the land use code. Construct a one-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7131980-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7131980-CN
+Issued: 2026-12-01
+Address: 11518 ROOSEVELT WAY NE
+Contractor: 
+Valuation: 186290.0
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7110554-cn</guid>
       <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing detached dwelling with AADU to remain. Construct east two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110554-CN</link>
@@ -3092,7 +3106,7 @@ Units: 2</description>
 Score: 20
 Permit: 7133169-CN
 Issued: 2026-10-01
-Address: 6605 A 30TH AVE NW
+Address: 6607 30TH AVE NW
 Contractor: 
 Valuation: 779953.0
 Units: 2</description>
@@ -3106,7 +3120,7 @@ Units: 2</description>
 Score: 20
 Permit: 7109888-CN
 Issued: 2026-10-01
-Address: 6603 A 30TH AVE NW
+Address: 6603 30TH AVE NW
 Contractor: 
 Valuation: 726385.0
 Units: 2</description>
@@ -3489,20 +3503,6 @@ Contractor:
 Valuation: 402573.0
 Units: 1</description>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7134217-cn</guid>
-      <title>[Seattle] Construct detached garage accessory to existing one family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134217-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7134217-CN
-Issued: 2026-09-18
-Address: 7915 9TH AVE SW
-Contractor: 
-Valuation: 21654.0
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
