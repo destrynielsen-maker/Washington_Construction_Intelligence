@@ -1,0 +1,48 @@
+[
+  {
+    "period": "2026-07",
+    "url": "https://www.wwcowa.gov/document_center/commdev/Building%20Permit%20Activity/2026/July%202026.pdf?t=202608031155390",
+    "source_pdf_sha256": "ead295eddd81dfab0ab400c49e7ae4e391c4a09e87bbf2b7fc28bcb0f1904f76",
+    "rows": 47,
+    "pair_sha256": "0c9accb5659590234b122eed7d67c759c8d00166793ad94d722bbd80bd9d4174",
+    "page_sha256": [
+      "acd16a0e0b0e05b4c1d0d0471f5d4f35d83ac13f3180852629a4bb056df8b45d",
+      "ecf18d68624a2ea6165238bbd9fcc24abe058bbd0c812cc1de286604425bc4ea",
+      "bcf3a77ea45a7cdd4e670b88d1dd1de6a401ff0fd79f7bcb6a28af2404af746e",
+      "44b0e91238a1d85ce7e6e8b4e0efacf5921fb8395eb92c12d6206170fa876a15",
+      "571fdfcd70cb362e2a08f0c13b6e69e529385466bb5c85c790fe0a561dd9eacb",
+      "af6e8227b763395694aeda517b27aee00d0f4226499a551490bab5f577d9c87c"
+    ]
+  },
+  {
+    "period": "2026-08",
+    "url": "https://www.wwcowa.gov/document_center/commdev/Building%20Permit%20Activity/2026/August%202026.pdf?t=202609011327570",
+    "source_pdf_sha256": "54132bb4a4dc48e00bddf43176e7d1ec3691b608ce4dca2c82e9830a962cc50f",
+    "rows": 54,
+    "pair_sha256": "e1aeb260ffc18a50b0f1c730e095c3fd3264bab4dc61c55677b2c81f368b610e",
+    "page_sha256": [
+      "695f248ee9b7a51848e9deb9bf301c60273602eae425561cfb6c5cd319575b01",
+      "ac2c7a406b3fc2eb66ec6a10f876ca8ca2eb754ab2c2c99d06b9b88cad0a0d2d",
+      "28867c441fed90a1f8eec7f96932155faa31dc71de9ac1ac33608dcd552d9846",
+      "c132959d48247cddee5b38302015de7249a6ffb0a38bd8e8cf6af9d0d60fd451",
+      "a993974c38f82ff37fcb095ec5ac297853b7deb37dbe2afc840c80ce192935f3",
+      "93078c3e657be217f5ee18cd07debebf3e75bc4183224ebdc40d82b0803bb891",
+      "824020045f1d178cfffee8c524bd5d80fd3bbdf8d85083847685e3fab719e6ea"
+    ]
+  },
+  {
+    "period": "2026-10",
+    "url": "https://www.wwcowa.gov/document_center/commdev/Building%20Permit%20Activity/2026/October%202026.pdf?t=202611021152430",
+    "source_pdf_sha256": "6aa382a530aa59718fa67261d91b15b4afe0c944d2d59248b39ef47a77f90da2",
+    "rows": 42,
+    "pair_sha256": "aff4fa85a102c869642acbc1fd6b84773feeebe1cc62c5ba0520f03ec77400d1",
+    "page_sha256": [
+      "ff1da99b45e1111187bb7b0abee35d2067b6e39d3ce213dd1577fb9fa76957ef",
+      "5a9cc9b52ad32932683f9884a94de237ad84ea0ff1ef23e3a98363a7d342a8fe",
+      "f703d3c2da1c164b7f3ac17e03aa6fd20e6ebe243ddf707738988a1114eedc83",
+      "ee26005383226916fe71f3c33cadc48896fe0c6d409dcc11d6f199e709214b2d",
+      "91df7d20c39dd09ffae030f360dee01780601bd9d124c7414ee937bb60895ada",
+      "b8c66a6ad49424bf6ced143da8045482c01131dc3f2470a765c57a62c851fb0d"
+    ]
+  }
+]

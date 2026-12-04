@@ -1,0 +1,28 @@
+name: Walla Walla County scan validation
+
+on:
+  push:
+    branches: [diagnostic/walla-walla-county-scans]
+    paths:
+      - '.github/workflows/wa-walla-county-scan-validation.yml'
+      - 'scripts/diagnostics/walla-county/**'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/diagnostics/walla-county
+      - name: Prepare the temporary OCR tooling
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng
+      - name: Compare cropped report scans to verified permit IDs and issue dates
+        working-directory: scripts/diagnostics/walla-county
+        run: python3 walla_county_scan_check.py --controls controls.json --fixtures fixtures
