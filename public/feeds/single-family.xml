@@ -5,6 +5,62 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7122081-cn</guid>
+      <title>[Seattle] Construct NE one-family dwelling  per plan. (Establish use as single-family dwelling units  per land use code. Construct (4) one-family dwelling per plan. Review and processing for four records under 7106187-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7122081-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7122081-CN
+Issued: 2026-12-02
+Address: 3626 A DENSMORE AVE N
+Contractor: 
+Valuation: 352453.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7122080-cn</guid>
+      <title>[Seattle] Construct SE one-family dwelling  per plan. (Establish use as single-family dwelling units  per land use code. Construct (4) one-family dwelling per plan. Review and processing for four records under 7106187-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7122080-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7122080-CN
+Issued: 2026-12-02
+Address: 3624 A DENSMORE AVE N
+Contractor: 
+Valuation: 352453.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7122079-cn</guid>
+      <title>[Seattle] Construct NW one-family dwelling  per plan. (Establish use as single-family dwelling units  per land use code. Construct (4) one-family dwelling per plan. Review and processing for four records under 7106187-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7122079-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7122079-CN
+Issued: 2026-12-02
+Address: 3626 B DENSMORE AVE N
+Contractor: 
+Valuation: 326983.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7106187-cn</guid>
+      <title>[Seattle] Construct SW one-family dwelling  per plan. (Establish use as single-family dwelling units  per land use code. Construct (4) one-family dwelling per plan. Review and processing for four records under 7106187-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7106187-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7106187-CN
+Issued: 2026-12-02
+Address: 3624 B DENSMORE AVE N
+Contractor: 
+Valuation: 326983.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|pasco|b26-1358</guid>
       <title>[Pasco] New single-family dwelling</title>
       <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
@@ -3447,62 +3503,6 @@ Contractor:
 Valuation: 402767.0
 Units: </description>
       <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7112263-cn</guid>
-      <title>[Seattle] Construct new NW one family dwelling (SFR 1)  per plan.  (Establish use as detached housing units  per land use code.  Construct (4) one family dwellings  per plan.   Review and processing for (4) records under 7112263-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112263-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7112263-CN
-Issued: 2026-08-25
-Address: 3933 SW SOUTHERN ST
-Contractor: 
-Valuation: 411630.0
-Units: 1</description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7124129-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per the land use code. Construct a new one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7124129-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7124129-CN
-Issued: 2026-08-24
-Address: 4212 43RD AVE NE
-Contractor: 
-Valuation: 889532.0
-Units: 1</description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7148653-cn</guid>
-      <title>[Seattle] Construct detached garage to replace existing  accessory to one-family dwelling  subject to field inspection [STFI].</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148653-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7148653-CN
-Issued: 2026-08-24
-Address: 4311 THACKERAY PL NE
-Contractor: 
-Valuation: 50000.0
-Units: </description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7137276-cn</guid>
-      <title>[Seattle] Construct east one-family dwelling  per plan (Allow housing for two new detached dwelling units  per land use code. Existing detached dwelling to remain. Construct (2) one-family dwellings  per plan. Review &amp; process for (2) records under 7120935-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7137276-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7137276-CN
-Issued: 2026-08-24
-Address: 3814 24TH AVE W
-Contractor: 
-Valuation: 418548.0
-Units: 1</description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
