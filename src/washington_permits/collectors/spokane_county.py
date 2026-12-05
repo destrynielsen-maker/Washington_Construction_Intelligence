@@ -20,6 +20,7 @@ ITEM_URL = f"https://www.arcgis.com/home/item.html?id={ITEM_ID}"
 DOWNLOAD_URL = f"https://www.arcgis.com/sharing/rest/content/items/{ITEM_ID}/data"
 SOURCE_NAME = "Spokane County GIS Building and Planning Permits (CC BY)"
 COUNTY = "Spokane County"
+COUNTY_NOTE = "Status-confirmed county issue dates in the last 120 days. Unambiguous new-building work only."
 OLE_SIGNATURE = bytes.fromhex("d0cf11e0a1b11ae1")
 MAX_BYTES = 20_000_000
 ID_PATTERN = re.compile(r"[A-Z][A-Z0-9-]{4,39}", re.ASCII | re.IGNORECASE)
@@ -139,7 +140,9 @@ def _category(permit_type: str, description: str) -> str | None:
     return category
 
 
-def parse_rows(rows, *, today: date, digest: str) -> CollectionResult:
+def parse_rows(
+    rows, *, today: date, digest: str, jurisdiction: str = COUNTY, note: str = COUNTY_NOTE,
+) -> CollectionResult:
     rows = iter(rows)
     headers = tuple(_text(value) for value in next(rows, ()))
     if len(headers) != len(set(headers)) or any(field not in headers for field in FIELDS):
@@ -151,10 +154,10 @@ def parse_rows(rows, *, today: date, digest: str) -> CollectionResult:
     disputed = set()
 
     for row in rows:
-        issue, final, number, status, description, address, work, jurisdiction = (
+        issue, final, number, status, description, address, work, row_jurisdiction = (
             _text(row[index]) for index in columns
         )
-        if jurisdiction.casefold() != COUNTY.casefold():
+        if row_jurisdiction.casefold() != jurisdiction.casefold():
             continue
         issued = _day(issue)
         finaled = _day(final)
@@ -183,7 +186,7 @@ def parse_rows(rows, *, today: date, digest: str) -> CollectionResult:
         if not category or not address:
             continue
         permits[identity] = Permit(
-            state="WA", jurisdiction=COUNTY, permit_number=number, issued_date=issued.isoformat(),
+            state="WA", jurisdiction=jurisdiction, permit_number=number, issued_date=issued.isoformat(),
             permit_type=f"{category} / New", building_use=category, project_name=TITLES[category],
             address=address, units=1 if category == "Single Family" else None, status=status,
             source_name=SOURCE_NAME, source_url=ITEM_URL,
@@ -197,13 +200,31 @@ def parse_rows(rows, *, today: date, digest: str) -> CollectionResult:
 
     verified_dates = sorted({signature[0].isoformat() for identity, signature in seen.items() if identity not in disputed})
     if not verified_dates:
-        raise ValueError("Spokane County workbook contains no verifiable recent county-issued permits")
+        scope = "county-issued" if jurisdiction == COUNTY else f"{jurisdiction} issued"
+        raise ValueError(f"Spokane County workbook contains no verifiable recent {scope} permits")
     return CollectionResult(
-        COUNTY, [permit for identity, permit in permits.items() if identity not in disputed], ITEM_URL,
-        "Status-confirmed county issue dates in the last 120 days. Unambiguous new-building work only."
-        + (f" Excluded {len(disputed)} conflicting identities." if disputed else ""),
+        jurisdiction, [permit for identity, permit in permits.items() if identity not in disputed], ITEM_URL,
+        note + (f" Excluded {len(disputed)} conflicting identities." if disputed else ""),
         observed_count=len(seen) - len(disputed), observed_dates=verified_dates,
     )
+
+
+def collect_workbook(session, *, today: date | None, parse) -> CollectionResult:
+    import xlrd
+
+    data = download_workbook(session)
+    workbook = xlrd.open_workbook(file_contents=data, on_demand=True)
+    try:
+        sheet = workbook.sheet_by_name("Permits")
+        if not 2 <= sheet.nrows < 65536:
+            raise ValueError("Spokane County workbook is empty or hit the legacy Excel row limit")
+        return parse(
+            (sheet.row_values(index) for index in range(sheet.nrows)),
+            today=today or datetime.now(ZoneInfo("America/Los_Angeles")).date(),
+            digest=hashlib.sha256(data).hexdigest(),
+        )
+    finally:
+        workbook.release_resources()
 
 
 class SpokaneCountyCollector:
@@ -213,21 +234,7 @@ class SpokaneCountyCollector:
     lookback_days = 120
 
     def collect(self, session=None, *, today: date | None = None) -> CollectionResult:
-        import xlrd
-
         if session is None:
             with new_session() as session:
                 return self.collect(session, today=today)
-        data = download_workbook(session)
-        workbook = xlrd.open_workbook(file_contents=data, on_demand=True)
-        try:
-            sheet = workbook.sheet_by_name("Permits")
-            if not 2 <= sheet.nrows < 65536:
-                raise ValueError("Spokane County workbook is empty or hit the legacy Excel row limit")
-            return parse_rows(
-                (sheet.row_values(index) for index in range(sheet.nrows)),
-                today=today or datetime.now(ZoneInfo("America/Los_Angeles")).date(),
-                digest=hashlib.sha256(data).hexdigest(),
-            )
-        finally:
-            workbook.release_resources()
+        return collect_workbook(session, today=today, parse=parse_rows)

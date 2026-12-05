@@ -31,3 +31,30 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+
+      - name: Verify the Rockford official workbook on the hosted runner
+        if: github.head_ref == 'collector/rockford-issued'
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          from unittest.mock import patch
+
+          from washington_permits.collectors.base import new_session
+          from washington_permits.collectors.rockford import RockfordCollector
+          from washington_permits.collectors.spokane_county import SpokaneCountyCollector, download_workbook
+
+          with new_session() as session:
+              native = download_workbook(session)
+              with patch("washington_permits.collectors.spokane_county.download_workbook", return_value=native):
+                  county = SpokaneCountyCollector().collect(session)
+                  rockford = RockfordCollector().collect(session)
+          town_ids = {p.permit_number: p.issued_date for p in rockford.permits}
+          assert town_ids["B2605834"] == "2026-10-21", town_ids
+          assert all(p.jurisdiction == "Rockford" for p in rockford.permits)
+          assert all(p.jurisdiction == "Spokane County" for p in county.permits)
+          assert not set(town_ids).intersection(p.permit_number for p in county.permits)
+          assert any(p.permit_number == "B2606298" and p.issued_date == "2026-12-03" for p in county.permits)
+          print(f"Official Rockford issue IDs/dates: {town_ids}; native county qualified count: {len(county.permits)}")
+          print(f"Rockford issue coverage ends {max(rockford.observed_dates)}")
+          PY
