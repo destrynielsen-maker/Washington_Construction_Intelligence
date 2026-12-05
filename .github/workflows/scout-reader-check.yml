@@ -1,0 +1,53 @@
+name: Eastern Washington Scout export check (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/dashboard.py'
+      - 'tests/test_dashboard_csv.py'
+      - '.github/workflows/scout-reader-check.yml'
+permissions:
+  contents: read
+jobs:
+  exports:
+    if: github.head_ref == 'export/scout-eastern-washington' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check CSV safety, eastern scope and HTML parity
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -p test_dashboard_csv.py -v
+      - name: Reconcile a real Spokane County control with the statewide snapshot
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import csv
+          import json
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from washington_permits.dashboard import write_public_data
+          from washington_permits.models import Permit
+
+          payload = json.loads(Path('public/data/permits.json').read_text())
+          original = [Permit.from_dict(row) for row in payload['permits']]
+          with TemporaryDirectory() as folder:
+              public = Path(folder)
+              write_public_data(public, original, [], payload['generated_at'])
+              data = public / 'data'
+              scoped = json.loads((data / 'scout-spokane-county.json').read_text())['permits']
+              with (data / 'scout-spokane-county.csv').open(newline='', encoding='utf-8') as stream:
+                  rows = list(csv.DictReader(stream))
+              assert [row['key'] for row in scoped] == [row['key'] for row in rows]
+              official = next(row for row in scoped if row['permit_number'] == 'B2606298')
+              assert official['issued_date'] == '2026-12-03'
+              published = json.loads((data / 'permits.json').read_text())['permits']
+              assert [Permit.from_dict(row).key for row in published] == [p.key for p in original if p.qualifies]
+              print(f'Spokane County scoped IDs {len(scoped)}. Official control {official["permit_number"]}, {official["issued_date"]}.')
