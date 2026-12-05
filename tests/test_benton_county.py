@@ -78,6 +78,19 @@ class BentonCountyTests(unittest.TestCase):
         self.assertEqual(Counter(classify_permit(p).classification for p in records),
                          {'SINGLE_FAMILY': 1, 'COMMERCIAL': 1})
 
+    def test_unverified_sob_id_counts_toward_total_but_not_coverage(self):
+        valid = row('BLDR-2026-0094')
+        unverified = row('MECR-22026-0073', 'SOB')
+        permits, observed, skipped = parse([HEADER + valid + unverified + total(2)], report(), DIGEST)
+        self.assertEqual([p.permit_number for p in permits], ['BLDR-2026-0094'])
+        self.assertEqual(observed, [('BLDR-2026-0094', '2026-10-26')])
+        self.assertEqual(skipped, 1)
+        for contents in (unverified + unverified + total(2),
+                         valid + unverified + total(1),
+                         row('MECR-22026-0073', 'SFD') + total(1)):
+            with self.assertRaises(ValueError):
+                parse([HEADER + contents], report(), DIGEST)
+
     def test_rejects_duplicate_rows_bad_scoped_issuance_and_wrong_grand_total(self):
         valid = row('BLDR-2026-0094')
         wrong = row('BLDR-2026-0095', date_issued='10-29-2029')

@@ -42,6 +42,28 @@ class OkanoganCountyTests(TestCase):
         self.assertEqual(permit.raw['square_feet'], 5835)
         self.assertEqual(permit.source_url, URL + '#page=1')
 
+    def test_recent_reports_allow_full_dates_and_preserve_issuer_week_controls(self):
+        cases = (
+            (3, "11/16/2026 -11/20/2026", "11/17/2026", date(2026, 11, 20)),
+            (4, "11/23/2026 TO 11/30/2026", "11/30/2026", date(2026, 11, 30)),
+        )
+        for week, period, issued, expected_end in cases:
+            header = HEADER.replace("WEEK 1", f"WEEK {week}").replace("2-6, 2026", period)
+            body = 'RESIDENTIAL ACCESSORY STRUCTURE\n' + row('26-0001', issued=issued)
+            permits, observed, end = parse([header + body + FOOTER], NOVEMBER, week,
+                                          date(2026, 12, 3), URL, 'fixture')
+            self.assertEqual((permits, len(observed), end), ([], 1, expected_end))
+            for wrong_period, in_period, error in (
+                ("11/23/2025 TO 11/30/2025", "11/24/2025", "Unrecognized Okanogan County issued-report period"),
+                ("11/30/2026 TO 12/01/2026", "11/30/2026", "Unrecognized Okanogan County issued-report period"),
+                ("11/1/2026 TO 11/30/2026", "11/17/2026", "outside supported limits"),
+            ):
+                wrong_header = header.replace(period, wrong_period)
+                wrong_body = 'RESIDENTIAL ACCESSORY STRUCTURE\n' + row('26-0001', issued=in_period)
+                with self.assertRaisesRegex(ValueError, error):
+                    parse([wrong_header + wrong_body + FOOTER], NOVEMBER, week,
+                          date(2026, 12, 3), URL, 'fixture')
+
     def test_rejects_rows_at_wrong_date_duplicate_identity_and_bad_pdf_headers(self):
         valid = 'SINGLE FAMILY DWELLING\n' + row('26-0001')
         conflicts = (
