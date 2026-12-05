@@ -2287,6 +2287,20 @@ Units: </description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|rockford|b2605834</guid>
+      <title>[Rockford] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2605834
+Issued: 2026-10-21
+Address: 537 S 2ND ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2603758</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3487,20 +3501,6 @@ Issued: 2026-09-17
 Address: 9715 A EVANSTON AVE N
 Contractor: 
 Valuation: 284270.0
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7127600-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (SFR2)  per plan. (Establish use as housing for two detached dwelling units  per land use code. Existing detached dwelling to remain (SFR1). Construct two new one-family dwellings  per plan. Review and processing for 2 records under 7127600-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127600-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7127600-CN
-Issued: 2026-09-17
-Address: 9715 EVANSTON AVE N
-Contractor: 
-Valuation: 273116.0
 Units: 1</description>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>

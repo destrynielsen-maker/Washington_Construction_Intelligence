@@ -3099,6 +3099,20 @@ Units: </description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|rockford|b2605834</guid>
+      <title>[Rockford] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2605834
+Issued: 2026-10-21
+Address: 537 S 2ND ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7117265-cn</guid>
       <title>[Seattle] Construct SOUTH two-family dwelling  per plan. [Establish use as housing for one and two attached dwelling units  per land use code. Construct one- and two-family dwellings  per plan. Review and processing for (2) construction records under 7117265-CN.]</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7117265-CN</link>
@@ -3488,20 +3502,6 @@ Address: 5621 44TH AVE SW
 Contractor: 
 Valuation: 425345.0
 Units: 1</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7124181-cn</guid>
-      <title>[Seattle] Construct east two-family dwelling (Establish use as housing for two attached dwelling units and two detached dwelling units  per land use code.  Construct (2) one-family dwellings &amp; (1) two-family dwelling  per plan.  Review &amp; process for (3) records under 7124181-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7124181-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7124181-CN
-Issued: 2026-10-13
-Address: 5623 A 44TH AVE SW
-Contractor: 
-Valuation: 466515.0
-Units: 2</description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
