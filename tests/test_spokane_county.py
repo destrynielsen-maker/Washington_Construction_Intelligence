@@ -1,0 +1,121 @@
+from datetime import date
+import unittest
+from unittest.mock import MagicMock
+
+from washington_permits.classify import classify_permit
+from washington_permits.collectors.spokane_county import (
+    DOWNLOAD_URL,
+    FIELDS,
+    ITEM_ID,
+    OLE_SIGNATURE,
+    download_workbook,
+    parse_rows,
+)
+
+
+TODAY = date(2026, 12, 3)
+
+
+def row(number, issued, work, description, *, status="ISSUED", final="", issuer="Spokane County"):
+    return [issued, final, number, status, description, "10 TEST ROAD", work, issuer]
+
+
+class SpokaneCountyTests(unittest.TestCase):
+    def test_requires_county_and_post_issue_status_and_explicit_new_scope(self):
+        observed = (
+            row("B2606983", "2026-11-19", "Residential New Dwelling", "NEW SINGLE FAMILY DWELLING"),
+            row("B2605460", "2026-11-25", "Residential New Dwelling", "NEW DUPLEX"),
+            row("B2602432", "2026-08-17", "Commercial/Multi Family New Building", "CONSTRUCT NEW SCHOOL"),
+            row("B2606050", "2026-11-10", "Commercial/Multi Family New Building", "CONSTRUCT DETACHED BUILDING"),
+            row("B2607223", "2026-12-01", "Plumbing", "NEW FIXTURES", status="READY TO ISSUE"),
+            row("B2603249", "2026-09-09", "Grading", "NEW GRADING", status="IN PROCESS"),
+            row("B2607224", "2026-12-01", "Residential New Dwelling", "NEW SINGLE FAMILY", issuer="Spokane Valley"),
+            row("B2607225", "2026-12-02", "Residential New Dwelling", "NEW SINGLE FAMILY", status="CANCELLED"),
+            row("B2607226", "2026-12-02", "Residential New Dwelling", "NEW SINGLE FAMILY", status="CLOSED"),
+            row("B2607227", "2026-12-01", "Residential New Dwelling", "NEW SINGLE FAMILY", status="FINALED", final="2026-11-30"),
+            row("B2607228", "2026-12-01", "Residential New Dwelling", "NEW SINGLE FAMILY", status="FINALED", final="2026-12-02"),
+            row("B2607229", "2026-12-01", "Residential New Dwelling", "NEW SINGLE FAMILY HOME AND ATTACHED ADU"),
+            row("B2607230", "2026-12-02", "Residential New Dwelling", "NEW SINGLE FAMILY RESIDENCE ADDITION"),
+            row("B2607231", "2026-08-05", "Residential New Dwelling", "NEW SINGLE FAMILY DWELLING"),
+        )
+
+        result = parse_rows([FIELDS, *observed], today=TODAY, digest="control")
+        self.assertEqual(result.observed_count, 7)
+        self.assertEqual(max(result.observed_dates), "2026-12-02")
+        self.assertEqual(
+            {p.permit_number: classify_permit(p).classification for p in result.permits},
+            {
+                "B2606983": "SINGLE_FAMILY",
+                "B2605460": "MULTIFAMILY",
+                "B2602432": "COMMERCIAL",
+                "B2607228": "SINGLE_FAMILY",
+            },
+        )
+        one = result.permits[0]
+        self.assertEqual(one.key, "WA|spokane county|b2606983")
+        self.assertIsNone(one.valuation)
+        self.assertIsNone(one.contractor)
+
+    def test_excludes_conflicting_ids_and_preserves_identical_duplicates(self):
+        permit = row("B2606983", "2026-11-19", "Residential New Dwelling", "NEW SFD")
+        conflict = row("B2606983", "2026-11-20", "Residential New Dwelling", "NEW SFD")
+        other = row("B2605460", "2026-11-25", "Residential New Dwelling", "NEW DUPLEX")
+
+        result = parse_rows([FIELDS, permit, conflict, other, other], today=TODAY, digest="control")
+        self.assertEqual(result.observed_count, 1)
+        self.assertEqual([p.permit_number for p in result.permits], ["B2605460"])
+        self.assertIn("1 conflicting", result.note)
+
+    def test_principal_new_dwellings_can_include_incidental_work(self):
+        source = "Residential New Dwelling"
+        observations = [
+            row("B2604380", "2026-09-11", source, "NEW SINGLE FAMILY RESIDENCE WITH GARAGE AND ROOF SOLAR"),
+            row("B2606689", "2026-11-17", source, "DEMO EXISTING HOUSE AND CONSTRUCT NEW SFR WITH GARAGE"),
+            row("B2607232", "2026-12-02", source, "SOLAR ON EXISTING SINGLE-FAMILY RESIDENCE"),
+            row("B2607233", "2026-12-02", source, "NEW SINGLE FAMILY RESIDENCE ADDITION AND SOLAR"),
+            row("B2607234", "2026-12-02", source, "NEW ONE-STORY SINGLE-FAMILY RESIDENCE 1-UNIT"),
+            row("B2607235", "2026-12-02", source, "NEW SINGLE-FAMILY RESIDENCE OR DUPLEX"),
+            row("B2607236", "2026-12-02", source, "DEMOLISH EXISTING SINGLE-FAMILY RESIDENCE"),
+        ]
+        result = parse_rows([FIELDS, *observations], today=TODAY, digest="control")
+        self.assertEqual([p.permit_number for p in result.permits], ["B2604380", "B2606689", "B2607234"])
+
+    def test_disputed_final_status_does_not_depend_on_row_order(self):
+        source = "Residential New Dwelling"
+        initial = row("B2607219", "2026-11-19", source, "NEW SFD")
+        final = row("B2607219", "2026-11-19", source, "NEW SFD", status="FINALED", final="2026-11-23")
+        other = row("B2605460", "2026-11-25", source, "NEW DUPLEX")
+        for order in ([initial, final], [final, initial]):
+            result = parse_rows([FIELDS, *order, other], today=TODAY, digest="control")
+            self.assertEqual([p.permit_number for p in result.permits], ["B2605460"])
+
+    def test_bad_schema_and_unverifiable_result_fail(self):
+        with self.assertRaisesRegex(ValueError, "expected permit columns"):
+            parse_rows([("Permit Number", "Final Date")], today=TODAY, digest="control")
+        with self.assertRaisesRegex(ValueError, "no verifiable recent county-issued"):
+            parse_rows([FIELDS], today=TODAY, digest="control")
+
+    def test_allows_only_the_same_arcgis_workbook_redirect(self):
+        session = MagicMock()
+        redirects = MagicMock()
+        redirects.__enter__.return_value = redirects
+        redirects.status_code = 302
+        redirects.headers = {
+            "Location": f"/itemdata/{'a' * 32}/{ITEM_ID}/BuildingAndPlanningPermits.xls?signature=fixture",
+        }
+        workbook = MagicMock()
+        workbook.__enter__.return_value = workbook
+        workbook.status_code = 200
+        workbook.headers = {"Content-Length": str(len(OLE_SIGNATURE))}
+        workbook.iter_content.return_value = [OLE_SIGNATURE]
+        session.get.side_effect = [redirects, workbook]
+
+        self.assertEqual(download_workbook(session), OLE_SIGNATURE)
+        self.assertEqual(session.get.call_args_list[0].args[0], DOWNLOAD_URL)
+        self.assertFalse(session.get.call_args_list[1].kwargs["allow_redirects"])
+        redirects.headers["Location"] = "https://other.example/BuildingAndPlanningPermits.xls"
+        session.get.reset_mock(side_effect=True)
+        session.get.return_value = redirects
+        with self.assertRaisesRegex(ValueError, "outside the expected ArcGIS path"):
+            download_workbook(session)
+        session.get.assert_called_once()
