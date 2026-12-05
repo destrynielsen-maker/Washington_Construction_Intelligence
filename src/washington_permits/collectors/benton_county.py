@@ -28,6 +28,7 @@ FIELDS = ('Date Issued', 'Permit #', 'Permit Type', 'Tax Parcel', 'Street Addres
           'Owner', 'Description of Work', 'Valuation', 'Contractor')
 ISSUE = re.compile(r'\d{2}-\d{2}-\d{4}')
 PERMIT_NUMBER = re.compile(r'(?:\d{4,7}|[A-Z]{2,6}-\d{4}-\d+)')
+MALFORMED_SOB_ID = re.compile(r'MECR-\d{5}-\d+')
 AMOUNT = re.compile(r'[\d,]+\.\d{2}')
 # County legend separates SFD/NC from dwelling and commercial repair/addition.
 NEW_TYPES = {'SFD': 'Single Family', 'NC': 'Commercial'}
@@ -166,10 +167,16 @@ def parse(pages, report: ReportLink, digest: str):
                     or abs(block[1][0] - columns['Permit Type']) > 2.1):
                 raise ValueError('unrecognized Benton County permit ID or permit type column')
             number, code = re.sub(r'\s*-\s*', '-', block[0][1]), block[1][1]
-            if not PERMIT_NUMBER.fullmatch(number) or not re.fullmatch(r'[A-Z]{2,12}', code) or number in raw_ids:
+            malformed_sob = code == 'SOB' and MALFORMED_SOB_ID.fullmatch(number)
+            if ((not PERMIT_NUMBER.fullmatch(number) and not malformed_sob)
+                    or not re.fullmatch(r'[A-Z]{2,12}', code) or number in raw_ids):
                 raise ValueError('invalid or duplicate Benton County permit identity or type')
             raw_ids.add(number)
             issued = datetime.strptime(stamp, '%m-%d-%Y').date()
+            if malformed_sob:
+                # Reconcile the printed total without publishing an unverified permit identity.
+                skipped += 1
+                continue
             if not report.start <= issued <= report.end:
                 if code in NEW_TYPES:
                     raise ValueError('Benton County new-building issue date is outside the linked month')
