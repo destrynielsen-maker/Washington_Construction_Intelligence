@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-05T22:02:33+00:00",
+  "issuer": "Moses Lake",
+  "source_date_start": "2026-09-07",
+  "source_date_end": "2026-12-05",
+  "permits": [
+    {
+      "key": "WA|moses lake|bld2026-0488",
+      "state": "WA",
+      "jurisdiction": "Moses Lake",
+      "permit_number": "BLD2026-0488",
+      "issued_date": "2026-10-07",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single family dwelling",
+      "address": "519 N RUDDY ST, Moses Lake, WA, 98837",
+      "contractor": null,
+      "units": 1,
+      "valuation": null,
+      "score": 15,
+      "source_url": "https://moseslakewa.gov/Archive.aspx?ADID=1585",
+      "source_name": "City of Moses Lake Building Permit Archive",
+      "status": "Issued"
+    }
+  ]
+}

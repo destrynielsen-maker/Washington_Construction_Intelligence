@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-05T22:02:33+00:00",
+  "issuer": "Othello",
+  "source_date_start": "2026-09-07",
+  "source_date_end": "2026-12-05",
+  "permits": [
+    {
+      "key": "WA|othello|bld2026-0088",
+      "state": "WA",
+      "jurisdiction": "Othello",
+      "permit_number": "BLD2026-0088",
+      "issued_date": "2026-09-28",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single-family dwelling",
+      "address": "1234 E MT HOOD ST, OTHELLO",
+      "contractor": null,
+      "units": 1,
+      "valuation": 248062.93,
+      "score": 15,
+      "source_url": "https://www.othellowa.gov/media/Building-and-Planning/Building%20Permit%20Reports/Building%20Permit%20Reports%202026/2026.09#page=1",
+      "source_name": "City of Othello Building Permit Reports",
+      "status": "Issued"
+    }
+  ]
+}

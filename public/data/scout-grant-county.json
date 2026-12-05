@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-05T22:02:33+00:00",
+  "issuer": "Grant County",
+  "source_date_start": "2026-09-07",
+  "source_date_end": "2026-12-05",
+  "permits": [
+    {
+      "key": "WA|grant county|bf 26-0491",
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "permit_number": "BF 26-0491",
+      "issued_date": "2026-11-19",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single family building",
+      "address": "5336 Road 6.9 NE Moses Lake",
+      "contractor": null,
+      "units": 1,
+      "valuation": 575659.62,
+      "score": 20,
+      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446",
+      "source_name": "Grant County Weekly Issued Building Permits",
+      "status": "Issued"
+    },
+    {
+      "key": "WA|grant county|bf 26-0464",
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "permit_number": "BF 26-0464",
+      "issued_date": "2026-11-16",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single family building",
+      "address": "9351 NE NEPPEL RD Moses Lake",
+      "contractor": null,
+      "units": 1,
+      "valuation": 658952.65,
+      "score": 20,
+      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446",
+      "source_name": "Grant County Weekly Issued Building Permits",
+      "status": "Issued"
+    },
+    {
+      "key": "WA|grant county|bf 26-0470",
+      "state": "WA",
+      "jurisdiction": "Grant County",
+      "permit_number": "BF 26-0470",
+      "issued_date": "2026-11-12",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single family building",
+      "address": "23431 NW CLIFF VIEW DR Quincy",
+      "contractor": null,
+      "units": 1,
+      "valuation": 461692.02,
+      "score": 15,
+      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17383",
+      "source_name": "Grant County Weekly Issued Building Permits",
+      "status": "Issued"
+    }
+  ]
+}
