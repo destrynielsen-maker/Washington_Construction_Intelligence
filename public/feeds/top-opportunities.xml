@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7143991-cn</guid>
+      <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143991-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7143991-CN
+Issued: 2026-12-03
+Address: 7516 32ND AVE NE
+Contractor: 
+Valuation: 701705.0
+Units: 2</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldcc-2026-00493</guid>
       <title>[Richland] New Commercial Construction</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/c6061a74-876e-4d41-91c6-5861c888969e</link>
@@ -3488,20 +3502,6 @@ Address: 112 NW 83RD ST
 Contractor: 
 Valuation: 49181.0
 Units: 1</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7112792-cn</guid>
-      <title>[Seattle] Construct two-family dwelling (Proposed SFR+AADU)  per plan. ([LAND USE DESCRIPTION] Construct (1) new two-family dwelling and alterations to (1) existing one-family dwelling  per plan. Review and processing for (2) records under 7112792-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112792-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7112792-CN
-Issued: 2026-06-25
-Address: 114 NW 83RD ST
-Contractor: 
-Valuation: 406112.0
-Units: 3</description>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

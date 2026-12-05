@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7143991-cn</guid>
+      <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143991-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7143991-CN
+Issued: 2026-12-03
+Address: 7516 32ND AVE NE
+Contractor: 
+Valuation: 701705.0
+Units: 2</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7173471-cn</guid>
+      <title>[Seattle] Construct unheated storage shed on thickened slab  accessory to existing one-family dwelling  Subject to Field Inspection (STFI). Remove existing shed.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7173471-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7173471-CN
+Issued: 2026-12-03
+Address: 6614 28TH AVE S
+Contractor: 
+Valuation: 35000.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7122081-cn</guid>
       <title>[Seattle] Construct NE one-family dwelling  per plan. (Establish use as single-family dwelling units  per land use code. Construct (4) one-family dwelling per plan. Review and processing for four records under 7106187-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7122081-CN</link>
@@ -3475,34 +3503,6 @@ Contractor:
 Valuation: 702744.0
 Units: 2</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7123347-cn</guid>
-      <title>[Seattle] Construct west two-family dwelling. Establish use as housing for two attached dwelling units  per land use code.  Construct (2) two-family dwellings  per plan.  Review &amp; process for two records under 7123347-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7123347-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7123347-CN
-Issued: 2026-09-24
-Address: 8816 38TH AVE SW
-Contractor: 
-Valuation: 709103.0
-Units: 2</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7135854-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling unit to remain. Construct new one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7135854-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7135854-CN
-Issued: 2026-09-23
-Address: 1414 S BENNETT ST
-Contractor: 
-Valuation: 287134.0
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
