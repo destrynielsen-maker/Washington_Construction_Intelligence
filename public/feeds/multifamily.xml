@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7134983-cn</guid>
+      <title>[Seattle] Construct west two-family dwelling (Duplex3)  per plan.  (Establish use as attached housing  per land use code.  Construct (3) two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN).</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134983-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7134983-CN
+Issued: 2026-12-04
+Address: 13515 27TH AVE NE
+Contractor: 
+Valuation: 553095.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7134982-cn</guid>
+      <title>[Seattle] Construct southeast two-family dwelling (Duplex2)  per plan.  (Establish use as attached housing  per land use code.  Construct (3)  two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134982-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7134982-CN
+Issued: 2026-12-04
+Address: 13511 27TH AVE NE
+Contractor: 
+Valuation: 492923.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7127487-cn</guid>
+      <title>[Seattle] Construct northeast two-family dwelling (Duplex1)  per plan.  (Establish use as attached housing  per land use code. Construct (3) two-family dwellings  per plan.  Review and processing for three records under 7127487-CN).</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127487-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7127487-CN
+Issued: 2026-12-04
+Address: 13519 27TH AVE NE
+Contractor: 
+Valuation: 492923.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7143991-cn</guid>
       <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143991-CN</link>
@@ -3461,48 +3503,6 @@ Contractor:
 Valuation: 406112.0
 Units: 3</description>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7083745-cn</guid>
-      <title>[Seattle] Construct south townhouse  per plan. (Establish use as townhouses (multifamily residential)  per land use code. Construct two 3-unit townhouse structures per plan. Review and processing for two records under 7068772-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7083745-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7083745-CN
-Issued: 2026-06-24
-Address: 2213 NW 62ND ST
-Contractor: 
-Valuation: 788987.0
-Units: 3</description>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7109647-cn</guid>
-      <title>[Seattle] Establish use as single family dwelling unit with an attached accessory dwelling unit  per land use code.  Construct as two-family dwelling with attached garage  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7109647-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7109647-CN
-Issued: 2026-06-23
-Address: 6519 NE 61ST ST
-Contractor: 
-Valuation: 837880.0
-Units: 2</description>
-      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7109149-cn</guid>
-      <title>[Seattle] [LU statement] Construct new two family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7109149-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7109149-CN
-Issued: 2026-06-23
-Address: 1808 M L KING JR WAY
-Contractor: 
-Valuation: 314329.0
-Units: 2</description>
-      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

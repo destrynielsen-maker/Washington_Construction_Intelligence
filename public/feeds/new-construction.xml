@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7134983-cn</guid>
+      <title>[Seattle] Construct west two-family dwelling (Duplex3)  per plan.  (Establish use as attached housing  per land use code.  Construct (3) two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN).</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134983-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7134983-CN
+Issued: 2026-12-04
+Address: 13515 27TH AVE NE
+Contractor: 
+Valuation: 553095.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7134982-cn</guid>
+      <title>[Seattle] Construct southeast two-family dwelling (Duplex2)  per plan.  (Establish use as attached housing  per land use code.  Construct (3)  two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134982-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7134982-CN
+Issued: 2026-12-04
+Address: 13511 27TH AVE NE
+Contractor: 
+Valuation: 492923.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7127487-cn</guid>
+      <title>[Seattle] Construct northeast two-family dwelling (Duplex1)  per plan.  (Establish use as attached housing  per land use code. Construct (3) two-family dwellings  per plan.  Review and processing for three records under 7127487-CN).</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127487-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7127487-CN
+Issued: 2026-12-04
+Address: 13519 27TH AVE NE
+Contractor: 
+Valuation: 492923.0
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7143991-cn</guid>
       <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143991-CN</link>
@@ -3461,48 +3503,6 @@ Contractor:
 Valuation: 300000.0
 Units: 1</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7143988-cn</guid>
-      <title>[Seattle] Establish use for attached dwelling units  per land use code.   Construct new two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143988-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7143988-CN
-Issued: 2026-10-13
-Address: 3633 40TH AVE W
-Contractor: 
-Valuation: 730371.0
-Units: 2</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7141650-cn</guid>
-      <title>[Seattle] Construct west one-family dwelling (Establish use as housing for two attached dwelling units and two detached dwelling unit  per land use code. Construct (2) one-family dwellings &amp; (1) two-family dwelling  per plan. Review &amp; process for (3) records under 7124181-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141650-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7141650-CN
-Issued: 2026-10-13
-Address: 5619 44TH AVE SW
-Contractor: 
-Valuation: 425345.0
-Units: 1</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7141648-cn</guid>
-      <title>[Seattle] Construct middle one-family dwelling (Establish use as housing for two attached dwelling units and two detached dwelling unit  per land use code. Construct (2) one-family dwellings &amp; (1) two-family dwelling  per plan. Review &amp; process for (3) records under 7124181-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141648-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7141648-CN
-Issued: 2026-10-13
-Address: 5621 44TH AVE SW
-Contractor: 
-Valuation: 425345.0
-Units: 1</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
