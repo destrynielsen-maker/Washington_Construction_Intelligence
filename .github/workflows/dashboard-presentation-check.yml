@@ -1,0 +1,61 @@
+name: Washington dashboard presentation check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - public/index.html
+      - public/assets/**
+      - .github/workflows/dashboard-presentation-check.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate JavaScript and existing export behavior
+        run: |
+          for script in public/assets/*.js; do node --check "$script"; done
+          python -m unittest discover -s tests -p test_feeds.py -v
+          python -m unittest discover -s tests -p test_classify.py -v
+      - name: Verify snapshot IDs and public subscription links
+        shell: python
+        run: |
+          import csv
+          import json
+          from pathlib import Path
+          from xml.etree.ElementTree import parse
+
+          root = Path('public')
+          page = (root / 'index.html').read_text()
+          payload = json.loads((root / 'data/permits.json').read_text())
+          permits = payload['permits']
+          with (root / 'data/permits.csv').open(encoding='utf-8', newline='') as stream:
+              export = list(csv.DictReader(stream))
+          def identity(permit):
+              issuer = permit['jurisdiction'].strip().lower()
+              number = permit['permit_number']
+              if issuer == 'boulder':
+                  number = (permit.get('raw') or {}).get('official_permit_id') or number
+              return '|'.join((permit['state'], issuer, number.strip().lower()))
+          records = {identity(permit): permit['issued_date'] for permit in permits}
+          assert len(records) == len(permits) == len(export)
+          assert records == {permit['key']: permit['issued_date'] for permit in export}
+
+          for name in ('new-construction', 'single-family', 'multifamily', 'commercial', 'top-opportunities'):
+              relative = f'feeds/{name}.xml'
+              assert f'href="{relative}"' in page
+              ids = [item.findtext('guid') for item in parse(root / relative).findall('./channel/item')]
+              assert len(ids) == len(set(ids))
+              assert set(ids) <= records.keys()
+          assert 'href="planning.html"' in page
+          assert (root / 'planning.html').is_file()
+          print(f'{payload["generated_at"]}: verified {len(records)} permit IDs and all five subscription links')
