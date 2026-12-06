@@ -11,9 +11,10 @@ from .pasco import PascoPermitCollector
 from .richland import RichlandPermitCollector
 from .rockford import RockfordCollector
 from .spokane_county import SpokaneCountyCollector
+from .vancouver import VancouverCollector
 from .yakima_county import YakimaCountyCollector
 
 COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(), MosesLakeCollector(), GrantCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
-              SpokaneCountyCollector(), RockfordCollector()]
+              SpokaneCountyCollector(), RockfordCollector(), VancouverCollector()]

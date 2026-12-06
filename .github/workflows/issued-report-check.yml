@@ -31,3 +31,10 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Verify Vancouver's scoped City workbooks
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/vancouver-weekly-issued'
+        run: python tests/test_vancouver.py --hosted-vancouver
+        env:
+          PYTHONPATH: src
