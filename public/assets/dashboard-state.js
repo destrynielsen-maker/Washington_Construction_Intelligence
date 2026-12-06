@@ -11,6 +11,12 @@ window.PermitDashboardConfig = Object.freeze({
     if (hostname === 'selfservice.ci.richland.wa.us' && url.hash.startsWith('#/permit/')) return url.href;
     if (hostname === 'services.arcgis.com' && route.includes('/permits_issued_to_date') &&
         route.endsWith('/query') && url.searchParams.has('where')) return url.href;
+    const workbookRow = permit.raw?.source_row;
+    if (permit.jurisdiction === 'Vancouver' && url.protocol === 'https:' && !url.port &&
+        hostname === 'www.cityofvancouver.us' &&
+        /^\/wp-content\/uploads\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.xlsx$/.test(route) &&
+        !url.hash && !url.search && permit.raw?.source_sheet === 'Building Permits Processed for' &&
+        Number.isInteger(workbookRow) && workbookRow > 1) return url.href;
     const officialReport = (
       (hostname === 'www.go2kennewick.com' && route.startsWith('/archivecenter/viewfile/')) ||
       (['www.yakimacounty.us', 'www.grantcountywa.gov', 'www.okanogancounty.gov'].includes(hostname) &&
