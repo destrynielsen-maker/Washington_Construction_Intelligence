@@ -1,27 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:17:51+00:00",
+  "generated_at": "2026-12-06T20:23:42+00:00",
   "issuer": "Vancouver",
   "source_date_start": "2026-09-08",
   "source_date_end": "2026-12-06",
   "permits": [
-    {
-      "key": "WA|vancouver|cmi-390087",
-      "state": "WA",
-      "jurisdiction": "Vancouver",
-      "permit_number": "CMI-390087",
-      "issued_date": "2026-11-17",
-      "classification": "COMMERCIAL",
-      "permit_type": "Commercial / New",
-      "project_name": "DS Palisades West Mixed-Use",
-      "address": "19112 SE BRADY RD CAMAS WA 98607",
-      "contractor": "1 STRUCTURE LLC",
-      "units": null,
-      "valuation": 596323.44,
-      "score": 40,
-      "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx",
-      "source_name": "City of Vancouver weekly issued building permit workbook",
-      "status": "Issued"
-    },
     {
       "key": "WA|vancouver|cmi-392123",
       "state": "WA",
@@ -36,6 +18,24 @@
       "units": null,
       "valuation": 104488.56,
       "score": 35,
+      "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx",
+      "source_name": "City of Vancouver weekly issued building permit workbook",
+      "status": "Issued"
+    },
+    {
+      "key": "WA|vancouver|cmi-390087",
+      "state": "WA",
+      "jurisdiction": "Vancouver",
+      "permit_number": "CMI-390087",
+      "issued_date": "2026-11-17",
+      "classification": "COMMERCIAL",
+      "permit_type": "Commercial / New",
+      "project_name": "DS Palisades West Mixed-Use",
+      "address": "19112 SE BRADY RD CAMAS WA 98607",
+      "contractor": "1 STRUCTURE LLC",
+      "units": null,
+      "valuation": 596323.44,
+      "score": 40,
       "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx",
       "source_name": "City of Vancouver weekly issued building permit workbook",
       "status": "Issued"
