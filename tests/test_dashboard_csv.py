@@ -51,3 +51,22 @@ class DashboardCsvTests(TestCase):
             self.assertEqual(unescape(html.split('<pre>', 1)[1].split('</pre>', 1)[0]), raw)
             self.assertFalse((data / 'scout-seattle.json').exists())
             self.assertIn('scout-spokane-county.json', (data / 'scout-index.html').read_text(encoding='utf-8'))
+
+    def test_vancouver_commercial_scout_exports_match_issued_ids(self):
+        permit = Permit('WA', 'Vancouver', 'CMI-300001', '2026-11-19', classification='COMMERCIAL',
+                        qualifies=True, status='Issued', source_url='https://example.test/report.xlsx')
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            write_public_data(root, [permit], [], '2026-12-06T18:00:00+00:00')
+            data = root / 'data'
+            index = (data / 'scout-index.html').read_text(encoding='utf-8')
+            self.assertIn('<h1>Washington permit exports for Scout</h1>', index)
+            for filename in ('scout-vancouver.json', 'scout-vancouver.csv', 'scout-vancouver.csv.html'):
+                self.assertIn(filename, index)
+            payload = json.loads((data / 'scout-vancouver.json').read_text(encoding='utf-8'))
+            json_row, = payload['permits']
+            csv_row, = csv.DictReader((data / 'scout-vancouver.csv').read_text(encoding='utf-8').splitlines())
+            for field, value in (('key', permit.key), ('issued_date', permit.issued_date),
+                                 ('source_url', permit.source_url), ('status', permit.status)):
+                self.assertEqual(json_row[field], value)
+                self.assertEqual(csv_row[field], value)
