@@ -17,6 +17,10 @@ window.PermitDashboardConfig = Object.freeze({
         /^\/wp-content\/uploads\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.xlsx$/.test(route) &&
         !url.hash && !url.search && permit.raw?.source_sheet === 'Building Permits Processed for' &&
         Number.isInteger(workbookRow) && workbookRow > 1) return url.href;
+    if (permit.jurisdiction === 'Bellevue' && url.protocol === 'https:' && !url.port &&
+        hostname === 'permitsearch.mybuildingpermit.com' && !url.hash && !url.search &&
+        /^\d{2} \d{6} BS$/.test(permit.permit_number) && permit.raw?.source_permit_type === 'BS' &&
+        url.pathname === '/PermitDetails/' + encodeURIComponent(permit.permit_number) + '/Bellevue') return url.href;
     const officialReport = (
       (hostname === 'www.go2kennewick.com' && route.startsWith('/archivecenter/viewfile/')) ||
       (['www.yakimacounty.us', 'www.grantcountywa.gov', 'www.okanogancounty.gov'].includes(hostname) &&
@@ -31,6 +35,9 @@ window.PermitDashboardConfig = Object.freeze({
       return url.href;
     }
     return '';
+  },
+  description(permit) {
+    if (permit.jurisdiction === 'Bellevue') return permit.raw?.source_description;
   },
   contractorRole(permit) {
     return permit.raw?.source_role || 'Contractor reported by source';

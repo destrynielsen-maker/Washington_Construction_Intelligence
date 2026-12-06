@@ -1,4 +1,5 @@
 from .seattle import SeattleCollector
+from .bellevue import BellevueCollector
 from .benton_county import BentonCountyPermitCollector
 from .grant_county import GrantCountyCollector
 from .kennewick import KennewickCollector
@@ -17,4 +18,4 @@ from .yakima_county import YakimaCountyCollector
 COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(), MosesLakeCollector(), GrantCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
-              SpokaneCountyCollector(), RockfordCollector(), VancouverCollector()]
+              SpokaneCountyCollector(), RockfordCollector(), VancouverCollector(), BellevueCollector()]

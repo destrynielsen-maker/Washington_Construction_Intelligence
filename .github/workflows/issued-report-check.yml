@@ -8,6 +8,7 @@ on:
       - 'src/washington_permits/sepa*'
       - 'tests/test_issued_reports.py'
       - 'tests/test_vancouver_evidence.cjs'
+      - 'tests/test_bellevue.py'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -43,3 +44,10 @@ jobs:
       - name: Verify Vancouver evidence links
         if: github.head_ref == 'fix/vancouver-workbook-evidence'
         run: node --test tests/test_vancouver_evidence.cjs
+      - name: Verify Bellevue public issuance windows
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/bellevue-verified-issuance'
+        run: python tests/test_bellevue.py --hosted-bellevue
+        env:
+          PYTHONPATH: src
