@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:58:15+00:00",
+  "generated_at": "2026-12-06T20:17:51+00:00",
   "builders": [
     {
       "contractor": "Hayden homes",
@@ -146,6 +146,18 @@
       "top_score": 25
     },
     {
+      "contractor": "1 STRUCTURE LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 596323.44,
+      "jurisdictions": [
+        "Vancouver"
+      ],
+      "top_score": 40
+    },
+    {
       "contractor": "E M DRYWALL LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -276,6 +288,18 @@
         "Benton County"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "DEACON CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 104488.56,
+      "jurisdictions": [
+        "Vancouver"
+      ],
+      "top_score": 35
     }
   ]
 }

@@ -285,6 +285,20 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|vancouver|cmi-392123</guid>
+      <title>[Vancouver] DS Take 5 Oil Change at Vancouver Plaza</title>
+      <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
+      <description>Category: COMMERCIAL
+Score: 35
+Permit: CMI-392123
+Issued: 2026-11-19
+Address: 7600 NE FOURTH PLAIN BLVD VANCOUVER WA 98662
+Contractor: DEACON CONSTRUCTION LLC
+Valuation: 104488.56
+Units: </description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7139418-cn</guid>
       <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7139418-CN</link>
@@ -339,6 +353,20 @@ Contractor: 47 NORTH HOMES
 Valuation: 1205000.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|vancouver|cmi-390087</guid>
+      <title>[Vancouver] DS Palisades West Mixed-Use</title>
+      <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: CMI-390087
+Issued: 2026-11-17
+Address: 19112 SE BRADY RD CAMAS WA 98607
+Contractor: 1 STRUCTURE LLC
+Valuation: 596323.44
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|spokane county|b2605461</guid>
@@ -3475,34 +3503,6 @@ Contractor:
 Valuation: 312413.0
 Units: 4</description>
       <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7102495-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit and one attached dwelling unit  per land use code. Construct new two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7102495-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7102495-CN
-Issued: 2026-07-07
-Address: 5325 46TH AVE SW
-Contractor: 
-Valuation: 552421.0
-Units: 2</description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121105-cn</guid>
-      <title>[Seattle] Construct west one-family dwelling (SFR3)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7101525-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121105-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7121105-CN
-Issued: 2026-07-07
-Address: 5053 25TH AVE SW
-Contractor: 
-Valuation: 358422.0
-Units: </description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

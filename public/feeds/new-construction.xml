@@ -789,6 +789,20 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|vancouver|cmi-392123</guid>
+      <title>[Vancouver] DS Take 5 Oil Change at Vancouver Plaza</title>
+      <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
+      <description>Category: COMMERCIAL
+Score: 35
+Permit: CMI-392123
+Issued: 2026-11-19
+Address: 7600 NE FOURTH PLAIN BLVD VANCOUVER WA 98662
+Contractor: DEACON CONSTRUCTION LLC
+Valuation: 104488.56
+Units: </description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-2948</guid>
       <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -1053,6 +1067,20 @@ Contractor:
 Valuation: 205000.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|vancouver|cmi-390087</guid>
+      <title>[Vancouver] DS Palisades West Mixed-Use</title>
+      <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: CMI-390087
+Issued: 2026-11-17
+Address: 19112 SE BRADY RD CAMAS WA 98607
+Contractor: 1 STRUCTURE LLC
+Valuation: 596323.44
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|spokane county|b2605461</guid>
@@ -3473,34 +3501,6 @@ Issued: 2026-10-14
 Address: 8029 W 56TH AVE
 Contractor: 
 Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605172</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605172
-Issued: 2026-10-14
-Address: 3120 S CALVIN LN
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|bldr-2026-0073</guid>
-      <title>[Benton County] STICK FRAME SFD</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLDR-2026-0073
-Issued: 2026-10-14
-Address: 6129 S 1366 PR, PROSSER, WA 99350
-Contractor: 
-Valuation: 300000.0
 Units: 1</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
