@@ -263,7 +263,7 @@
       address: permit.address,
       parties: [{name: permit.contractor, role: contractorRole}, {name: permit.owner, role: 'Owner reported by source'}],
       units: permit.units, valuation: permit.valuation, score: permit.score,
-      description: raw.description && raw.description !== permit.project_name ? raw.description : '',
+      description: config.description?.(permit) ?? (raw.description && raw.description !== permit.project_name ? raw.description : ''),
       evidenceUrl: permit.evidence,
       sourceUrl: permit.evidence ? sourceInfo?.source_url : permit.sourceLink || sourceInfo?.source_url,
       facts: [

@@ -30,7 +30,7 @@ def _write_permits_csv(path: Path, permits: list[Permit], fields=CSV_FIELDS) -> 
 
 SCOUT_FIELDS = (*CSV_FIELDS, "source_name", "status")
 SCOUT_ISSUERS = frozenset({
-    "Benton County", "Grant County", "Kennewick", "Kittitas County", "Liberty Lake", "Moses Lake",
+    "Bellevue", "Benton County", "Grant County", "Kennewick", "Kittitas County", "Liberty Lake", "Moses Lake",
     "Okanogan County", "Othello", "Pasco", "Richland", "Spokane County", "Vancouver", "Yakima County",
 })
 
