@@ -7,7 +7,9 @@ on:
       - 'src/washington_permits/collectors/**'
       - 'src/washington_permits/sepa*'
       - 'tests/test_issued_reports.py'
+      - 'tests/test_vancouver_evidence.cjs'
       - 'tests/test_sepa.py'
+      - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
       - '.github/workflows/issued-report-check.yml'
 
@@ -38,3 +40,6 @@ jobs:
         run: python tests/test_vancouver.py --hosted-vancouver
         env:
           PYTHONPATH: src
+      - name: Verify Vancouver evidence links
+        if: github.head_ref == 'fix/vancouver-workbook-evidence'
+        run: node --test tests/test_vancouver_evidence.cjs
