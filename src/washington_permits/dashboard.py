@@ -29,9 +29,9 @@ def _write_permits_csv(path: Path, permits: list[Permit], fields=CSV_FIELDS) -> 
 
 
 SCOUT_FIELDS = (*CSV_FIELDS, "source_name", "status")
-EASTERN_SCOUT_ISSUERS = frozenset({
+SCOUT_ISSUERS = frozenset({
     "Benton County", "Grant County", "Kennewick", "Kittitas County", "Liberty Lake", "Moses Lake",
-    "Okanogan County", "Othello", "Pasco", "Richland", "Spokane County", "Yakima County",
+    "Okanogan County", "Othello", "Pasco", "Richland", "Spokane County", "Vancouver", "Yakima County",
 })
 
 
@@ -41,7 +41,7 @@ def _write_scout_exports(data: Path, permits: list[Permit], generated_at: str) -
     end_date = end.isoformat()
     groups: dict[str, list[Permit]] = {}
     for permit in permits:
-        if permit.jurisdiction not in EASTERN_SCOUT_ISSUERS:
+        if permit.jurisdiction not in SCOUT_ISSUERS:
             continue
         group = groups.setdefault(permit.jurisdiction, [])
         if permit.issued_date and start <= permit.issued_date <= end_date:
@@ -71,8 +71,8 @@ def _write_scout_exports(data: Path, permits: list[Permit], generated_at: str) -
         )
     (data / "scout-index.html").write_text(
         '<!doctype html><html lang="en"><meta charset="utf-8">'
-        '<title>Eastern Washington permit exports for Scout</title>'
-        '<h1>Eastern Washington permit exports for Scout</h1>'
+        '<title>Washington permit exports for Scout</title>'
+        '<h1>Washington permit exports for Scout</h1>'
         f"<p>Generated {escape(generated_at)}. Source dates {start} through {end_date}.</p>"
         '<p><a href="sources.json">Source health and coverage</a> Â· '
         '<a href="permits.json">Statewide JSON</a> Â· <a href="permits.csv">Statewide CSV</a></p><ul>'
