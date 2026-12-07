@@ -89,8 +89,14 @@ class IssuedReportTests(unittest.TestCase):
     def test_grant_only_dated_county_building_links_are_selected(self):
         html = """<a href='/DocumentCenter/View/1'>November 20, 2026</a>
         <a href='/DocumentCenter/View/2'>November 20, 2026 Fire Marshal</a>
-        <a href='/DocumentCenter/View/3'>November 27, 2026 No Permits Issued</a>"""
-        self.assertEqual(GrantCountyCollector.discover(html, date(2026, 11, 27)), [GRANT_PERIOD])
+        <a href='/DocumentCenter/View/3'>November 27, 2026 No Permits Issued</a>
+        <a href='/DocumentCenter/View/4/11272026-Weekly-Building-Permit-Report'>11272026-Weekly-Building-Permit-Report</a>
+        <a href='/DocumentCenter/View/5/11272026-Weekly-Building-Permit-Report-FM'>11272026-Weekly-Building-Permit-Report FM</a>
+        <a href='/DocumentCenter/View/6'>12322026-Weekly-Building-Permit-Report</a>
+        <a href='https://invalid.example/DocumentCenter/View/7'>12042026-Weekly-Building-Permit-Report</a>"""
+        current = ReportLink(date(2026, 11, 21), date(2026, 11, 27),
+                             'https://www.grantcountywa.gov/DocumentCenter/View/4/11272026-Weekly-Building-Permit-Report')
+        self.assertEqual(GrantCountyCollector.discover(html, date(2026, 12, 7)), [current, GRANT_PERIOD])
 
     def test_grant_reconciles_issued_totals_and_excludes_addition(self):
         page = GRANT_HEADER + grant_row('0001') + grant_row('0002', 'One Family Dwelling addition')

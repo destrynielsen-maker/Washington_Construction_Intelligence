@@ -11,6 +11,8 @@ from .issued_reports import ReportLink, collect_reports, latest_reports, report_
 
 
 INDEX = 'https://www.grantcountywa.gov/863/Permit-Reports'
+BUILDING_LABEL = re.compile(r'(\d{4}20\d{2})-Weekly-Building-Permit-Report', re.I)
+DATE_LABEL = re.compile(r'[A-Za-z]+ \d{1,2}, 20\d{2}')
 DAY = r'\d{1,2}/\d{1,2}/20\d{2}'
 RANGE = re.compile(rf'Report Dates: ({DAY})\s*-\s*({DAY})', re.I)
 FOOTER = re.compile(r'Permits Issued:\s*(\d+)', re.I)
@@ -26,12 +28,16 @@ NON_PRIMARY = re.compile(r'\b(?:accessory|adu|existing dwelling|manufactured|mob
 def discover(html: str, today: date) -> list[ReportLink]:
     links = []
     for label, url, target in report_anchors(html, INDEX):
-        if not re.fullmatch(r'[A-Za-z]+ \d{1,2}, 20\d{2}', label):
+        stamped = BUILDING_LABEL.fullmatch(label)
+        if not stamped and not DATE_LABEL.fullmatch(label):
             continue
         if not re.fullmatch(r'/DocumentCenter/View/\d+(?:/[A-Za-z0-9-]+)?', target.path, re.I) or target.query not in ('', 'bidId='):
             continue
         try:
-            end = datetime.strptime(label, '%B %d, %Y').date()
+            if stamped:
+                end = datetime.strptime(stamped[1], '%m%d%Y').date()
+            else:
+                end = datetime.strptime(label, '%B %d, %Y').date()
         except ValueError:
             continue
         if today - timedelta(days=50) <= end <= today:

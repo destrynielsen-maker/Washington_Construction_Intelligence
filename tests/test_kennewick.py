@@ -1,6 +1,6 @@
 from datetime import date
 import unittest
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
 from washington_permits.classify import classify_permit
 from washington_permits.collectors.kennewick import KennewickCollector, parse_report
@@ -93,6 +93,24 @@ class KennewickTests(unittest.TestCase):
     def test_conflicting_duplicates_fail_closed(self):
         with self.assertRaisesRegex(ValueError,'conflicting duplicate'):
             parse(report(FIRST,WRAP,FIRST.replace('100 EXAMPLE','102 EXAMPLE'),WRAP))
+
+    def test_collector_uses_per_page_layout_and_preserves_page_evidence(self):
+        session = MagicMock()
+        response = session.get.return_value.__enter__.return_value
+        response.url = KennewickCollector.source_url
+        response.iter_content.return_value = [b'%PDF-test']
+        pages = [MagicMock(), MagicMock()]
+        pages[0].extract_text.return_value = report(FIRST, WRAP, footer='1 of 2').rstrip('\f')
+        pages[1].extract_text.return_value = report(ROOF, footer='2 of 2').rstrip('\f')
+
+        with patch('washington_permits.collectors.kennewick.PdfReader', return_value=MagicMock(pages=pages)):
+            result = KennewickCollector().collect(session)
+
+        self.assertEqual(result.observed_count, 2)
+        self.assertEqual([permit.permit_number for permit in result.permits], ['BLDR-2026-0001'])
+        self.assertEqual(result.permits[0].raw['source_page'], 1)
+        for page in pages:
+            page.extract_text.assert_called_once_with(extraction_mode='layout')
 
     def test_bot_wall_is_not_empty_report(self):
         session = MagicMock()

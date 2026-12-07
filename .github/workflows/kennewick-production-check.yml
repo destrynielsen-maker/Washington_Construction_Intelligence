@@ -1,9 +1,10 @@
-name: Kennewick production collector check (no deployment)
+name: Kennewick and Grant County official report checks (no deployment)
 on:
   pull_request:
     branches: [main]
     paths:
       - 'src/washington_permits/collectors/kennewick.py'
+      - 'src/washington_permits/collectors/grant_county.py'
       - 'tests/test_kennewick.py'
       - '.github/workflows/kennewick-production-check.yml'
 permissions:
@@ -20,7 +21,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
       - name: Kennewick parser tests
         env:
           PYTHONPATH: src
@@ -45,6 +45,11 @@ jobs:
           assert observed.observed_count>0 and observed.observed_dates
           assert all(classify_permit(p).qualifies for p in observed.permits)
           assert len({p.key for p in observed.permits})==len(observed.permits)
+          if '2026-11-30 to 2026-12-06' in observed.note:
+              assert observed.observed_count == 63 and len(observed.permits) == 11
+              assert ('BLDR-2026-2986', '2026-12-02') in {
+                  (permit.permit_number, permit.issued_date) for permit in observed.permits}
+              assert max(observed.observed_dates) == '2026-12-04'
           with TemporaryDirectory() as tmp:
               root=Path(tmp)
               shutil.copytree('data',root/'data')
@@ -74,6 +79,12 @@ jobs:
                   assert len(guids)==len(set(guids)) and set(guids)<=newpub
                   feed_matches[path.stem]=sorted(set(guids)&new)
               assert len(feed_matches)==5
+              with patch.object(pipeline, 'COLLECTORS', [c]), patch.object(c, 'collect', side_effect=OSError('acceptance failure')):
+                  failed = pipeline.run(root)['sources'][0]
+              assert failed['technical_status'] == 'error' and failed['cached_records'] > 0
+              assert pub() == newpub
+              assert {k:p.to_dict() for k,p in again.items()} == {
+                  k:p.to_dict() for k,p in load_permits(root/'data/permits.json').items()}
               for path in ('public/planning.html','public/data/sepa-planning.json',
                            'public/data/sepa-planning.csv','data/sepa-state.json'):
                   assert Path(path).read_bytes()==(root/path).read_bytes()
@@ -81,4 +92,53 @@ jobs:
                   'latest':max(observed.observed_dates),'report_permits':sorted((p.permit_number,p.issued_date) for p in observed.permits),
                   'history_before':len(old),'history_after':len(after),'published_before':len(prior),'published_after':len(newpub),
                   'new_feed_matches':feed_matches,'note':observed.note,'production_writes':0}))
+          PY
+
+      - name: Reconcile and replay Grant County official reports
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/eastern-washington-report-recovery'
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+
+          from washington_permits import pipeline
+          from washington_permits.collectors.grant_county import GrantCountyCollector
+          from washington_permits.storage import load_permits
+
+          collector = GrantCountyCollector()
+          result = collector.collect()
+          assert result.observed_count > 0 and result.observed_dates
+          controls = {(permit.permit_number, permit.issued_date) for permit in result.permits}
+          if 'through 2026-11-27.' in result.note:
+              assert result.observed_count == 10 and len(controls) == 2
+              assert controls == {('BF 26-0464', '2026-11-16'), ('BF 26-0491', '2026-11-19')}
+          with TemporaryDirectory() as tmp:
+              root = Path(tmp)
+              shutil.copytree('data', root / 'data')
+              shutil.copytree('public', root / 'public')
+              history = root / 'data/permits.json'
+              before = load_permits(history)
+              with patch.object(pipeline, 'COLLECTORS', [collector]):
+                  with patch.object(collector, 'collect', return_value=result):
+                      first = pipeline.run(root)['sources'][0]
+                  after = load_permits(history)
+                  with patch.object(collector, 'collect', side_effect=OSError('acceptance failure')):
+                      failed = pipeline.run(root)['sources'][0]
+              assert set(after) == set(before) | {permit.key for permit in result.permits}
+              assert all((before[key].issued_date, before[key].first_seen_at) ==
+                         (after[key].issued_date, after[key].first_seen_at) for key in before)
+              assert failed['technical_status'] == 'error' and failed['cached_records'] > 0
+              assert failed['last_success_at'] == first['last_success_at']
+              assert {k:p.to_dict() for k,p in after.items()} == {
+                  k:p.to_dict() for k,p in load_permits(history).items()}
+          print(json.dumps({'observed': result.observed_count, 'controls': sorted(controls),
+                            'latest_observed': max(result.observed_dates), 'note': result.note,
+                            'history_before': len(before), 'history_after': len(after), 'production_writes': 0}))
           PY
