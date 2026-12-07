@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-07T18:50:02+00:00",
+  "generated_at": "2026-12-07T21:31:39+00:00",
   "builders": [
+    {
+      "contractor": "Ranchland Homes",
+      "permits_90d": 11,
+      "single_family": 11,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2849572.7600000002,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 20
+    },
     {
       "contractor": "Hayden homes",
       "permits_90d": 3,
@@ -8,18 +20,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 964715.3200000001,
-      "jurisdictions": [
-        "Kennewick"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "Ranchland Homes",
-      "permits_90d": 3,
-      "single_family": 3,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 603271.4199999999,
       "jurisdictions": [
         "Kennewick"
       ],
@@ -134,6 +134,18 @@
       "top_score": 25
     },
     {
+      "contractor": "Santillan Homes LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 669498.08,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "URBAN STREET HOMES",
       "permits_90d": 1,
       "single_family": 1,
@@ -200,6 +212,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 472868.68,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "Landmark Homes",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 396406.46,
       "jurisdictions": [
         "Kennewick"
       ],
@@ -286,6 +310,18 @@
       "combined_valuation": 239000.0,
       "jurisdictions": [
         "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "Simplicity Homes LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 153018.5,
+      "jurisdictions": [
+        "Kennewick"
       ],
       "top_score": 20
     },

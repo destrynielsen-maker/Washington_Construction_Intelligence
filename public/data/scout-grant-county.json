@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:50:02+00:00",
+  "generated_at": "2026-12-07T21:31:39+00:00",
   "issuer": "Grant County",
   "source_date_start": "2026-09-09",
   "source_date_end": "2026-12-07",
@@ -18,7 +18,7 @@
       "units": 1,
       "valuation": 575659.62,
       "score": 20,
-      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446",
+      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446/11202026-Weekly-Building-Permit-Report",
       "source_name": "Grant County Weekly Issued Building Permits",
       "status": "Issued"
     },
@@ -36,7 +36,7 @@
       "units": 1,
       "valuation": 658952.65,
       "score": 20,
-      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446",
+      "source_url": "https://www.grantcountywa.gov/DocumentCenter/View/17446/11202026-Weekly-Building-Permit-Report",
       "source_name": "Grant County Weekly Issued Building Permits",
       "status": "Issued"
     },
