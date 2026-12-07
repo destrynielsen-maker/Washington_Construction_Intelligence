@@ -9,6 +9,7 @@ on:
       - 'tests/test_issued_reports.py'
       - 'tests/test_vancouver_evidence.cjs'
       - 'tests/test_bellevue.py'
+      - 'tests/test_tacoma.py'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -49,5 +50,13 @@ jobs:
           github.event.pull_request.head.repo.full_name == github.repository &&
           github.head_ref == 'feat/bellevue-verified-issuance'
         run: python tests/test_bellevue.py --hosted-bellevue
+        env:
+          PYTHONPATH: src
+
+      - name: Verify Tacoma issued records and public evidence
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/tacoma-official-issued-buildings'
+        run: python tests/test_tacoma.py --hosted-tacoma
         env:
           PYTHONPATH: src
