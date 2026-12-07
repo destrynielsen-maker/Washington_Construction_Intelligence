@@ -705,6 +705,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|tacoma|bldcn25-0047</guid>
+      <title>[Tacoma] New primary multifamily building</title>
+      <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDCN25-0047%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
+      <description>Category: MULTIFAMILY
+Score: 75
+Permit: BLDCN25-0047
+Issued: 2026-11-23
+Address: 3917 N 26TH ST
+Contractor: 
+Valuation: 17641965
+Units: 98</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|benton county|bldr-2026-0173</guid>
       <title>[Benton County] NEW SINGLE FAMILY DWELLING OVER UNFINISHED BASEMENT. MAIL FLOOR 1,987 SQ FT FINISHED SPACE. BASEMENT 2,015 SQ FT UNFINISHED SPACE. ATTACHED GARAGE 882 SQ FT</title>
       <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/November.pdf?t=202612031124180#page=2</link>
@@ -1279,6 +1293,20 @@ Units: 104</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|tacoma|bldrn26-0313</guid>
+      <title>[Tacoma] New primary single-family home</title>
+      <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDRN26-0313%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLDRN26-0313
+Issued: 2026-11-16
+Address: 5920 BROWNS POINT BLVD
+Contractor: 
+Valuation: 905521
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7112541-cn</guid>
       <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct new one-family dwelling  per plan</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112541-CN</link>
@@ -1317,6 +1345,20 @@ Issued: 2026-11-16
 Address: 4131 S KINGWOOD ST, KENNEWICK, WA 99337
 Contractor: VP HERITAGE HOMES
 Valuation: 350000.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|tacoma|bldrn26-0345</guid>
+      <title>[Tacoma] New primary single-family home</title>
+      <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDRN26-0345%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRN26-0345
+Issued: 2026-11-16
+Address: 5208 E COURT M
+Contractor: 
+Valuation: 266771
 Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3459,48 +3501,6 @@ Issued: 2026-10-16
 Address: 7507 8TH AVE NW
 Contractor: 
 Valuation: 573030.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7141004-cn</guid>
-      <title>[Seattle] Construct new West one-family dwelling (DADU 2)  per plan. (Establish use as housing for three detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7134721-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141004-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7141004-CN
-Issued: 2026-10-16
-Address: 7503 8TH AVE NW
-Contractor: 
-Valuation: 268046.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7141003-cn</guid>
-      <title>[Seattle] Construct new middle one-family dwelling (DADU 1)  per plan. (Establish use as housing for three detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7134721-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141003-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7141003-CN
-Issued: 2026-10-16
-Address: 7505 8TH AVE NW
-Contractor: 
-Valuation: 268046.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0378</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0378%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0378
-Issued: 2026-10-16
-Address: 21010 E AUGUSTA AVE, LIBERTY LAKE
-Contractor: 
-Valuation: 454208.3
 Units: 1</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>

@@ -159,6 +159,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|tacoma|bldcn25-0047</guid>
+      <title>[Tacoma] New primary multifamily building</title>
+      <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDCN25-0047%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
+      <description>Category: MULTIFAMILY
+Score: 75
+Permit: BLDCN25-0047
+Issued: 2026-11-23
+Address: 3917 N 26TH ST
+Contractor: 
+Valuation: 17641965
+Units: 98</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2604415</guid>
       <title>[Spokane County] New multifamily building</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3488,20 +3502,6 @@ Address: 112 NW 83RD ST
 Contractor: 
 Valuation: 49181.0
 Units: 1</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7112792-cn</guid>
-      <title>[Seattle] Construct two-family dwelling (Proposed SFR+AADU)  per plan. ([LAND USE DESCRIPTION] Construct (1) new two-family dwelling and alterations to (1) existing one-family dwelling  per plan. Review and processing for (2) records under 7112792-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112792-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7112792-CN
-Issued: 2026-06-25
-Address: 114 NW 83RD ST
-Contractor: 
-Valuation: 406112.0
-Units: 3</description>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

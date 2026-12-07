@@ -243,6 +243,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|tacoma|bldcn25-0047</guid>
+      <title>[Tacoma] New primary multifamily building</title>
+      <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDCN25-0047%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
+      <description>Category: MULTIFAMILY
+Score: 75
+Permit: BLDCN25-0047
+Issued: 2026-11-23
+Address: 3917 N 26TH ST
+Contractor: 
+Valuation: 17641965
+Units: 98</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldcc-2026-00466</guid>
       <title>[Richland] New Commercial Construction</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/ce169ad1-9333-471c-989c-b9c7364dc44f</link>
@@ -3485,20 +3499,6 @@ Score: 40
 Permit: 7122112-CN
 Issued: 2026-07-08
 Address: 10465 62ND AVE S
-Contractor: 
-Valuation: 312413.0
-Units: 4</description>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7120420-cn</guid>
-      <title>[Seattle] Construct new one family dwelling (NE - SFR1)  per plan. (Establish use as two single-family residences and one two-family residence per land use code. Construct new one- and two-family dwellings  per plan. Review and processing for three records under 7120420-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7120420-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7120420-CN
-Issued: 2026-07-08
-Address: 10459 62ND AVE S
 Contractor: 
 Valuation: 312413.0
 Units: 4</description>
