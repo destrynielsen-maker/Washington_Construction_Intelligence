@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|spokane county|b2606280</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606280
+Issued: 2026-12-04
+Address: 7277 E UHLIG RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|bellevue|26 110212 bs</guid>
       <title>[Bellevue] New primary single-family residence</title>
       <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20110212%20BS/Bellevue</link>
@@ -3489,20 +3503,6 @@ Contractor:
 Valuation: 121795.0
 Units: 1</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2604899</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2604899
-Issued: 2026-09-21
-Address: 40911 N ELK CAMDEN RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

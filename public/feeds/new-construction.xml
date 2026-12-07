@@ -47,6 +47,20 @@ Units: 2</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|spokane county|b2606280</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606280
+Issued: 2026-12-04
+Address: 7277 E UHLIG RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|bellevue|26 110212 bs</guid>
       <title>[Bellevue] New primary single-family residence</title>
       <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20110212%20BS/Bellevue</link>
@@ -3488,20 +3502,6 @@ Address: 4015 43RD AVE S
 Contractor: 
 Valuation: 728000.0
 Units: 2</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7134721-cn</guid>
-      <title>[Seattle] Construct new East one-family dwelling (SFR)  per plan. (Establish use as housing for three detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7134721-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134721-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7134721-CN
-Issued: 2026-10-16
-Address: 7507 8TH AVE NW
-Contractor: 
-Valuation: 573030.0
-Units: 1</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
