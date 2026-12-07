@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T07:01:29+00:00",
+  "generated_at": "2026-12-07T12:50:15+00:00",
   "issuer": "Spokane County",
-  "source_date_start": "2026-09-08",
-  "source_date_end": "2026-12-06",
+  "source_date_start": "2026-09-09",
+  "source_date_end": "2026-12-07",
   "permits": [
     {
       "key": "WA|spokane county|b2606298",
@@ -1512,24 +1512,6 @@
       "units": 1,
       "valuation": null,
       "score": 15,
-      "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
-      "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
-    },
-    {
-      "key": "WA|spokane county|b2604137",
-      "state": "WA",
-      "jurisdiction": "Spokane County",
-      "permit_number": "B2604137",
-      "issued_date": "2026-09-08",
-      "classification": "MULTIFAMILY",
-      "permit_type": "Multifamily / New",
-      "project_name": "New multifamily building",
-      "address": "718 S HENRY RD",
-      "contractor": null,
-      "units": null,
-      "valuation": null,
-      "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
       "status": "ISSUED"
