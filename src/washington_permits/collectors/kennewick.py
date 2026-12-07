@@ -3,10 +3,12 @@ from __future__ import annotations
 
 import hashlib
 import re
-import subprocess
 from datetime import date, datetime
+from io import BytesIO
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+
+from pypdf import PdfReader
 
 from .base import CollectionResult, new_session
 from ..models import Permit
@@ -153,10 +155,11 @@ class KennewickCollector:
                     raise ValueError("Kennewick report exceeds size limit")
         if not pdf.startswith(b"%PDF-"):
             raise ValueError("Kennewick source did not return a PDF")
-        # Pass PDF on stdin so public owner columns never enter persistent files.
-        parsed = subprocess.run(
-            ["pdftotext", "-layout", "-", "-"], input=pdf, stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE, check=True, timeout=20,
-        )
-        return parse_report(parsed.stdout.decode("utf-8"), today=datetime.now(ZoneInfo("America/Los_Angeles")).date(),
+        # Keep the report in memory and extract a fixed-width layout for each page.
+        # Poppler can position permit numbers across the Number column boundary.
+        pages = PdfReader(BytesIO(pdf)).pages
+        if not 1 <= len(pages) <= 25:
+            raise ValueError("Kennewick report page count outside verified limits")
+        layout = "\f".join(page.extract_text(extraction_mode="layout") or "" for page in pages)
+        return parse_report(layout, today=datetime.now(ZoneInfo("America/Los_Angeles")).date(),
                             digest=hashlib.sha256(pdf).hexdigest())
