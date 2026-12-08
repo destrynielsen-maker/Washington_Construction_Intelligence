@@ -7,6 +7,7 @@ on:
       - 'src/washington_permits/collectors/**'
       - 'src/washington_permits/sepa*'
       - 'tests/test_issued_reports.py'
+      - 'tests/test_vancouver.py'
       - 'tests/test_vancouver_evidence.cjs'
       - 'tests/test_bellevue.py'
       - 'tests/test_tacoma.py'
@@ -45,6 +46,13 @@ jobs:
       - name: Verify Vancouver evidence links
         if: github.head_ref == 'fix/vancouver-workbook-evidence'
         run: node --test tests/test_vancouver_evidence.cjs
+      - name: Reconcile Vancouver's November 30 workbook on repeated pulls
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/vancouver-issued-workbook-tail'
+        run: python tests/test_vancouver.py --hosted-vancouver-repair
+        env:
+          PYTHONPATH: src
       - name: Verify Bellevue public issuance windows
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&

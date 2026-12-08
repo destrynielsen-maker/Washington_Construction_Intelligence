@@ -82,11 +82,13 @@ def _workbook_rows(content):
         table = _part(archive, 'xl/tables/table1.xml')
     table_range = re.fullmatch(r'A1:[A-Z]{1,3}(\d+)', table.get('ref', ''))
     rows = worksheet.findall(f'{XML}sheetData/{XML}row')
-    if (not table_range or not 2 <= len(rows) <= MAX_RECORDS + 1
-            or int(table_range[1]) != len(rows)):
+    table_rows = int(table_range[1]) if table_range else 0
+    # Excel can retain formatting-only rows after the declared table boundary.
+    if (not 2 <= table_rows <= MAX_RECORDS + 1 or len(rows) < table_rows
+            or any(len(row) for row in rows[table_rows:])):
         raise ValueError('Vancouver worksheet rows do not match the published permit table')
     headers = {}
-    for row_number, row in enumerate(rows, 1):
+    for row_number, row in enumerate(rows[:table_rows], 1):
         if row.get('r') != str(row_number):
             raise ValueError('Vancouver permit table rows are not contiguous')
         cells = {}
