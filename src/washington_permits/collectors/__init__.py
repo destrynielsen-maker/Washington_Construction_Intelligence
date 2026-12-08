@@ -1,3 +1,4 @@
+from .base import CollectionHold
 from .seattle import SeattleCollector
 from .bellevue import BellevueCollector
 from .benton_county import BentonCountyPermitCollector
@@ -18,8 +19,22 @@ from .vancouver import VancouverCollector
 from .yakima_city import YakimaCityCollector
 from .yakima_county import YakimaCountyCollector
 
+# Keep the verified implementations available while these source-access holds are in effect.
+SPOKANE_CITY_HOLD = CollectionHold(
+    SpokaneCityCollector.name, SpokaneCityCollector.source_url, SpokaneCityCollector.freshness_days,
+    "Automated collection paused pending written City permission. The verified report covers "
+    "2026-11-15 through 2026-11-22, with the latest qualifying issue on 2026-11-19. The previous "
+    "linked report ends 2026-08-02. No Spokane City permits have been published.",
+)
+YAKIMA_CITY_HOLD = CollectionHold(
+    YakimaCityCollector.name, "https://opendata.yakimawa.gov/pages/permits", YakimaCityCollector.freshness_days,
+    "Automated collection paused pending a City-approved recurring export. The retained City snapshot "
+    "was collected 2026-12-08 using the 2026-11-01 through 2026-12-08 search window. Its latest verified "
+    "qualifying issue is 2026-12-04. Yakima County remains separate.",
+)
+
 COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(), MosesLakeCollector(), GrantCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
-              SpokaneCountyCollector(), SpokaneCityCollector(), RockfordCollector(), VancouverCollector(), BellevueCollector(),
-              TacomaCollector(), YakimaCityCollector()]
+              SpokaneCountyCollector(), SPOKANE_CITY_HOLD, RockfordCollector(), VancouverCollector(), BellevueCollector(),
+              TacomaCollector(), YAKIMA_CITY_HOLD]
