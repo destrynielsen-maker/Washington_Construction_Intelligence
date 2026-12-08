@@ -26,6 +26,12 @@ window.PermitDashboardConfig = Object.freeze({
         route === '/scwjh1pd8wsn5t5y/arcgis/rest/services/accela_permit_data_(tacoma)_dev/featureserver/0/query' &&
         permit.raw?.source_item_id === 'b2ce2f149c1447bdafc2b5f750cba1a7' && url.searchParams.get('f') === 'html' &&
         url.searchParams.get('where') === "permit_number = '" + permit.permit_number + "'") return url.href;
+    if (permit.jurisdiction === 'Pierce County' && url.protocol === 'https:' && !url.port && !url.hash &&
+        !url.username && !url.password && hostname === 'open.piercecountywa.gov' &&
+        route === '/resource/nhnt-v7ka.json' && permit.raw?.source_item_id === 'nhnt-v7ka' &&
+        /^[1-9][0-9]*$/.test(permit.permit_number) && url.searchParams.size === 2 &&
+        url.searchParams.get('applicationnumber') === permit.permit_number &&
+        url.searchParams.get('$select') === 'applicationnumber,issueddate,siteaddress,applicationstatus,applicationtype,worktype,buildingtype,housingtype,dwellingunits,workdescription') return url.href;
     if (permit.jurisdiction === 'City of Yakima' && url.protocol === 'https:' && !url.port && !url.hash &&
         !url.username && !url.password && hostname === 'gis.yakimawa.gov' && /^B\d{6}$/.test(permit.permit_number) &&
         route === '/arcgis/rest/services/planning/buildingpermits/featureserver/0/query' &&

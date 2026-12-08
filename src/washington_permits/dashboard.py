@@ -20,7 +20,7 @@ def _csv_value(value):
     return value
 
 
-def _write_permits_csv(path: Path, permits: list[Permit], fields=CSV_FIELDS) -> None:
+def _write_permits_csv(path: Path, permits: list[Permit], fields=(*CSV_FIELDS, "source_notice")) -> None:
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(("key", *fields))
@@ -28,10 +28,10 @@ def _write_permits_csv(path: Path, permits: list[Permit], fields=CSV_FIELDS) -> 
             writer.writerow((permit.key, *(_csv_value(getattr(permit, field)) for field in fields)))
 
 
-SCOUT_FIELDS = (*CSV_FIELDS, "source_name", "status")
+SCOUT_FIELDS = (*CSV_FIELDS, "source_name", "status", "source_notice")
 SCOUT_ISSUERS = frozenset({
     "Bellevue", "Benton County", "Grant County", "Kennewick", "Kittitas County", "Liberty Lake", "Moses Lake",
-    "City of Spokane", "City of Yakima", "Okanogan County", "Othello", "Pasco", "Richland", "Spokane County", "Tacoma", "Vancouver", "Yakima County",
+    "City of Spokane", "City of Yakima", "Okanogan County", "Othello", "Pasco", "Pierce County", "Richland", "Spokane County", "Tacoma", "Vancouver", "Yakima County",
 })
 
 
