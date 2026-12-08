@@ -26,6 +26,13 @@ window.PermitDashboardConfig = Object.freeze({
         route === '/scwjh1pd8wsn5t5y/arcgis/rest/services/accela_permit_data_(tacoma)_dev/featureserver/0/query' &&
         permit.raw?.source_item_id === 'b2ce2f149c1447bdafc2b5f750cba1a7' && url.searchParams.get('f') === 'html' &&
         url.searchParams.get('where') === "permit_number = '" + permit.permit_number + "'") return url.href;
+    if (permit.jurisdiction === 'City of Yakima' && url.protocol === 'https:' && !url.port && !url.hash &&
+        !url.username && !url.password && hostname === 'gis.yakimawa.gov' && /^B\d{6}$/.test(permit.permit_number) &&
+        route === '/arcgis/rest/services/planning/buildingpermits/featureserver/0/query' &&
+        permit.raw?.source_item_id === '6104409637724e28955cf08114ba4bc3' &&
+        url.searchParams.get('f') === 'pjson' && url.searchParams.get('returnGeometry') === 'false' &&
+        url.searchParams.getAll('where').length === 1 &&
+        url.searchParams.get('where') === "PermitID = '" + permit.permit_number + "'") return url.href;
     const officialReport = (
       (hostname === 'www.go2kennewick.com' && route.startsWith('/archivecenter/viewfile/')) ||
       (['www.yakimacounty.us', 'www.grantcountywa.gov', 'www.okanogancounty.gov'].includes(hostname) &&
@@ -42,7 +49,7 @@ window.PermitDashboardConfig = Object.freeze({
     return '';
   },
   description(permit) {
-    if (['Bellevue', 'Tacoma'].includes(permit.jurisdiction)) return permit.raw?.source_description;
+    if (['Bellevue', 'Tacoma', 'City of Yakima'].includes(permit.jurisdiction)) return permit.raw?.source_description;
   },
   contractorRole(permit) {
     return permit.raw?.source_role || 'Contractor reported by source';
