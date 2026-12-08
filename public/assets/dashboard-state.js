@@ -32,6 +32,12 @@ window.PermitDashboardConfig = Object.freeze({
         /^[1-9][0-9]*$/.test(permit.permit_number) && url.searchParams.size === 2 &&
         url.searchParams.get('applicationnumber') === permit.permit_number &&
         url.searchParams.get('$select') === 'applicationnumber,issueddate,siteaddress,applicationstatus,applicationtype,worktype,buildingtype,housingtype,dwellingunits,workdescription') return url.href;
+    if (permit.jurisdiction === 'City of Everett' && url.protocol === 'https:' && !url.port && !url.hash &&
+        !url.username && !url.password && hostname === 'data.everettwa.gov' &&
+        route === '/resource/3w3u-656c.json' && permit.raw?.source_item_id === '3w3u-656c' &&
+        /^R?B\d{4}-\d{3,5}$/.test(permit.permit_number) && url.searchParams.size === 2 &&
+        url.searchParams.get('permitno') === permit.permit_number &&
+        url.searchParams.get('$select') === 'permitno,issueddate,applieddate,approveddate,siteaddress,permittype,permitsubtype') return url.href;
     if (permit.jurisdiction === 'City of Yakima' && url.protocol === 'https:' && !url.port && !url.hash &&
         !url.username && !url.password && hostname === 'gis.yakimawa.gov' && /^B\d{6}$/.test(permit.permit_number) &&
         route === '/arcgis/rest/services/planning/buildingpermits/featureserver/0/query' &&

@@ -2,6 +2,7 @@ from .base import CollectionHold
 from .seattle import SeattleCollector
 from .bellevue import BellevueCollector
 from .benton_county import BentonCountyPermitCollector
+from .everett import EverettCollector
 from .grant_county import GrantCountyCollector
 from .kennewick import KennewickCollector
 from .kittitas_county import KittitasCountyPermitCollector
@@ -38,4 +39,4 @@ COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
               SpokaneCountyCollector(), SPOKANE_CITY_HOLD, RockfordCollector(), VancouverCollector(), BellevueCollector(),
-              TacomaCollector(), YAKIMA_CITY_HOLD, PierceCountyCollector()]
+              TacomaCollector(), YAKIMA_CITY_HOLD, PierceCountyCollector(), EverettCollector()]
