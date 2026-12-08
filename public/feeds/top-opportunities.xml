@@ -5,6 +5,76 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00469</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/6be5ccdf-40b6-40aa-b24e-edab91b51f5e</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00469
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 6 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00468</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/5acc79c6-5bd8-4b26-8991-c1d46d7d89a2</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00468
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 5 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00467</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/de266e0f-8944-4c4f-bfd6-4b8df3b41afb</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00467
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 4 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00465</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/ca225d44-849f-473b-a676-2fd482291668</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00465
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 2 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00464</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/17c9fae4-c31c-4a14-8da0-66cefabc9da4</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00464
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 1 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7134983-cn</guid>
       <title>[Seattle] Construct west two-family dwelling (Duplex3)  per plan.  (Establish use as attached housing  per land use code.  Construct (3) two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN).</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134983-CN</link>
@@ -3433,76 +3503,6 @@ Contractor:
 Valuation: 1191490.0
 Units: 4</description>
       <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7085621-cn</guid>
-      <title>[Seattle] Construct new (West) two-family dwelling  per plan. (Establish use as single-family dwelling units with an attached accessory dwelling unit  per land use code. Construct one new two-family dwelling and one new one-family dwelling  per plan. Review and processing for two records under 7085621-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7085621-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7085621-CN
-Issued: 2026-07-09
-Address: 6834 24TH AVE NE
-Contractor: 
-Valuation: 544750.0
-Units: 2</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7112762-cn</guid>
-      <title>[Seattle] Construct new two-family dwelling (Building 3)  per plan. (Establish single family dwelling unit with attached accessory dwelling unit.] Construct (2) two-family dwellings and (1) one-family dwelling  per plan. Review and processing for (3) records under 7089413-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112762-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7112762-CN
-Issued: 2026-07-09
-Address: 9410 A 1ST AVE NE
-Contractor: 
-Valuation: 318771.0
-Units: 2</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7112760-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Building 2)  per plan. (Establish single family dwelling unit.] Construct (2) two-family dwellings and (1) one-family dwelling  per plan. Review and processing for (3) records under 7089413-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112760-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7112760-CN
-Issued: 2026-07-09
-Address: 9410 C 1ST AVE NE
-Contractor: 
-Valuation: 302005.0
-Units: 1</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7089413-cn</guid>
-      <title>[Seattle] Construct new two-family dwelling (Building 1)  per plan. (Establish single family dwelling unit with attached accessory dwelling unit.] Construct (2) two-family dwellings and (1) one-family dwelling  per plan. Review and processing for (3) records under 7089413-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7089413-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7089413-CN
-Issued: 2026-07-09
-Address: 9410 A 1ST AVE NE
-Contractor: 
-Valuation: 320063.0
-Units: 2</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7122113-cn</guid>
-      <title>[Seattle] Construct new two family dwelling (W - SFR3 &amp; SFR4)  per plan. (Establish use as two single-family residences and one two-family residence per land use code. Construct new one- and two-family dwellings  per plan. Review and processing for three records under 7120420-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7122113-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7122113-CN
-Issued: 2026-07-08
-Address: 10461 62ND AVE S
-Contractor: 
-Valuation: 579600.0
-Units: 4</description>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

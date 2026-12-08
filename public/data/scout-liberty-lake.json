@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T06:24:45+00:00",
+  "generated_at": "2026-12-08T12:50:33+00:00",
   "issuer": "Liberty Lake",
-  "source_date_start": "2026-09-09",
-  "source_date_end": "2026-12-07",
+  "source_date_start": "2026-09-10",
+  "source_date_end": "2026-12-08",
   "permits": [
     {
       "key": "WA|liberty lake|bld2026-0186",
@@ -361,24 +361,6 @@
       "valuation": 1690127,
       "score": 40,
       "source_url": "https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&returnGeometry=false&f=pjson",
-      "source_name": "City of Liberty Lake ArcGIS issued building permits",
-      "status": "Issued"
-    },
-    {
-      "key": "WA|liberty lake|bld2026-0289",
-      "state": "WA",
-      "jurisdiction": "Liberty Lake",
-      "permit_number": "BLD2026-0289",
-      "issued_date": "2026-09-09",
-      "classification": "SINGLE_FAMILY",
-      "permit_type": "New single-family dwelling",
-      "project_name": "New single-family dwelling",
-      "address": "21071 E THOMPSON AVE, LIBERTY LAKE",
-      "contractor": null,
-      "units": 1,
-      "valuation": 584795.8,
-      "score": 20,
-      "source_url": "https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0289%27&outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&returnGeometry=false&f=pjson",
       "source_name": "City of Liberty Lake ArcGIS issued building permits",
       "status": "Issued"
     }

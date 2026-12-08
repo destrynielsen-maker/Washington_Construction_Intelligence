@@ -5,6 +5,76 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00469</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/6be5ccdf-40b6-40aa-b24e-edab91b51f5e</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00469
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 6 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00468</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/5acc79c6-5bd8-4b26-8991-c1d46d7d89a2</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00468
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 5 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00467</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/de266e0f-8944-4c4f-bfd6-4b8df3b41afb</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00467
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 4 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00465</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/ca225d44-849f-473b-a676-2fd482291668</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00465
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 2 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldcc-2026-00464</guid>
+      <title>[Richland] New Commercial Construction</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/17c9fae4-c31c-4a14-8da0-66cefabc9da4</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: BLDCC-2026-00464
+Issued: 2026-12-07
+Address: 3601 GRAPEVIEW ST Bldg Unit: 1 RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7134983-cn</guid>
       <title>[Seattle] Construct west two-family dwelling (Duplex3)  per plan.  (Establish use as attached housing  per land use code.  Construct (3) two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN).</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134983-CN</link>
@@ -3433,76 +3503,6 @@ Contractor:
 Valuation: 664562.0
 Units: 3</description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605328</guid>
-      <title>[Spokane County] New multifamily building</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: B2605328
-Issued: 2026-10-21
-Address: 4860 S UNITED RD
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605384</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605384
-Issued: 2026-10-21
-Address: 1264 N RAMBO RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7165094-cn</guid>
-      <title>[Seattle] Construct a detached carport  accessory to existing one-family dwelling  subject-to-field inspection (STFI).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7165094-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7165094-CN
-Issued: 2026-10-21
-Address: 10031 41ST AVE SW
-Contractor: 
-Valuation: 1000.0
-Units: </description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|rockford|b2605834</guid>
-      <title>[Rockford] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605834
-Issued: 2026-10-21
-Address: 537 S 2ND ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7117265-cn</guid>
-      <title>[Seattle] Construct SOUTH two-family dwelling  per plan. [Establish use as housing for one and two attached dwelling units  per land use code. Construct one- and two-family dwellings  per plan. Review and processing for (2) construction records under 7117265-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7117265-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7117265-CN
-Issued: 2026-10-20
-Address: 2222 NE 80TH ST
-Contractor: 
-Valuation: 617735.0
-Units: 2</description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
