@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T06:51:13+00:00",
+  "generated_at": "2026-12-08T12:50:33+00:00",
   "issuer": "Spokane County",
-  "source_date_start": "2026-09-09",
-  "source_date_end": "2026-12-07",
+  "source_date_start": "2026-09-10",
+  "source_date_end": "2026-12-08",
   "permits": [
     {
       "key": "WA|spokane county|b2606280",
@@ -1508,24 +1508,6 @@
       "permit_type": "Single Family / New",
       "project_name": "New single-family dwelling",
       "address": "4405 E CORALIE LN",
-      "contractor": null,
-      "units": 1,
-      "valuation": null,
-      "score": 15,
-      "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
-      "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
-    },
-    {
-      "key": "WA|spokane county|b2604557",
-      "state": "WA",
-      "jurisdiction": "Spokane County",
-      "permit_number": "B2604557",
-      "issued_date": "2026-09-09",
-      "classification": "SINGLE_FAMILY",
-      "permit_type": "Single Family / New",
-      "project_name": "New single-family dwelling",
-      "address": "803 W WHITE RD",
       "contractor": null,
       "units": 1,
       "valuation": null,
