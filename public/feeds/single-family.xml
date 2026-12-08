@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7165049-cn</guid>
+      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7165049-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7165049-CN
+Issued: 2026-12-07
+Address: 2109 29TH AVE S
+Contractor: 
+Valuation: 199957.0
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7110556-cn</guid>
+      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code.  Construct one-family dwelling  per plan</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110556-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7110556-CN
+Issued: 2026-12-07
+Address: 12524 6TH AVE NW
+Contractor: 
+Valuation: 279435.0
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-3006</guid>
       <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -845,6 +873,20 @@ Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0429</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0429%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BLD2026-0429
+Issued: 2026-11-18
+Address: 21050 E AUGUSTA AVE, LIBERTY LAKE
+Contractor: 
+Valuation: 702570.3
+Units: 1</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-2845</guid>
       <title>[Kennewick] Residential / Express Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -1247,6 +1289,20 @@ Issued: 2026-11-13
 Address: 242 ROCKWOOD DR RICHLAND WA 99352
 Contractor: 
 Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|liberty lake|bld2026-0438</guid>
+      <title>[Liberty Lake] New single-family dwelling</title>
+      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0438%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLD2026-0438
+Issued: 2026-11-13
+Address: 1793 N KRAMER PKWY, LIBERTY LAKE
+Contractor: 
+Valuation: 279274.4
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3447,62 +3503,6 @@ Contractor:
 Valuation: 322218.0
 Units: </description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7110308-cn</guid>
-      <title>[Seattle] Construct new Middle one family dwelling  per plan (Establish use as single family residence per land use code.  Construct 3 new one family dwellings per plan.  Review and processing for 3 records under 7085323-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110308-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7110308-CN
-Issued: 2026-09-28
-Address: 6806 40TH AVE NE
-Contractor: 
-Valuation: 328443.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7085323-cn</guid>
-      <title>[Seattle] Construct new West one family dwelling  per plan (Establish use as single family residence per land use code.  Construct 3 new one family dwellings per plan.  Review and processing for 3 records under 7085323-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7085323-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7085323-CN
-Issued: 2026-09-28
-Address: 6808 40TH AVE NE
-Contractor: 
-Valuation: 348796.0
-Units: 3</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|othello|bld2026-0088</guid>
-      <title>[Othello] New single-family dwelling</title>
-      <link>https://www.othellowa.gov/media/Building-and-Planning/Building%20Permit%20Reports/Building%20Permit%20Reports%202026/2026.09#page=1</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0088
-Issued: 2026-09-28
-Address: 1234 E MT HOOD ST, OTHELLO
-Contractor: 
-Valuation: 248062.93
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2604447</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2604447
-Issued: 2026-09-25
-Address: 11739 E TALLMAN RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
