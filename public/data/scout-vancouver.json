@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:53:48+00:00",
+  "generated_at": "2026-12-08T06:24:45+00:00",
   "issuer": "Vancouver",
   "source_date_start": "2026-09-09",
   "source_date_end": "2026-12-07",
@@ -37,6 +37,24 @@
       "valuation": 596323.44,
       "score": 40,
       "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx",
+      "source_name": "City of Vancouver weekly issued building permit workbook",
+      "status": "Issued"
+    },
+    {
+      "key": "WA|vancouver|cmi-382042",
+      "state": "WA",
+      "jurisdiction": "Vancouver",
+      "permit_number": "CMI-382042",
+      "issued_date": "2026-11-30",
+      "classification": "COMMERCIAL",
+      "permit_type": "Commercial / New",
+      "project_name": "DS The Mav Community Building & Office",
+      "address": "13211 NE 4TH ST VANCOUVER WA 98684",
+      "contractor": "TEAM CONSTRUCTION LLC",
+      "units": null,
+      "valuation": 649086.62,
+      "score": 40,
+      "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2026/12/2026-11-30.xlsx",
       "source_name": "City of Vancouver weekly issued building permit workbook",
       "status": "Issued"
     }

@@ -509,6 +509,20 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|vancouver|cmi-382042</guid>
+      <title>[Vancouver] DS The Mav Community Building &amp; Office</title>
+      <link>https://www.cityofvancouver.us/wp-content/uploads/2026/12/2026-11-30.xlsx</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: CMI-382042
+Issued: 2026-11-30
+Address: 13211 NE 4TH ST VANCOUVER WA 98684
+Contractor: TEAM CONSTRUCTION LLC
+Valuation: 649086.62
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7110554-cn</guid>
       <title>[Seattle] Allow housing for two attached dwelling units  per land use code. Existing detached dwelling with AADU to remain. Construct east two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110554-CN</link>
@@ -3488,20 +3502,6 @@ Address: 2222 NE 80TH ST
 Contractor: 
 Valuation: 617735.0
 Units: 2</description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2603758</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2603758
-Issued: 2026-10-20
-Address: 11509 N WAIKIKI RANCH LN
-Contractor: 
-Valuation: 
-Units: 1</description>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

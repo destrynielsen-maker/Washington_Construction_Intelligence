@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:53:48+00:00",
+  "generated_at": "2026-12-08T06:24:45+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -132,6 +132,18 @@
         "Benton County"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "TEAM CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 649086.62,
+      "jurisdictions": [
+        "Vancouver"
+      ],
+      "top_score": 40
     },
     {
       "contractor": "1 STRUCTURE LLC",
