@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:31:39+00:00",
+  "generated_at": "2026-12-08T00:53:48+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -50,18 +50,6 @@
       "top_score": 25
     },
     {
-      "contractor": "SIGNATURE HOMES & DESIGN LLC",
-      "permits_90d": 2,
-      "single_family": 2,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 812000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
       "contractor": "STRIZHAK HAVEN RANCH LLC",
       "permits_90d": 2,
       "single_family": 2,
@@ -82,18 +70,6 @@
       "combined_valuation": 626877.94,
       "jurisdictions": [
         "Pasco"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "MARKEL DEVELOPMENTS LLC",
-      "permits_90d": 2,
-      "single_family": 2,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 574000.0,
-      "jurisdictions": [
-        "Benton County"
       ],
       "top_score": 20
     },
@@ -218,6 +194,18 @@
       "top_score": 20
     },
     {
+      "contractor": "SIGNATURE HOMES & DESIGN LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 406000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "Landmark Homes",
       "permits_90d": 1,
       "single_family": 1,
@@ -284,6 +272,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 289000.0,
+      "jurisdictions": [
+        "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "MARKEL DEVELOPMENTS LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 287000.0,
       "jurisdictions": [
         "Benton County"
       ],
