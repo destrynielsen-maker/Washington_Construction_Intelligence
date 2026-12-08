@@ -89,6 +89,7 @@ class SpokaneCityTests(unittest.TestCase):
             records = load_permits(root / 'data' / 'permits.json')
             self.assertEqual(list(records), ['WA|city of spokane|b2604501bldc'])
             self.assertEqual(repeated['qualifying_stored'], first['qualifying_stored'])
+            self.assertIn('latest qualifying issue date is 2026-11-16', repeated['sources'][0]['note'])
             self.assertIn('previous linked report ends 2026-08-02', repeated['sources'][0]['note'])
             failed = pipeline.run(root)
             self.assertEqual(load_permits(root / 'data' / 'permits.json'), records)
@@ -110,8 +111,11 @@ def hosted_check():
         assert result.observed_dates[-1] == '2026-11-22'
         permits = {p.permit_number: classify_permit(p) for p in result.permits}
         assert len(permits) == len(result.permits) == 14
-        assert all(p.qualifies and p.jurisdiction == 'City of Spokane' and not p.owner for p in permits.values())
+        assert all(p.qualifies and p.jurisdiction == 'City of Spokane' and not p.owner and not p.contractor
+                   for p in permits.values())
         assert Counter(p.classification for p in permits.values()) == {'SINGLE_FAMILY': 10, 'MULTIFAMILY': 4}
+        assert 'latest qualifying issue date is 2026-11-19' in result.note
+        assert 'previous linked report ends 2026-08-02' in result.note
         for permit_id, issued, units, page in (
             ('B2604501BLDC', '2026-11-16', 12, 1), ('B2604503BLDC', '2026-11-16', 10, 2),
             ('B2607616BLDC', '2026-11-18', 9, 16), ('B2617673BLDR', '2026-11-19', 1, 22),

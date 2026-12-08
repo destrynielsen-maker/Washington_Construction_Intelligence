@@ -167,9 +167,12 @@ class SpokaneCityCollector:
         permits, dates = parse_report(_download(session, current.url, 5_000_000), current)
         previous = reports[1].end if len(reports) > 1 else None
         history_note = f'The previous linked report ends {previous}. ' if previous else ''
+        latest_issue = max((permit.issued_date for permit in permits), default=None)
+        issue_note = (f'The latest qualifying issue date is {latest_issue}. ' if latest_issue
+                      else 'The posted week has no qualifying issuances. ')
         return CollectionResult(self.name, permits, self.source_url,
                                 f'Official issue dates for the latest posted week {current.start} to {current.end}. '
-                                f'{history_note}The City archive posts intermittently and coverage is limited to released weeks. '
+                                f'{issue_note}{history_note}The City archive posts intermittently and coverage is limited to released weeks. '
                                 'Scope is explicit new detached homes, multifamily and commercial buildings. '
                                 'The combined contractor, architect and engineer field is omitted because it does not identify role.',
                                 observed_count=len(dates), observed_dates=dates)
