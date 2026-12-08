@@ -31,7 +31,7 @@
     'key', 'state', 'jurisdiction', 'permit_number', 'record_kind', 'issued_date', 'classification', 'permit_type',
     'building_use', 'project_name', 'address', 'contractor', 'units', 'valuation', 'status',
     'source_name', 'source_url', 'date_basis', 'observed_issued_date', 'evidence_url', 'score',
-    'official_permit_id', 'owner'
+    'official_permit_id', 'owner', 'source_notice'
   ];
 
   function escapeHtml(value) {
@@ -273,6 +273,7 @@
         ['Official permit ID', config.identity?.(permit)],
         ['Source status', permit.status],
         ['Source', permit.source_name],
+        ['Source terms', raw.source_notice],
         ['Coverage status', sourceInfo ? healthLabels[sourceInfo.status] || sourceInfo.status : null]
       ]
     };
@@ -284,7 +285,7 @@
         ...permit, issued_date: permit.dateBasis === 'official' ? permit.issued_date : '',
         date_basis: permit.dateBasis, observed_issued_date: permit.dateBasis === 'observed' ? permit.issued_date : '',
         evidence_url: permit.evidence, official_permit_id: config.identity?.(permit),
-        record_kind: 'building_permit'
+        record_kind: 'building_permit', source_notice: permit.raw?.source_notice
       };
       return csvFields.map(field => data[field]);
     });

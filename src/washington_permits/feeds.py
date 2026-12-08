@@ -17,11 +17,14 @@ def _write(title: str, site: str, permits: list[Permit], out: Path) -> None:
         ET.SubElement(item,"guid",{"isPermaLink":"false"}).text=p.key
         ET.SubElement(item,"title").text=f"[{p.jurisdiction}] {p.project_name or p.address or p.permit_number}"
         ET.SubElement(item,"link").text=p.source_url or site
-        ET.SubElement(item,"description").text="\n".join([
+        description = [
             f"Category: {p.classification}",f"Score: {p.score}",f"Permit: {p.permit_number}",
             f"Issued: {p.issued_date}",f"Address: {p.address}",f"Contractor: {p.contractor or ''}",
             f"Valuation: {p.valuation or ''}",f"Units: {p.units or ''}"
-        ])
+        ]
+        if p.source_notice:
+            description.append(p.source_notice)
+        ET.SubElement(item,"description").text="\n".join(description)
         try:
             ET.SubElement(item,"pubDate").text=format_datetime(datetime.fromisoformat(p.issued_date).replace(tzinfo=timezone.utc))
         except ValueError:

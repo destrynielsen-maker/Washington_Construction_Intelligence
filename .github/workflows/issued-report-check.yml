@@ -14,6 +14,8 @@ on:
       - 'tests/test_spokane_city.py'
       - 'tests/test_yakima_city.py'
       - 'tests/test_yakima_city_evidence.cjs'
+      - 'tests/test_pierce_county.py'
+      - 'tests/test_pierce_county_evidence.cjs'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -86,5 +88,14 @@ jobs:
         run: |
           python tests/test_yakima_city.py --hosted-yakima-city
           node --test tests/test_yakima_city_evidence.cjs
+        env:
+          PYTHONPATH: src
+      - name: Verify Pierce County issued windows, history, exports and evidence
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/pierce-county-issued'
+        run: |
+          python tests/test_pierce_county.py --hosted-pierce-county
+          node --test tests/test_pierce_county_evidence.cjs
         env:
           PYTHONPATH: src

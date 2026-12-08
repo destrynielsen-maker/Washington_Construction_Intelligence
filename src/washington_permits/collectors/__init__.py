@@ -10,6 +10,7 @@ from .moses_lake import MosesLakeCollector
 from .okanogan_county import OkanoganCountyPermitCollector
 from .othello import OthelloPermitCollector
 from .pasco import PascoPermitCollector
+from .pierce_county import PierceCountyCollector
 from .richland import RichlandPermitCollector
 from .rockford import RockfordCollector
 from .spokane_city import SpokaneCityCollector
@@ -37,4 +38,4 @@ COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(),
               KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
               SpokaneCountyCollector(), SPOKANE_CITY_HOLD, RockfordCollector(), VancouverCollector(), BellevueCollector(),
-              TacomaCollector(), YAKIMA_CITY_HOLD]
+              TacomaCollector(), YAKIMA_CITY_HOLD, PierceCountyCollector()]

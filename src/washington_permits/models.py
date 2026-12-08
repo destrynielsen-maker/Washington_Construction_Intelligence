@@ -31,6 +31,10 @@ class Permit:
     def key(self) -> str:
         return f"{self.state}|{self.jurisdiction.strip().lower()}|{self.permit_number.strip().lower()}"
 
+    @property
+    def source_notice(self) -> str:
+        return (self.raw or {}).get("source_notice") or ""
+
     def to_dict(self) -> dict:
         return asdict(self)
 
