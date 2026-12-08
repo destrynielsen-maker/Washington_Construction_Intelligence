@@ -16,6 +16,8 @@ on:
       - 'tests/test_yakima_city_evidence.cjs'
       - 'tests/test_pierce_county.py'
       - 'tests/test_pierce_county_evidence.cjs'
+      - 'tests/test_everett.py'
+      - 'tests/test_everett_evidence.cjs'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -97,5 +99,14 @@ jobs:
         run: |
           python tests/test_pierce_county.py --hosted-pierce-county
           node --test tests/test_pierce_county_evidence.cjs
+        env:
+          PYTHONPATH: src
+      - name: Verify City of Everett official issue windows and notice propagation
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/everett-city-issued'
+        run: |
+          python tests/test_everett.py --hosted-everett
+          node --test tests/test_everett_evidence.cjs
         env:
           PYTHONPATH: src
