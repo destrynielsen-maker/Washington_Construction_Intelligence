@@ -958,6 +958,21 @@ Units: 5</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of everett|b2604-093</guid>
+      <title>[City of Everett] New primary commercial building</title>
+      <link>https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2604-093&amp;%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype</link>
+      <description>Category: COMMERCIAL
+Score: 50
+Permit: B2604-093
+Issued: 2026-11-24
+Address: 820 N BROADWAY, EVERETT, WA, 98201
+Contractor: 
+Valuation: 22391143.0
+Units: 
+The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7156573-cn</guid>
       <title>[Seattle] Construct new two-family dwelling (SW DU#4)  per plan. (Establish use as housing for two attached dwelling units and three detached dwelling unit  per land use code. Construct (3) new one-family dwellings and (1) new two-family dwelling  per plan. Review and processing for four records under 7148722-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7156573-CN</link>
@@ -1097,6 +1112,21 @@ Contractor:
 Valuation: 321579.66
 Units: 1
 Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of everett|b2609-037</guid>
+      <title>[City of Everett] New detached single-family dwelling</title>
+      <link>https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2609-037&amp;%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2609-037
+Issued: 2026-11-24
+Address: 2229 124TH ST SE, EVERETT, WA, 98208-6623
+Contractor: 
+Valuation: 490413.0
+Units: 1
+The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3477,34 +3507,6 @@ Score: 15
 Permit: B2605673
 Issued: 2026-10-28
 Address: 10319 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605669</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605669
-Issued: 2026-10-28
-Address: 10320 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605664</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605664
-Issued: 2026-10-28
-Address: 10325 N ASSEMBLY ST
 Contractor: 
 Valuation: 
 Units: 1</description>
