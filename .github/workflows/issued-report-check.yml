@@ -11,6 +11,7 @@ on:
       - 'tests/test_vancouver_evidence.cjs'
       - 'tests/test_bellevue.py'
       - 'tests/test_tacoma.py'
+      - 'tests/test_spokane_city.py'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -66,5 +67,12 @@ jobs:
           github.event.pull_request.head.repo.full_name == github.repository &&
           github.head_ref == 'feat/tacoma-official-issued-buildings'
         run: python tests/test_tacoma.py --hosted-tacoma
+        env:
+          PYTHONPATH: src
+      - name: Verify Spokane City official published weeks and repeated collection
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/spokane-city-published-issued-weeks'
+        run: python tests/test_spokane_city.py --hosted-spokane-city
         env:
           PYTHONPATH: src

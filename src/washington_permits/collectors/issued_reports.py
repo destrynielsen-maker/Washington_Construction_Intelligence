@@ -43,14 +43,14 @@ class _ReportAnchors(HTMLParser):
             self.href = None
 
 
-def report_anchors(html: str, index_url: str):
+def report_anchors(html: str, index_url: str, *, additional_hosts=()):
     anchors = _ReportAnchors()
     anchors.feed(html)
-    host = urlsplit(index_url).netloc
+    hosts = (urlsplit(index_url).netloc, *additional_hosts)
     for label, href in anchors.links:
         url = urljoin(index_url, href)
         target = urlsplit(url)
-        if target.scheme == 'https' and target.netloc == host and not target.fragment:
+        if target.scheme == 'https' and target.netloc in hosts and not target.fragment:
             yield label, url, target
 
 
