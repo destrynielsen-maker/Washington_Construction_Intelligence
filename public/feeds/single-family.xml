@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|pasco|b26-1339</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1339
+Issued: 2026-12-08
+Address: 6007 MARINA DR
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 371009.7
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7165049-cn</guid>
       <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7165049-CN</link>
@@ -439,6 +453,21 @@ Units: 6</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1070734</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1070734&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1070734
+Issued: 2026-11-30
+Address: 15304 46TH AVCT E
+Contractor: 
+Valuation: 574841.16
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-2581</guid>
       <title>[Kennewick] Residential / Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -719,6 +748,51 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1079084</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1079084&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 1079084
+Issued: 2026-11-24
+Address: 13910 186TH ST E
+Contractor: 
+Valuation: 377291.98
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1078896</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1078896&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 1078896
+Issued: 2026-11-24
+Address: 14637 207TH AVENUE CT E
+Contractor: 
+Valuation: 321579.66
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1077864</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1077864&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 1077864
+Issued: 2026-11-23
+Address: 1726 CHANNEL RD E
+Contractor: 
+Valuation: 1012019.96
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|benton county|bldr-2026-0173</guid>
       <title>[Benton County] NEW SINGLE FAMILY DWELLING OVER UNFINISHED BASEMENT. MAIL FLOOR 1,987 SQ FT FINISHED SPACE. BASEMENT 2,015 SQ FT UNFINISHED SPACE. ATTACHED GARAGE 882 SQ FT</title>
       <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/November.pdf?t=202612031124180#page=2</link>
@@ -730,6 +804,36 @@ Address: 4155 S KINGWOOD ST, KENNEWICK, WA 99337
 Contractor: VP HERITAGE HOMES
 Valuation: 503000.0
 Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1078748</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1078748&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1078748
+Issued: 2026-11-23
+Address: 20623 23RD AVENUE CT E
+Contractor: 
+Valuation: 537863.78
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1077712</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1077712&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1077712
+Issued: 2026-11-23
+Address: 15306 210TH AVCT E
+Contractor: 
+Valuation: 588531.54
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3405,104 +3509,6 @@ Contractor:
 Valuation: 368912.0
 Units: 1</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0398</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0398%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0398
-Issued: 2026-10-02
-Address: 2567 N RYDAL LN, LIBERTY LAKE
-Contractor: 
-Valuation: 248128.5
-Units: 1</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0350</guid>
-      <title>[Liberty Lake] New single-family dwelling</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0350%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLD2026-0350
-Issued: 2026-10-02
-Address: 2559 N RYDAL LN, LIBERTY LAKE
-Contractor: 
-Valuation: 248128.5
-Units: 1</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7133169-cn</guid>
-      <title>[Seattle] Construct North two family building (Bldg A)  per plan (Establish use as attached housing  per land use code.  Construct (2) two family buildings  per plan.  Review and processing for 2 records under 7109888-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7133169-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7133169-CN
-Issued: 2026-10-01
-Address: 6607 30TH AVE NW
-Contractor: 
-Valuation: 779953.0
-Units: 2</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7109888-cn</guid>
-      <title>[Seattle] Construct South two family building (Bldg A)  per plan (Establish use as attached housing  per land use code.  Construct (2) two family buildings  per plan.  Review and processing for 2 records under 7109888-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7109888-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7109888-CN
-Issued: 2026-10-01
-Address: 6603 30TH AVE NW
-Contractor: 
-Valuation: 726385.0
-Units: 2</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2604660</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2604660
-Issued: 2026-10-01
-Address: 1034 E EXCELSIOR RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|bldr-2026-0070</guid>
-      <title>[Benton County] CONSTRUCT A NEW 3533 SQFT SFR</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: BLDR-2026-0070
-Issued: 2026-09-30
-Address: 7412 S HAYSTACK ST, KENNEWICK, WA 99338
-Contractor: BRANSON ROBERT HOMES
-Valuation: 480000.0
-Units: 1</description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|bldr-2026-0062</guid>
-      <title>[Benton County] NEW SFD CONSTRUCTION</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: BLDR-2026-0062
-Issued: 2026-09-30
-Address: 6644 E 2ND ST, BENTON CITY, WA 99320
-Contractor: DISTINGUISHED HOMES
-Valuation: 294000.0
-Units: 1</description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

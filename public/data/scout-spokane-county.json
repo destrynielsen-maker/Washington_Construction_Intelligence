@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:49:59+00:00",
+  "generated_at": "2026-12-08T19:28:41+00:00",
   "issuer": "Spokane County",
   "source_date_start": "2026-09-10",
   "source_date_end": "2026-12-08",
@@ -20,7 +20,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606298",
@@ -38,7 +39,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606296",
@@ -56,7 +58,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605460",
@@ -74,7 +77,8 @@
       "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606995",
@@ -92,7 +96,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606324",
@@ -110,7 +115,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606983",
@@ -128,7 +134,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606570",
@@ -146,7 +153,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604415",
@@ -164,7 +172,8 @@
       "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606375",
@@ -182,7 +191,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606126",
@@ -200,7 +210,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605905",
@@ -218,7 +229,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606689",
@@ -236,7 +248,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605461",
@@ -254,7 +267,8 @@
       "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605703",
@@ -272,7 +286,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606492",
@@ -290,7 +305,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605960",
@@ -308,7 +324,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605568",
@@ -326,7 +343,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606592",
@@ -344,7 +362,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605682",
@@ -362,7 +381,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606074",
@@ -380,7 +400,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606151",
@@ -398,7 +419,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604649",
@@ -416,7 +438,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606234",
@@ -434,7 +457,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603391",
@@ -452,7 +476,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605909",
@@ -470,7 +495,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603362",
@@ -488,7 +514,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606240",
@@ -506,7 +533,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606154",
@@ -524,7 +552,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605126",
@@ -542,7 +571,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604588",
@@ -560,7 +590,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606251",
@@ -578,7 +609,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606248",
@@ -596,7 +628,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606245",
@@ -614,7 +647,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605824",
@@ -632,7 +666,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604820",
@@ -650,7 +685,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604398",
@@ -668,7 +704,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603773",
@@ -686,7 +723,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605894",
@@ -704,7 +742,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605684",
@@ -722,7 +761,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606295",
@@ -740,7 +780,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606279",
@@ -758,7 +799,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605683",
@@ -776,7 +818,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605673",
@@ -794,7 +837,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605669",
@@ -812,7 +856,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605664",
@@ -830,7 +875,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605660",
@@ -848,7 +894,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605437",
@@ -866,7 +913,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605054",
@@ -884,7 +932,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605384",
@@ -902,7 +951,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605328",
@@ -920,7 +970,8 @@
       "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603758",
@@ -938,7 +989,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605767",
@@ -956,7 +1008,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605172",
@@ -974,7 +1027,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605593",
@@ -992,7 +1046,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603589",
@@ -1010,7 +1065,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605648",
@@ -1028,7 +1084,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605269",
@@ -1046,7 +1103,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604973",
@@ -1064,7 +1122,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604635",
@@ -1082,7 +1141,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605738",
@@ -1100,7 +1160,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2606063",
@@ -1118,7 +1179,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604449",
@@ -1136,7 +1198,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604660",
@@ -1154,7 +1217,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604789",
@@ -1172,7 +1236,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604811",
@@ -1190,7 +1255,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604447",
@@ -1208,7 +1274,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604093",
@@ -1226,7 +1293,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605378",
@@ -1244,7 +1312,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603943",
@@ -1262,7 +1331,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2602337",
@@ -1280,7 +1350,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2602033",
@@ -1298,7 +1369,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604642",
@@ -1316,7 +1388,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604899",
@@ -1334,7 +1407,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604683",
@@ -1352,7 +1426,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604161",
@@ -1370,7 +1445,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604639",
@@ -1388,7 +1464,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604730",
@@ -1406,7 +1483,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2605036",
@@ -1424,7 +1502,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604247",
@@ -1442,7 +1521,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2603791",
@@ -1460,7 +1540,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604723",
@@ -1478,7 +1559,8 @@
       "score": 40,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604573",
@@ -1496,7 +1578,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     },
     {
       "key": "WA|spokane county|b2604380",
@@ -1514,7 +1597,8 @@
       "score": 15,
       "source_url": "https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245",
       "source_name": "Spokane County GIS Building and Planning Permits (CC BY)",
-      "status": "ISSUED"
+      "status": "ISSUED",
+      "source_notice": ""
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:49:59+00:00",
+  "generated_at": "2026-12-08T19:28:41+00:00",
   "issuer": "Okanogan County",
   "source_date_start": "2026-09-10",
   "source_date_end": "2026-12-08",
@@ -20,7 +20,8 @@
       "score": 20,
       "source_url": "https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1",
       "source_name": "Okanogan County Weekly Building Permits Issued",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|okanogan county|26-0321",
@@ -38,7 +39,8 @@
       "score": 15,
       "source_url": "https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1",
       "source_name": "Okanogan County Weekly Building Permits Issued",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:49:59+00:00",
+  "generated_at": "2026-12-08T19:28:41+00:00",
   "issuer": "City of Yakima",
   "source_date_start": "2026-09-10",
   "source_date_end": "2026-12-08",
@@ -20,7 +20,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B261070%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b261037",
@@ -38,7 +39,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B261037%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b261064",
@@ -56,7 +58,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B261064%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b261063",
@@ -74,7 +77,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B261063%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260934",
@@ -92,7 +96,8 @@
       "score": 40,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260934%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260760",
@@ -110,7 +115,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260760%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260764",
@@ -128,7 +134,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260764%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260763",
@@ -146,7 +153,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260763%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260762",
@@ -164,7 +172,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260762%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260761",
@@ -182,7 +191,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260761%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260759",
@@ -200,7 +210,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260759%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260758",
@@ -218,7 +229,8 @@
       "score": 45,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260758%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260667",
@@ -236,7 +248,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260667%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260976",
@@ -254,7 +267,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260976%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|city of yakima|b260914",
@@ -272,7 +286,8 @@
       "score": 15,
       "source_url": "https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&where=PermitID+%3D+%27B260914%27&returnGeometry=false&outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate",
       "source_name": "City of Yakima Building Permits open data",
-      "status": "Issued"
+      "status": "Issued",
+      "source_notice": ""
     }
   ]
 }

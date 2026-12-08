@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:49:59+00:00",
+  "generated_at": "2026-12-08T19:28:41+00:00",
   "issuer": "Tacoma",
   "source_date_start": "2026-09-10",
   "source_date_end": "2026-12-08",
@@ -20,7 +20,8 @@
       "score": 75,
       "source_url": "https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&returnGeometry=false&where=permit_number+%3D+%27BLDCN25-0047%27&outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units",
       "source_name": "City of Tacoma Permit Dashboard",
-      "status": "Permit Issued"
+      "status": "Permit Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|tacoma|bldrn26-0345",
@@ -38,7 +39,8 @@
       "score": 15,
       "source_url": "https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&returnGeometry=false&where=permit_number+%3D+%27BLDRN26-0345%27&outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units",
       "source_name": "City of Tacoma Permit Dashboard",
-      "status": "Permit Issued"
+      "status": "Permit Issued",
+      "source_notice": ""
     },
     {
       "key": "WA|tacoma|bldrn26-0313",
@@ -56,7 +58,8 @@
       "score": 20,
       "source_url": "https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&returnGeometry=false&where=permit_number+%3D+%27BLDRN26-0313%27&outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units",
       "source_name": "City of Tacoma Permit Dashboard",
-      "status": "Permit Issued"
+      "status": "Permit Issued",
+      "source_notice": ""
     }
   ]
 }

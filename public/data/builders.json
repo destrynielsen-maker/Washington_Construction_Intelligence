@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:49:59+00:00",
+  "generated_at": "2026-12-08T19:28:41+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -238,6 +238,18 @@
       "combined_valuation": 377000.0,
       "jurisdictions": [
         "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "LENNAR NORTHWEST LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 371009.7,
+      "jurisdictions": [
+        "Pasco"
       ],
       "top_score": 20
     },
