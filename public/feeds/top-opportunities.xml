@@ -383,6 +383,20 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260934</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260934%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: B260934
+Issued: 2026-11-19
+Address: 1109 N 2ND ST #1-3
+Contractor: 
+Valuation: 
+Units: 3</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|vancouver|cmi-392123</guid>
       <title>[Vancouver] DS Take 5 Oil Change at Vancouver Plaza</title>
       <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
@@ -425,6 +439,20 @@ Units: 2</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260760</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260760%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260760
+Issued: 2026-11-18
+Address: 1506 E ALDER ST BLDG C #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7005157-cn</guid>
       <title>[Seattle] Construct north one-family dwelling  per plan. (Establish use as housing for two (2) stacked dwelling units and one (1) detached dwelling unit  per land use code. Construct one (1) two-family dwelling and one (1) one-family dwelling  per plan. Review and process for two (2) records under 6998400-CN).)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7005157-CN</link>
@@ -451,6 +479,90 @@ Contractor: 47 NORTH HOMES
 Valuation: 1205000.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260764</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260764%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260764
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG G #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260763</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260763%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260763
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG F #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260762</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260762%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260762
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG E #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260761</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260761%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260761
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG D #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260759</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260759%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260759
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG B #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260758</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260758%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260758
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG A #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|vancouver|cmi-390087</guid>
@@ -3391,118 +3503,6 @@ Contractor:
 Valuation: 460570.0
 Units: 2</description>
       <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7116067-cn</guid>
-      <title>[Seattle] Construct NW one-family dwelling BLDG1  per plan. (Establish use as single-family residence with or without attached accessory dwelling units  per land use code. Construct (3) one-family dwellings and (1) two-family dwelling  per plan. Review and processing for four records under 7116067-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7116067-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7116067-CN
-Issued: 2026-07-16
-Address: 9608 MARY AVE NW
-Contractor: 
-Valuation: 473219.0
-Units: 1</description>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7126787-cn</guid>
-      <title>[Seattle] Construct west #2 two family dwelling  per plan. (Establish use as townhouse  per land use code. Construct (2) new two-family dwellings  per plan. Review and processing for two records under 7119240-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7126787-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7126787-CN
-Issued: 2026-07-15
-Address: 4901 A ERSKINE WAY SW
-Contractor: 
-Valuation: 709168.0
-Units: 2</description>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7119240-cn</guid>
-      <title>[Seattle] Construct east #1 two family dwelling  per plan. (Establish use as townhouse  per land use code. Construct (2) new two-family dwellings  per plan. Review and processing for two records under 7119240-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7119240-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7119240-CN
-Issued: 2026-07-15
-Address: 4903 A ERSKINE WAY SW
-Contractor: 
-Valuation: 698627.0
-Units: 2</description>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121462-cn</guid>
-      <title>[Seattle] Construct west two-family dwelling  per plan. (Establish use as townhouse and single-family dwelling unit  per land use code. Construct one and two-family dwelling  per plan. Review and processing for two records under 7121462-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121462-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7121462-CN
-Issued: 2026-07-13
-Address: 12332 16TH AVE NE
-Contractor: 
-Valuation: 750672.0
-Units: 2</description>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7124328-cn</guid>
-      <title>[Seattle] Construct east one-family dwelling  per plan. (Establish use as townhouse and single-family dwelling unit  per land use code. Construct one and two-family dwelling  per plan. Review and processing for two records under 7121462-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7124328-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7124328-CN
-Issued: 2026-07-13
-Address: 12328 16TH AVE NE
-Contractor: 
-Valuation: 350782.0
-Units: 1</description>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7109265-cn</guid>
-      <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7109265-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7109265-CN
-Issued: 2026-07-13
-Address: 5124 S BRIGHTON ST
-Contractor: 
-Valuation: 381672.0
-Units: 2</description>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7094225-cn</guid>
-      <title>[Seattle] Construct south townhouse  per plan. (Establish use as townhouses per land use code. Construct two 4-unit townhouse structures per plan. Review and processing for two records under 6989023-CN).</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7094225-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 7094225-CN
-Issued: 2026-07-09
-Address: 7908 M L KING JR WAY S
-Contractor: 
-Valuation: 1191490.0
-Units: 4</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|6989023-cn</guid>
-      <title>[Seattle] Construct north townhouse  per plan. (Establish use as townhouses per land use code. Construct two 4-unit townhouse structures per plan. Review and processing for two records under 6989023-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6989023-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 6989023-CN
-Issued: 2026-07-09
-Address: 4205 S KENYON ST
-Contractor: 
-Valuation: 1191490.0
-Units: 4</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

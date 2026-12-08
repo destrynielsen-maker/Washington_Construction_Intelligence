@@ -89,6 +89,34 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b261070</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261070%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261070
+Issued: 2026-12-04
+Address: 5804 WOOLSEY RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261037</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261037%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261037
+Issued: 2026-12-04
+Address: 5802 WOOLSEY RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|bellevue|26 110212 bs</guid>
       <title>[Bellevue] New primary single-family residence</title>
       <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20110212%20BS/Bellevue</link>
@@ -534,6 +562,34 @@ Address: 11037 C 15TH AVE NE
 Contractor: 
 Valuation: 239905.0
 Units: 2</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261064</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261064%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261064
+Issued: 2026-11-30
+Address: 2010 GALA AVE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261063</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261063%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261063
+Issued: 2026-11-30
+Address: 9307 GOLDEN DR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1209,6 +1265,20 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260667</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260667%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260667
+Issued: 2026-11-16
+Address: 2105 W YAKIMA AVE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7127952-cn</guid>
       <title>[Seattle] Construct new one-family dwelling (North SFR1)  per plan. [Establish use as housing for three detached dwelling units  per land use code. Construct as three one-family dwellings  per plan. Review and processing for three records under 7127952-CN).</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127952-CN</link>
@@ -1483,6 +1553,20 @@ Score: 15
 Permit: BLDRC-2026-01545
 Issued: 2026-11-10
 Address: 2128 DULCIS AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260976</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260976%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260976
+Issued: 2026-11-10
+Address: 2105 LOVANCE LN
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -2143,6 +2227,20 @@ Issued: 2026-11-02
 Address: 9234 A 8TH AVE NW
 Contractor: 
 Valuation: 275295.0
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260914</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260914%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260914
+Issued: 2026-11-02
+Address: 4601 W LARCH AVE
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3405,104 +3503,6 @@ Contractor: DISTINGUISHED HOMES
 Valuation: 294000.0
 Units: 1</description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7136612-cn</guid>
-      <title>[Seattle] Allow a detached housing unit maintaining an existing detached unit (no work) per the land use code. Construct a one-family dwelling  per plans</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136612-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7136612-CN
-Issued: 2026-09-30
-Address: 5568 22ND AVE S
-Contractor: 
-Valuation: 227646.0
-Units: 1</description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2604789</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2604789
-Issued: 2026-09-29
-Address: 910 S CHRISTENSEN RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2604811</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2604811
-Issued: 2026-09-28
-Address: 33803 N JOURNEY LN
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138347-cn</guid>
-      <title>[Seattle] Construct west one-family dwelling (SFR3)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7125130-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138347-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7138347-CN
-Issued: 2026-09-28
-Address: 5525 A 35TH AVE NE
-Contractor: 
-Valuation: 317386.0
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138345-cn</guid>
-      <title>[Seattle] Construct middle one-family dwelling (SFR2)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7125130-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138345-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7138345-CN
-Issued: 2026-09-28
-Address: 5525 B 35TH AVE NE
-Contractor: 
-Valuation: 316436.0
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7125130-cn</guid>
-      <title>[Seattle] Construct east one-family dwelling (SFR1)  per plan. (Establish use as housing for three detached dwelling units  per land use code. Construct 3 new one-family dwellings  per plan. Review and processing for 3 records under 7125130-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7125130-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7125130-CN
-Issued: 2026-09-28
-Address: 5525 C 35TH AVE NE
-Contractor: 
-Valuation: 316436.0
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7110310-cn</guid>
-      <title>[Seattle] Construct new East one family dwelling  per plan (Establish use as single family residence per land use code.  Construct 3 new one family dwellings per plan.  Review and processing for 3 records under 7085323-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7110310-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7110310-CN
-Issued: 2026-09-28
-Address: 6804 40TH AVE NE
-Contractor: 
-Valuation: 322218.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
