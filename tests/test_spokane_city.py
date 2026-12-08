@@ -6,6 +6,9 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
+from pypdf.errors import PdfReadError
+from requests.exceptions import RequestException
+
 from washington_permits import pipeline
 from washington_permits.classify import classify_permit
 from washington_permits.collectors.base import new_session
@@ -127,8 +130,41 @@ def hosted_check():
     assert results[0] == results[1]
 
 
+def hosted_source_probe():
+    def confirm_archive(raw):
+        discovered = discover(raw.decode('utf-8-sig'), TODAY)
+        assert CURRENT in discovered, 'the archive did not expose the known official November report'
+        return f'{len(discovered)} linked report periods verified'
+
+    def confirm_pdf(raw):
+        permits, dates = parse_report(raw, CURRENT)
+        assert len(dates) == 125 and len(permits) == 14, 'the official report controls did not reconcile'
+        controls = {(p.permit_number, p.issued_date, p.raw['source_page']) for p in permits}
+        assert {('B2604501BLDC', '2026-11-16', 1), ('B2617673BLDR', '2026-11-19', 22)} <= controls
+        return '125 dated IDs and 14 qualifying City records verified'
+
+    failed = []
+    for label, url, limit, check in (
+        ('Archive index', INDEX, 2_000_000, confirm_archive),
+        ('Exact November PDF', CURRENT.url, 5_000_000, confirm_pdf),
+    ):
+        try:
+            # Each request starts independently using the collector's normal session.
+            with new_session() as session:
+                detail = check(_download(session, url, limit))
+        except (RuntimeError, ValueError, PdfReadError, RequestException, AssertionError) as exc:
+            failed.append(label)
+            print(f'{label} failed at {url}: {exc}', flush=True)
+        else:
+            print(f'{label} succeeded at {url}: {detail}', flush=True)
+    if failed:
+        raise SystemExit('Spokane hosted source probe failed: ' + ', '.join(failed))
+
+
 if __name__ == '__main__':
     if sys.argv[1:] == ['--hosted-spokane-city']:
         hosted_check()
+    elif sys.argv[1:] == ['--hosted-spokane-city-source-probe']:
+        hosted_source_probe()
     else:
         unittest.main()
