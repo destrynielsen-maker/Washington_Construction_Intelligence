@@ -12,6 +12,8 @@ on:
       - 'tests/test_bellevue.py'
       - 'tests/test_tacoma.py'
       - 'tests/test_spokane_city.py'
+      - 'tests/test_yakima_city.py'
+      - 'tests/test_yakima_city_evidence.cjs'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -74,5 +76,15 @@ jobs:
           github.event.pull_request.head.repo.full_name == github.repository &&
           github.head_ref == 'feat/spokane-city-published-issued-weeks'
         run: python tests/test_spokane_city.py --hosted-spokane-city
+        env:
+          PYTHONPATH: src
+
+      - name: Verify City of Yakima issuance, retained history and exact evidence
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/yakima-city-issued'
+        run: |
+          python tests/test_yakima_city.py --hosted-yakima-city
+          node --test tests/test_yakima_city_evidence.cjs
         env:
           PYTHONPATH: src
