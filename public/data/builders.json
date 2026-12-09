@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:15:54+00:00",
+  "generated_at": "2026-12-09T00:55:38+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -206,18 +206,6 @@
       "top_score": 20
     },
     {
-      "contractor": "SIGNATURE HOMES & DESIGN LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 406000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
       "contractor": "Landmark Homes",
       "permits_90d": 1,
       "single_family": 1,
@@ -308,18 +296,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 287000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "UPWEST HOMES",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 254000.0,
       "jurisdictions": [
         "Benton County"
       ],
