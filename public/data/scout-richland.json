@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T06:58:20+00:00",
+  "generated_at": "2026-12-09T12:52:15+00:00",
   "issuer": "Richland",
-  "source_date_start": "2026-09-10",
-  "source_date_end": "2026-12-08",
+  "source_date_start": "2026-09-11",
+  "source_date_end": "2026-12-09",
   "permits": [
     {
       "key": "WA|richland|bldcc-2026-00469",
@@ -285,6 +285,25 @@
       "valuation": null,
       "score": 15,
       "source_url": "https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/72974124-a4ce-4c51-95c4-b67b9c3d0314",
+      "source_name": "City of Richland EnerGov public permit search",
+      "status": "Issued",
+      "source_notice": ""
+    },
+    {
+      "key": "WA|richland|bldrc-2026-01577",
+      "state": "WA",
+      "jurisdiction": "Richland",
+      "permit_number": "BLDRC-2026-01577",
+      "issued_date": "2026-12-08",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "Single Family Dwelling",
+      "address": "3775 BOXBERGER ST RICHLAND WA 99352",
+      "contractor": null,
+      "units": 1,
+      "valuation": null,
+      "score": 15,
+      "source_url": "https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/925fb963-438a-4987-98a4-5b652ba55275",
       "source_name": "City of Richland EnerGov public permit search",
       "status": "Issued",
       "source_notice": ""

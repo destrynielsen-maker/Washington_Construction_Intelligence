@@ -19,6 +19,20 @@ Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01577</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/925fb963-438a-4987-98a4-5b652ba55275</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01577
+Issued: 2026-12-08
+Address: 3775 BOXBERGER ST RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7165049-cn</guid>
       <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7165049-CN</link>
@@ -3494,20 +3508,6 @@ Issued: 2026-10-02
 Address: 7932 34TH AVE SW
 Contractor: 
 Valuation: 253479.0
-Units: 1</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7130829-cn</guid>
-      <title>[Seattle] Construct new SE one family dwelling  per plan. (Establish use as housing for four detached dwelling units  per land use code.  Construct (4) new one family dwellings  per plan. Review and processing for four records under 7121274-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7130829-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7130829-CN
-Issued: 2026-10-02
-Address: 7936 34TH AVE SW
-Contractor: 
-Valuation: 368912.0
 Units: 1</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>

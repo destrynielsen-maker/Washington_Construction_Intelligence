@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T06:58:20+00:00",
+  "generated_at": "2026-12-09T12:52:15+00:00",
   "issuer": "Benton County",
-  "source_date_start": "2026-09-10",
-  "source_date_end": "2026-12-08",
+  "source_date_start": "2026-09-11",
+  "source_date_end": "2026-12-09",
   "permits": [
     {
       "key": "WA|benton county|bldr-2026-0173",
@@ -359,25 +359,6 @@
       "contractor": null,
       "units": 1,
       "valuation": 587000.0,
-      "score": 20,
-      "source_url": "https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2",
-      "source_name": "Benton County Monthly Building Activity Report",
-      "status": "Issued",
-      "source_notice": ""
-    },
-    {
-      "key": "WA|benton county|bldr-2026-0047",
-      "state": "WA",
-      "jurisdiction": "Benton County",
-      "permit_number": "BLDR-2026-0047",
-      "issued_date": "2026-09-10",
-      "classification": "SINGLE_FAMILY",
-      "permit_type": "Single Family / New",
-      "project_name": "SINGLE FAMILY DWELLING WITH 4 BEDROOMS AND 3.5 BATHROOMS",
-      "address": "24588 S DAGUE RD, KENNEWICK, WA 99337",
-      "contractor": "TRINITY HOMES",
-      "units": 1,
-      "valuation": 490000.0,
       "score": 20,
       "source_url": "https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/September.pdf?t=202610151624440#page=2",
       "source_name": "Benton County Monthly Building Activity Report",

@@ -19,6 +19,20 @@ Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01577</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/925fb963-438a-4987-98a4-5b652ba55275</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01577
+Issued: 2026-12-08
+Address: 3775 BOXBERGER ST RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldcc-2026-00469</guid>
       <title>[Richland] New Commercial Construction</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/6be5ccdf-40b6-40aa-b24e-edab91b51f5e</link>
@@ -3493,20 +3507,6 @@ Score: 15
 Permit: B2605683
 Issued: 2026-10-28
 Address: 10328 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605673</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605673
-Issued: 2026-10-28
-Address: 10319 N ASSEMBLY ST
 Contractor: 
 Valuation: 
 Units: 1</description>
