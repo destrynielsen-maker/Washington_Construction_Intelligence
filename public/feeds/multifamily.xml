@@ -187,6 +187,20 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260934</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260934%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: B260934
+Issued: 2026-11-19
+Address: 1109 N 2ND ST #1-3
+Contractor: 
+Valuation: 
+Units: 3</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7139418-cn</guid>
       <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7139418-CN</link>
@@ -215,6 +229,20 @@ Units: 2</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260760</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260760%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260760
+Issued: 2026-11-18
+Address: 1506 E ALDER ST BLDG C #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7005157-cn</guid>
       <title>[Seattle] Construct north one-family dwelling  per plan. (Establish use as housing for two (2) stacked dwelling units and one (1) detached dwelling unit  per land use code. Construct one (1) two-family dwelling and one (1) one-family dwelling  per plan. Review and process for two (2) records under 6998400-CN).)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7005157-CN</link>
@@ -227,6 +255,90 @@ Contractor:
 Valuation: 93258.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260764</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260764%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260764
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG G #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260763</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260763%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260763
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG F #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260762</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260762%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260762
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG E #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260761</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260761%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260761
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG D #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260759</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260759%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260759
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG B #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260758</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260758%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260758
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG A #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|spokane county|b2605461</guid>
@@ -3391,118 +3503,6 @@ Contractor:
 Valuation: 621158.0
 Units: 2</description>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7019462-cn</guid>
-      <title>[Seattle] Establish use as townhouse per land use code.   Construct townhouse building adjacent to an existing apartment building  per plan. [Garage and shed to be removed under this permit]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7019462-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 7019462-CN
-Issued: 2026-06-30
-Address: 6541 CALIFORNIA AVE SW
-Contractor: 
-Valuation: 1084750.0
-Units: 4</description>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7116153-cn</guid>
-      <title>[Seattle] Construct new two-family dwelling  per plan. (Establish use as housing and construct two attached dwelling units per the land use code. Construct new one- and two-family dwellings  per plan. Reviews and processing for two records under 7116153)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7116153-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7116153-CN
-Issued: 2026-06-30
-Address: 5539 A 35TH AVE NE
-Contractor: 
-Valuation: 777476.0
-Units: 2</description>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7127921-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling  per plan. (Establish use as housing and construct two attached dwelling units per the land use code. Construct new one- and two-family dwellings  per plan. Reviews and processing for two records under 7116153)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7127921-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7127921-CN
-Issued: 2026-06-30
-Address: 5537 35TH AVE NE
-Contractor: 
-Valuation: 356373.0
-Units: 1</description>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7106790-cn</guid>
-      <title>[Seattle] Establish use as single family residence with attached accessory dwelling unit per land use code. Construct new two family dwelling with detached garage  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7106790-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7106790-CN
-Issued: 2026-06-26
-Address: 5806 56TH AVE NE
-Contractor: 
-Valuation: 810567.0
-Units: 2</description>
-      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7047743-cn</guid>
-      <title>[Seattle] Construct east building  per plans (Establish use as townhouses per the land use code. Construct two multi-family buildings  occupy per plan. Reviews and processing for two -CN's under 7041201)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7047743-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7047743-CN
-Issued: 2026-06-26
-Address: 8326 MARY AVE NW
-Contractor: 
-Valuation: 815303.0
-Units: 3</description>
-      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7125078-cn</guid>
-      <title>[Seattle] Construct new West two family building (Building 2)  per plan. (Establish use as townhouse per land use code.   Construct (2) two family dwelling units per plan.  Review and processing for two records under 7116456-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7125078-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7125078-CN
-Issued: 2026-06-25
-Address: 3421 A 61ST AVE SW
-Contractor: 
-Valuation: 566075.0
-Units: </description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7116456-cn</guid>
-      <title>[Seattle] Construct new East two family building (Building 1)  per plan. (Establish use as townhouse per land use code.   Construct (2) two family dwelling units per plan.  Review and processing for two records under 7116456-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7116456-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7116456-CN
-Issued: 2026-06-25
-Address: 3423 A 61ST AVE SW
-Contractor: 
-Valuation: 568382.0
-Units: 4</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7132816-cn</guid>
-      <title>[Seattle] Construct alterations to existing one-family dwelling (Existing House)  per plan. ([LAND USE DESCRIPTION] Construct (1) new two-family dwelling and alterations to (1) existing one-family dwelling  per plan. Review and processing for (2) records under 7112792-CN.)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7132816-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7132816-CN
-Issued: 2026-06-25
-Address: 112 NW 83RD ST
-Contractor: 
-Valuation: 49181.0
-Units: 1</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

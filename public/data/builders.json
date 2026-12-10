@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:04:38+00:00",
+  "generated_at": "2026-12-10T18:51:32+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -170,18 +170,6 @@
       "top_score": 20
     },
     {
-      "contractor": "TRINITY HOMES",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 490000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
       "contractor": "BRANSON ROBERT HOMES",
       "permits_90d": 1,
       "single_family": 1,
@@ -206,18 +194,6 @@
       "top_score": 20
     },
     {
-      "contractor": "SIGNATURE HOMES & DESIGN LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 406000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
       "contractor": "Landmark Homes",
       "permits_90d": 1,
       "single_family": 1,
@@ -238,6 +214,18 @@
       "combined_valuation": 377000.0,
       "jurisdictions": [
         "Benton County"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "LENNAR NORTHWEST LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 371009.7,
+      "jurisdictions": [
+        "Pasco"
       ],
       "top_score": 20
     },
@@ -296,18 +284,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 287000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "UPWEST HOMES",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 254000.0,
       "jurisdictions": [
         "Benton County"
       ],

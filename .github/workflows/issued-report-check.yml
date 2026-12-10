@@ -15,6 +15,10 @@ on:
       - 'tests/test_spokane_city_evidence.cjs'
       - 'tests/test_yakima_city.py'
       - 'tests/test_yakima_city_evidence.cjs'
+      - 'tests/test_pierce_county.py'
+      - 'tests/test_pierce_county_evidence.cjs'
+      - 'tests/test_everett.py'
+      - 'tests/test_everett_evidence.cjs'
       - 'tests/test_sepa.py'
       - 'public/assets/dashboard-state.js'
       - 'requirements.txt'
@@ -91,6 +95,24 @@ jobs:
           node --test tests/test_yakima_city_evidence.cjs
         env:
           PYTHONPATH: src
+      - name: Verify Pierce County issued windows, history, exports and evidence
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/pierce-county-issued'
+        run: |
+          python tests/test_pierce_county.py --hosted-pierce-county
+          node --test tests/test_pierce_county_evidence.cjs
+        env:
+          PYTHONPATH: src
+      - name: Verify City of Everett official issue windows and notice propagation
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/everett-city-issued'
+        run: |
+          python tests/test_everett.py --hosted-everett
+          node --test tests/test_everett_evidence.cjs
+        env:
+          PYTHONPATH: src
 
   spokane-source-probe:
     name: Spokane official source access
@@ -108,7 +130,7 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Probe the city archive and official PDF independently
+      - name: Check access hold before probing the archive and exact PDF
         run: python tests/test_spokane_city.py --hosted-spokane-city-source-probe
         env:
           PYTHONPATH: src

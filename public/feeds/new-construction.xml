@@ -5,6 +5,76 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01578</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/7a76ac60-2979-4b26-bb2b-f79605cc1f7f</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01578
+Issued: 2026-12-09
+Address: 2154 STARFIRE AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01574</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/4b69238f-6926-46f0-a76c-58609bb2793b</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01574
+Issued: 2026-12-09
+Address: 2148 STARFIRE AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pasco|b26-1339</guid>
+      <title>[Pasco] New single-family dwelling</title>
+      <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: B26-1339
+Issued: 2026-12-08
+Address: 6007 MARINA DR
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 371009.7
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|spokane county|b2606711</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606711
+Issued: 2026-12-08
+Address: 9021 E PRINCETON LN
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01577</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/925fb963-438a-4987-98a4-5b652ba55275</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01577
+Issued: 2026-12-08
+Address: 3775 BOXBERGER ST RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldcc-2026-00469</guid>
       <title>[Richland] New Commercial Construction</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/6be5ccdf-40b6-40aa-b24e-edab91b51f5e</link>
@@ -195,6 +265,34 @@ Score: 15
 Permit: B2606280
 Issued: 2026-12-04
 Address: 7277 E UHLIG RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261070</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261070%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261070
+Issued: 2026-12-04
+Address: 5804 WOOLSEY RD
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261037</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261037%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261037
+Issued: 2026-12-04
+Address: 5802 WOOLSEY RD
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -649,6 +747,21 @@ Units: 6</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1070734</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1070734&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1070734
+Issued: 2026-11-30
+Address: 15304 46TH AVCT E
+Contractor: 
+Valuation: 574841.16
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|kennewick|bldr-2026-2581</guid>
       <title>[Kennewick] Residential / Detached Single Family Dwelling</title>
       <link>https://www.go2kennewick.com/ArchiveCenter/ViewFile/Item/51</link>
@@ -775,6 +888,34 @@ Units: 2</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b261064</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261064%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261064
+Issued: 2026-11-30
+Address: 2010 GALA AVE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b261063</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B261063%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B261063
+Issued: 2026-11-30
+Address: 9307 GOLDEN DR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2605460</guid>
       <title>[Spokane County] New multifamily building</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -870,6 +1011,21 @@ Address: 4708 8TH AVE NE
 Contractor: 
 Valuation: 841957.0
 Units: 5</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of everett|b2604-093</guid>
+      <title>[City of Everett] New primary commercial building</title>
+      <link>https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2604-093&amp;%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype</link>
+      <description>Category: COMMERCIAL
+Score: 50
+Permit: B2604-093
+Issued: 2026-11-24
+Address: 820 N BROADWAY, EVERETT, WA, 98201
+Contractor: 
+Valuation: 22391143.0
+Units: 
+The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -985,6 +1141,51 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1079084</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1079084&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 1079084
+Issued: 2026-11-24
+Address: 13910 186TH ST E
+Contractor: 
+Valuation: 377291.98
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1078896</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1078896&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 1078896
+Issued: 2026-11-24
+Address: 14637 207TH AVENUE CT E
+Contractor: 
+Valuation: 321579.66
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of everett|b2609-037</guid>
+      <title>[City of Everett] New detached single-family dwelling</title>
+      <link>https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2609-037&amp;%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2609-037
+Issued: 2026-11-24
+Address: 2229 124TH ST SE, EVERETT, WA, 98208-6623
+Contractor: 
+Valuation: 490413.0
+Units: 1
+The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|tacoma|bldcn25-0047</guid>
       <title>[Tacoma] New primary multifamily building</title>
       <link>https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/Accela_Permit_Data_(Tacoma)_DEV/FeatureServer/0/query?f=html&amp;returnGeometry=false&amp;where=permit_number+%3D+%27BLDCN25-0047%27&amp;outFields=permit_number%2Ccurrent_status%2Cissued_date%2Capplication_date%2Cpermit_subtype%2Cdescription%2Chousing_units</link>
@@ -999,6 +1200,21 @@ Units: 98</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1077864</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1077864&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 1077864
+Issued: 2026-11-23
+Address: 1726 CHANNEL RD E
+Contractor: 
+Valuation: 1012019.96
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|benton county|bldr-2026-0173</guid>
       <title>[Benton County] NEW SINGLE FAMILY DWELLING OVER UNFINISHED BASEMENT. MAIL FLOOR 1,987 SQ FT FINISHED SPACE. BASEMENT 2,015 SQ FT UNFINISHED SPACE. ATTACHED GARAGE 882 SQ FT</title>
       <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/November.pdf?t=202612031124180#page=2</link>
@@ -1010,6 +1226,36 @@ Address: 4155 S KINGWOOD ST, KENNEWICK, WA 99337
 Contractor: VP HERITAGE HOMES
 Valuation: 503000.0
 Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1078748</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1078748&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1078748
+Issued: 2026-11-23
+Address: 20623 23RD AVENUE CT E
+Contractor: 
+Valuation: 537863.78
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|pierce county|1077712</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1077712&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 1077712
+Issued: 2026-11-23
+Address: 15306 210TH AVCT E
+Contractor: 
+Valuation: 588531.54
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1153,6 +1399,20 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260934</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260934%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: B260934
+Issued: 2026-11-19
+Address: 1109 N 2ND ST #1-3
+Contractor: 
+Valuation: 
+Units: 3</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|vancouver|cmi-392123</guid>
       <title>[Vancouver] DS Take 5 Oil Change at Vancouver Plaza</title>
       <link>https://www.cityofvancouver.us/wp-content/uploads/2026/11/2026-11-16.xlsx</link>
@@ -1276,6 +1536,20 @@ Address: 214 W HOWE ST
 Contractor: 
 Valuation: 678433.0
 Units: 2</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260760</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260760%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260760
+Issued: 2026-11-18
+Address: 1506 E ALDER ST BLDG C #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1445,6 +1719,90 @@ Contractor:
 Valuation: 205000.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260764</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260764%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260764
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG G #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260763</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260763%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260763
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG F #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260762</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260762%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260762
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG E #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260761</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260761%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260761
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG D #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260759</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260759%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260759
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG B #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260758</guid>
+      <title>[City of Yakima] New primary multifamily building</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260758%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: B260758
+Issued: 2026-11-17
+Address: 1506 E ALDER ST BLDG A #1-12
+Contractor: 
+Valuation: 
+Units: 12</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">WA|vancouver|cmi-390087</guid>
@@ -1679,6 +2037,20 @@ Score: 15
 Permit: BLDRC-2026-01560
 Issued: 2026-11-16
 Address: 3486 ALLISON WAY RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260667</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260667%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260667
+Issued: 2026-11-16
+Address: 2105 W YAKIMA AVE
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1987,6 +2359,20 @@ Score: 15
 Permit: BLDRC-2026-01545
 Issued: 2026-11-10
 Address: 2128 DULCIS AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|city of yakima|b260976</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260976%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260976
+Issued: 2026-11-10
+Address: 2105 LOVANCE LN
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -2875,6 +3261,20 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|city of yakima|b260914</guid>
+      <title>[City of Yakima] New primary single-family home</title>
+      <link>https://gis.yakimawa.gov/arcgis/rest/services/Planning/BuildingPermits/FeatureServer/0/query?f=pjson&amp;where=PermitID+%3D+%27B260914%27&amp;returnGeometry=false&amp;outFields=PermitID%2CPermitType%2CPermitStatus%2CProjectDescription%2CSiteStreet%2CSiteCity%2CIssuedOnDate%2CSubmittedOnDate</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B260914
+Issued: 2026-11-02
+Address: 4601 W LARCH AVE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7125732-cn</guid>
       <title>[Seattle] Construct new East two family dwelling (SFR 3/4)  per plan.  (Establish use as single family residence and townhouse per land use code.  Construct (2) one family dwellings and (1) two family dwelling  per plan.  Review and process for 3 records under 7110427-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7125732-CN</link>
@@ -3111,398 +3511,6 @@ Contractor:
 Valuation: 195605.0
 Units: 1</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2606295</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2606295
-Issued: 2026-10-28
-Address: 10324 N MOLLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2606279</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2606279
-Issued: 2026-10-28
-Address: 10302 N MOLLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605683</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605683
-Issued: 2026-10-28
-Address: 10328 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605673</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605673
-Issued: 2026-10-28
-Address: 10319 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605669</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605669
-Issued: 2026-10-28
-Address: 10320 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605664</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605664
-Issued: 2026-10-28
-Address: 10325 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605660</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605660
-Issued: 2026-10-28
-Address: 10314 N ASSEMBLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7129922-cn</guid>
-      <title>[Seattle] Construct new one family dwelling (East DADU)  per plan. (Allow new detached accessory dwelling units to existing single family use per land use code. Construct two new one family dwellings  per plan. Project includes removal of detached garage. Review and processing for two records under 7097436-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129922-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7129922-CN
-Issued: 2026-10-28
-Address: 3212 NE 92ND ST
-Contractor: 
-Valuation: 186290.0
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7145981-cn</guid>
-      <title>[Seattle] Construct WEST two-family dwelling [BLDG B  UNITS 3 &amp; 4]  per plan. [LAND USE. Construct two-family dwellings  per plan. Review and processing for (2) construction records under 7106184-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145981-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7145981-CN
-Issued: 2026-10-27
-Address: 8209 A DENSMORE AVE N
-Contractor: 
-Valuation: 771268.0
-Units: 2</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7129705-cn</guid>
-      <title>[Seattle] Establish use as housing for two stacked dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129705-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7129705-CN
-Issued: 2026-10-27
-Address: 5122 46TH AVE NE
-Contractor: 
-Valuation: 763145.0
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7106184-cn</guid>
-      <title>[Seattle] Construct EAST two-family dwelling [BLDG A  UNITS 1 &amp; 2]  per plan. [Establish use as housing for four attached dwelling units in two buildings  per land use code. Construct two-family dwellings  per plan. Review and processing for (2) construction records under 7106184-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7106184-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7106184-CN
-Issued: 2026-10-27
-Address: 8207 A DENSMORE AVE N
-Contractor: 
-Valuation: 771268.0
-Units: 2</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7169032-cn</guid>
-      <title>[Seattle] Construct carport for one family dwelling  subject to field inspection  STFI.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7169032-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7169032-CN
-Issued: 2026-10-27
-Address: 7344 44TH AVE SW
-Contractor: 
-Valuation: 9000.0
-Units: </description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7147307-cn</guid>
-      <title>[Seattle] Construct SOUTH one-family dwelling  per plan [Establish use as housing for two (2) detached dwelling units  per land use code. Construct as north and south one-family dwellings  review and process for two records under 7133442-CN].</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7147307-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7147307-CN
-Issued: 2026-10-26
-Address: 3921 43RD AVE S
-Contractor: 
-Valuation: 570665.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7136282-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct one-family dwelling  per plan</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136282-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7136282-CN
-Issued: 2026-10-26
-Address: 8257 41ST AVE NE
-Contractor: 
-Valuation: 641522.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7133442-cn</guid>
-      <title>[Seattle] Construct NORTH one-family dwelling  per plan [Establish use as housing for two (2) detached dwelling units  per land use code. Construct as north and south one-family dwellings; review and process for two records under 7133442-CN].</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7133442-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7133442-CN
-Issued: 2026-10-26
-Address: 3919 43RD AVE S
-Contractor: 
-Valuation: 570665.0
-Units: 2</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|bldr-2026-0094</guid>
-      <title>[Benton County] 3 BED, 2.5 BATH SINGLE STORY HOME</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: BLDR-2026-0094
-Issued: 2026-10-26
-Address: 21518 S 2021 PR, KENNEWICK, WA 99337
-Contractor: CLIFF THORN CONSTRUCTION
-Valuation: 289000.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605437</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605437
-Issued: 2026-10-26
-Address: 55 W SLATON RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150993-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 4)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150993-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150993-CN
-Issued: 2026-10-26
-Address: 11730 20TH AVE NE
-Contractor: 
-Valuation: 324366.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150992-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 3)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150992-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150992-CN
-Issued: 2026-10-26
-Address: 11728 20TH AVE NE
-Contractor: 
-Valuation: 324505.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150991-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 2)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150991-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150991-CN
-Issued: 2026-10-26
-Address: 11726 20TH AVE NE
-Contractor: 
-Valuation: 324505.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138373-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct a new one-family dwelling with a garage.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138373-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7138373-CN
-Issued: 2026-10-26
-Address: 6306 CORLISS AVE N
-Contractor: 
-Valuation: 485211.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128797-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 1)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128797-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128797-CN
-Issued: 2026-10-26
-Address: 11724 20TH AVE NE
-Contractor: 
-Valuation: 324366.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605054</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605054
-Issued: 2026-10-25
-Address: 11320 S FAIRWAY RIDGE LN
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|liberty lake|bld2026-0186</guid>
-      <title>[Liberty Lake] New commercial building</title>
-      <link>https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0186%27&amp;outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: COMMERCIAL
-Score: 40
-Permit: BLD2026-0186
-Issued: 2026-10-23
-Address: 1700 N PEPPER LN, LIBERTY LAKE
-Contractor: 
-Valuation: 1506098
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7088950-cn</guid>
-      <title>[Seattle] Establish use as single-family residence per the land use code. Construct a one-family dwelling including paving  site work and maintaining portions of existing foundation  per plans</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7088950-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: 7088950-CN
-Issued: 2026-10-23
-Address: 8560 SAND POINT WAY NE
-Contractor: 
-Valuation: 1418022.0
-Units: 1</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7105157-cn</guid>
-      <title>[Seattle] Construct new one family dwelling  per plan</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7105157-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7105157-CN
-Issued: 2026-10-23
-Address: 6522 48TH AVE NE
-Contractor: 
-Valuation: 810118.0
-Units: 1</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138853-cn</guid>
-      <title>[Seattle] Establish use as housing for two attached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new two-family dwellings  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138853-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7138853-CN
-Issued: 2026-10-22
-Address: 8821 40TH AVE SW
-Contractor: 
-Valuation: 549984.0
-Units: 2</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7129749-cn</guid>
-      <title>[Seattle] Construct west two-family dwelling (Establish use as townhouse &amp; duplex  per land use code. Construct (2) townhouses &amp; (1) two-family dwelling  per plan. Review &amp; process for (3) records under 7117580-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129749-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7129749-CN
-Issued: 2026-10-22
-Address: 6605 A CARLETON AVE S
-Contractor: 
-Valuation: 559017.0
-Units: 2</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

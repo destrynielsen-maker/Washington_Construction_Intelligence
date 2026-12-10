@@ -13,8 +13,9 @@ const permit = {
 
 test('recognizes both known Spokane City building permit evidence pages', () => {
   assert.equal(config.evidence(new URL(report + '#page=1'), permit), report + '#page=1');
-  const detached = {...permit, permit_number: 'B2617673BLDR', raw: {source_page: 22}};
-  assert.equal(config.evidence(new URL(report + '#page=22'), detached), report + '#page=22');
+  const detached = {...permit, permit_number: 'B2617673BLDR', raw: {source_page: 21, source_detail_page: 22}};
+  assert.equal(config.evidence(new URL(report + '#page=21'), detached), report + '#page=21');
+  assert.equal(config.evidence(new URL(report + '#page=22'), detached), '');
 });
 
 test('rejects addresses outside the exact official Spokane report route', () => {

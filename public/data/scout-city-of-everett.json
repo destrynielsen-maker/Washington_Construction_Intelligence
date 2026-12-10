@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-10T18:51:32+00:00",
+  "issuer": "City of Everett",
+  "source_date_start": "2026-09-12",
+  "source_date_end": "2026-12-10",
+  "permits": [
+    {
+      "key": "WA|city of everett|b2609-037",
+      "state": "WA",
+      "jurisdiction": "City of Everett",
+      "permit_number": "B2609-037",
+      "issued_date": "2026-11-24",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "New detached single-family dwelling",
+      "project_name": "New detached single-family dwelling",
+      "address": "2229 124TH ST SE, EVERETT, WA, 98208-6623",
+      "contractor": null,
+      "units": 1,
+      "valuation": 490413.0,
+      "score": 15,
+      "source_url": "https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2609-037&%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype",
+      "source_name": "City of Everett TRAKiT Open Data",
+      "status": "Issued",
+      "source_notice": "The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk."
+    },
+    {
+      "key": "WA|city of everett|b2604-093",
+      "state": "WA",
+      "jurisdiction": "City of Everett",
+      "permit_number": "B2604-093",
+      "issued_date": "2026-11-24",
+      "classification": "COMMERCIAL",
+      "permit_type": "New primary commercial building",
+      "project_name": "New primary commercial building",
+      "address": "820 N BROADWAY, EVERETT, WA, 98201",
+      "contractor": null,
+      "units": null,
+      "valuation": 22391143.0,
+      "score": 50,
+      "source_url": "https://data.everettwa.gov/resource/3w3u-656c.json?permitno=B2604-093&%24select=permitno%2Cissueddate%2Capplieddate%2Capproveddate%2Csiteaddress%2Cpermittype%2Cpermitsubtype",
+      "source_name": "City of Everett TRAKiT Open Data",
+      "status": "Issued",
+      "source_notice": "The data made available here has been modified for use from its original source, which is the City of Everett. Neither the City of Everett nor the Information Technology Department makes any claims as to the completeness, timeliness, accuracy or content of any data contained in this application; makes any representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the web feed is being used at one's own risk."
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 from collections import Counter
+import csv
 from datetime import date
+from html import unescape
+import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -11,9 +14,11 @@ from requests.exceptions import RequestException
 
 from washington_permits import pipeline
 from washington_permits.classify import classify_permit
-from washington_permits.collectors.base import new_session
+from washington_permits.collectors import COLLECTORS
+from washington_permits.collectors.base import CollectionHold, new_session
 from washington_permits.collectors.issued_reports import ReportLink, _download
 from washington_permits.collectors.spokane_city import INDEX, SpokaneCityCollector, discover, parse_report
+from washington_permits.dashboard import write_public_data
 from washington_permits.storage import load_permits
 
 
@@ -61,10 +66,34 @@ class SpokaneCityTests(unittest.TestCase):
         permit = classify_permit(permits[0])
         self.assertEqual((permit.permit_number, permit.jurisdiction, permit.classification, permit.units),
                          ('B2604501BLDC', 'City of Spokane', 'MULTIFAMILY', 12))
-        self.assertEqual(permit.source_url, CURRENT.url + '#page=2')
+        self.assertEqual(permit.source_url, CURRENT.url + '#page=1')
+        self.assertEqual(permit.raw['source_page'], 1)
+        self.assertEqual(permit.raw['source_detail_page'], 2)
         self.assertEqual(permit.address, '3203 E 27th')
         self.assertIsNone(permit.contractor)
         self.assertIsNone(permit.owner)
+
+        with TemporaryDirectory() as directory:
+            public = Path(directory)
+            write_public_data(public, [permit], [], '2026-12-08T18:00:00+00:00')
+            exports = public / 'data' / 'scout-city-of-spokane'
+            payload = json.loads(exports.with_suffix('.json').read_text(encoding='utf-8'))
+            csv_content = exports.with_suffix('.csv').read_text(encoding='utf-8')
+            csv_row, = csv.DictReader(csv_content.splitlines())
+            json_row, = payload['permits']
+            self.assertEqual(payload['issuer'], 'City of Spokane')
+            for field in ('key', 'jurisdiction', 'permit_number', 'issued_date', 'address', 'source_url'):
+                self.assertEqual(json_row[field], csv_row[field])
+            self.assertEqual(json_row['source_url'], CURRENT.url + '#page=1')
+            html = exports.with_suffix('.csv.html').read_text(encoding='utf-8')
+            self.assertEqual(unescape(html.split('<pre>', 1)[1].split('</pre>', 1)[0]), csv_content)
+
+    def test_held_source_fails_before_opening_a_network_session(self):
+        hold = CollectionHold(SpokaneCityCollector.name, INDEX, 14, 'City permission pending')
+        with patch(f'{__name__}.COLLECTORS', [hold]), patch(f'{__name__}.new_session') as session:
+            with self.assertRaisesRegex(SystemExit, 'written City permission'):
+                hosted_source_probe()
+            session.assert_not_called()
 
     def test_incomplete_or_ambiguous_report_fails(self):
         with patch('washington_permits.collectors.spokane_city.PdfReader') as reader:
@@ -100,7 +129,15 @@ class SpokaneCityTests(unittest.TestCase):
             self.assertEqual(failed['sources'][0]['last_success_at'], repeated['sources'][0]['last_success_at'])
 
 
+def _require_source_access():
+    if any(isinstance(collector, CollectionHold) and collector.name == SpokaneCityCollector.name
+           for collector in COLLECTORS):
+        raise SystemExit('Spokane hosted source acceptance is blocked pending written City permission '
+                         'and an approved report route. No City network request was made.')
+
+
 def hosted_check():
+    _require_source_access()
     collector = SpokaneCityCollector()
     with new_session() as session:
         current, previous = discover(_download(session, INDEX, 2_000_000).decode('utf-8-sig'), TODAY)
@@ -121,7 +158,7 @@ def hosted_check():
         assert 'previous linked report ends 2026-08-02' in result.note
         for permit_id, issued, units, page in (
             ('B2604501BLDC', '2026-11-16', 12, 1), ('B2604503BLDC', '2026-11-16', 10, 2),
-            ('B2607616BLDC', '2026-11-18', 9, 16), ('B2617673BLDR', '2026-11-19', 1, 22),
+            ('B2607616BLDC', '2026-11-18', 9, 16), ('B2617673BLDR', '2026-11-19', 1, 21),
         ):
             permit = permits[permit_id]
             assert (permit.issued_date, permit.units, permit.source_url) == (issued, units, CURRENT.url + f'#page={page}')
@@ -131,6 +168,8 @@ def hosted_check():
 
 
 def hosted_source_probe():
+    _require_source_access()
+
     def confirm_archive(raw):
         discovered = discover(raw.decode('utf-8-sig'), TODAY)
         assert CURRENT in discovered, 'the archive did not expose the known official November report'
@@ -140,7 +179,7 @@ def hosted_source_probe():
         permits, dates = parse_report(raw, CURRENT)
         assert len(dates) == 125 and len(permits) == 14, 'the official report controls did not reconcile'
         controls = {(p.permit_number, p.issued_date, p.raw['source_page']) for p in permits}
-        assert {('B2604501BLDC', '2026-11-16', 1), ('B2617673BLDR', '2026-11-19', 22)} <= controls
+        assert {('B2604501BLDC', '2026-11-16', 1), ('B2617673BLDR', '2026-11-19', 21)} <= controls
         return '125 dated IDs and 14 qualifying City records verified'
 
     failed = []
