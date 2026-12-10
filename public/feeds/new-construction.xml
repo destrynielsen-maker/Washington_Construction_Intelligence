@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01578</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/7a76ac60-2979-4b26-bb2b-f79605cc1f7f</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01578
+Issued: 2026-12-09
+Address: 2154 STARFIRE AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01574</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/4b69238f-6926-46f0-a76c-58609bb2793b</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01574
+Issued: 2026-12-09
+Address: 2148 STARFIRE AVE RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|pasco|b26-1339</guid>
       <title>[Pasco] New single-family dwelling</title>
       <link>https://pas.csqrcloud.com/community-etrakit/Search/permit.aspx</link>
@@ -3483,34 +3511,6 @@ Contractor:
 Valuation: 195605.0
 Units: 1</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2606295</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2606295
-Issued: 2026-10-28
-Address: 10324 N MOLLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2606279</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2606279
-Issued: 2026-10-28
-Address: 10302 N MOLLY ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
