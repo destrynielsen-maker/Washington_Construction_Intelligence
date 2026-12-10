@@ -22,6 +22,12 @@ from .yakima_city import YakimaCityCollector
 from .yakima_county import YakimaCountyCollector
 
 # Keep the verified implementations available while these source-access holds are in effect.
+PASCO_ISSUED_HOLD = CollectionHold(
+    PascoPermitCollector.name, PascoPermitCollector.source_url, PascoPermitCollector.freshness_days,
+    "Automated collection paused after the City of Pasco guest issued-permit search returned HTTP 403. "
+    "Previously verified issued permits remain available. A City-approved recurring export or another "
+    "authorized issued-records source is required before collection resumes.",
+)
 SPOKANE_CITY_HOLD = CollectionHold(
     SpokaneCityCollector.name, SpokaneCityCollector.source_url, SpokaneCityCollector.freshness_days,
     "Automated collection paused pending written City permission. The verified report covers "
@@ -36,7 +42,7 @@ YAKIMA_CITY_HOLD = CollectionHold(
 )
 
 COLLECTORS = [SeattleCollector(), KennewickCollector(), YakimaCountyCollector(), MosesLakeCollector(), GrantCountyCollector(),
-              KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PascoPermitCollector(),
+              KittitasCountyPermitCollector(), OkanoganCountyPermitCollector(), PASCO_ISSUED_HOLD,
               BentonCountyPermitCollector(), LibertyLakePermitCollector(), OthelloPermitCollector(), RichlandPermitCollector(),
               SpokaneCountyCollector(), SPOKANE_CITY_HOLD, RockfordCollector(), VancouverCollector(), BellevueCollector(),
               TacomaCollector(), YAKIMA_CITY_HOLD, PierceCountyCollector(), EverettCollector()]
