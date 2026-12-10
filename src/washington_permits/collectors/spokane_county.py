@@ -51,6 +51,17 @@ NEW_SINGLE_DESCRIPTION = re.compile(
 SINGLE_CONFLICT = re.compile(r"\b(?:adu|accessory dwelling|manufactured|mobile home)\b", re.I)
 ONE_UNIT = re.compile(r"0*1\s*[- ]?unit", re.I)
 DEMOLISH = re.compile(r"\b(?:demolish(?:ed|es|ing)?|tear[- ]down)\b", re.I)
+COUNTY_FAMILY_SPACING = re.compile(r"\b(single|one)\s*-\s*family\b", re.I)
+COUNTY_PLAT_ADDITION = re.compile(
+    r"(?P<plat_before_lot>(?:\)\s+|\s+-\s+|\.\s+)(?:[a-z][a-z0-9'-]*\s+){2,7}"
+    r"\d+(?:st|nd|rd|th)\s+)addition\b"
+    r"(?=\s+(?:phase\s+\d+\s+)?(?:block|blk)\s*\d+\s*[,;]?\s+(?:lot|lt)\s*\d+\b)"
+    r"|(?P<plat_after_lot>\b(?:lot|lt)\s*\d+(?:\s*/\s*(?:block|blk)\s*\d+)?[\s,-]+"
+    r"(?:[a-z][a-z0-9'-]*\s+){2,7}"
+    r"(?:\d+(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)"
+    r"\s+)addition\b(?=\s*(?:[.,;(-]|$))",
+    re.I,
+)
 
 
 def _open_download(session, url):
@@ -110,9 +121,13 @@ def _day(value) -> date | None:
         return None
 
 
-def _category(permit_type: str, description: str) -> str | None:
+def _category(permit_type: str, description: str, *, county: bool) -> str | None:
     work = permit_type.casefold()
     category = TYPES.get(work)
+    if county and (work == GENERIC_DWELLING or category == "Single Family"):
+        description = COUNTY_FAMILY_SPACING.sub(r"\1-family", description)
+        # A recorded plat's lot and block can be listed alongside the new dwelling scope.
+        description = COUNTY_PLAT_ADDITION.sub(r"\g<plat_before_lot>\g<plat_after_lot>", description)
     excluded = {match.casefold() for match in EXCLUDE.findall(description)}
     if DEMOLISH.search(description):
         excluded.add("demolition")
@@ -182,7 +197,7 @@ def parse_rows(
             continue
         seen[identity] = signature
 
-        category = _category(work, description)
+        category = _category(work, description, county=jurisdiction == COUNTY)
         if not category or not address:
             continue
         permits[identity] = Permit(

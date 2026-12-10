@@ -43,6 +43,40 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Verify Spokane County's issued new dwellings in native XLS
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/spokane-county-plat-additions'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date
+          from unittest.mock import patch
+
+          from washington_permits.collectors.spokane_county import (
+              COUNTY, SpokaneCountyCollector, download_workbook, new_session,
+          )
+
+          controls = {
+              "B2606124": ("2026-12-01", "Single Family"),
+              "B2606214": ("2026-11-24", "Single Family"),
+              "B2606146": ("2026-11-18", "Single Family"),
+              "B2604200": ("2026-08-20", "Multifamily"),
+          }
+          with new_session() as session:
+              workbook = download_workbook(session)
+              collector = SpokaneCountyCollector()
+              with patch("washington_permits.collectors.spokane_county.download_workbook", return_value=workbook):
+                  first = collector.collect(session, today=date(2026, 12, 10))
+                  repeated = collector.collect(session, today=date(2026, 12, 10))
+          assert first.permits == repeated.permits
+          assert len({p.key for p in first.permits}) == len(first.permits) >= 134
+          assert all(p.jurisdiction == COUNTY for p in first.permits)
+          assert {p.permit_number: (p.issued_date, p.building_use)
+                  for p in first.permits if p.permit_number in controls} == controls
+          assert max(first.observed_dates) >= "2026-12-08"
+          print(f"Verified {len(first.permits)} qualifying permits and {len(controls)} dated controls.")
       - name: Verify Vancouver's scoped City workbooks
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
