@@ -80,6 +80,40 @@ class SpokaneCountyTests(unittest.TestCase):
         result = parse_rows([FIELDS, *observations], today=TODAY, digest="control")
         self.assertEqual([p.permit_number for p in result.permits], ["B2604380", "B2606689", "B2607234"])
 
+    def test_county_distinguishes_plat_names_from_building_additions(self):
+        work = "Residential New Dwelling"
+        with_plat = (
+            "SINGLE-FAMILY DWELLING W/GARAGE, ELECTRIC (GSL 50#) "
+            "VALLEY SPRINGS SOUTH 1ST ADDITION BLOCK 4 LOT 3"
+        )
+        observations = [
+            row("B2606124", "2026-12-01", work, with_plat),
+            row("B2606214", "2026-11-24", work,
+                "SINGLE FAMILY DWELLING W/GARAGE-LT3/BLK6 VALLEY SPRINGS SOUTH 1ST ADDITION (GSL 50#)"),
+            row("B2606146", "2026-11-18", work,
+                "MUPS SINGLE- FAMILY DWELLING W/GARAGE, ELECTRIC (GSL 39#) MEADOWLARK LANDING BLOCK 4; LOT 10"),
+            row("B2607237", "2026-12-01", work,
+                "SINGLE-FAMILY RESIDENCE ADDITION - VALLEY SPRINGS SOUTH 1ST ADDITION BLOCK 4 LOT 5"),
+            row("B2607238", "2026-12-01", work,
+                "SINGLE-FAMILY RESIDENCE - SECOND STORY ADDITION BLOCK 4 LOT 6"),
+            row("B2607239", "2026-12-01", work, with_plat + " REMODEL"),
+            row("B2607240", "2026-12-01", work, with_plat, status="READY TO ISSUE"),
+            row("B2607241", "2026-12-01", "Residential Addition", with_plat),
+        ]
+        result = parse_rows([FIELDS, *observations], today=TODAY, digest="control")
+        self.assertEqual(
+            {(permit.permit_number, permit.issued_date, permit.building_use) for permit in result.permits},
+            {
+                ("B2606124", "2026-12-01", "Single Family"),
+                ("B2606214", "2026-11-24", "Single Family"),
+                ("B2606146", "2026-11-18", "Single Family"),
+            },
+        )
+
+        rockford = row("B2607242", "2026-12-01", work, with_plat, issuer="Rockford")
+        result = parse_rows([FIELDS, rockford], today=TODAY, digest="control", jurisdiction="Rockford")
+        self.assertEqual(result.permits, [])
+
     def test_disputed_final_status_does_not_depend_on_row_order(self):
         source = "Residential New Dwelling"
         initial = row("B2607219", "2026-11-19", source, "NEW SFD")
