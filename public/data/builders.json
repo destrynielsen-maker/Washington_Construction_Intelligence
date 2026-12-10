@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:23+00:00",
+  "generated_at": "2026-12-10T01:03:54+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -164,18 +164,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 497000.0,
-      "jurisdictions": [
-        "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "TRINITY HOMES",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 490000.0,
       "jurisdictions": [
         "Benton County"
       ],
