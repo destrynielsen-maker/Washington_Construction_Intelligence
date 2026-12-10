@@ -12,6 +12,7 @@ on:
       - 'tests/test_bellevue.py'
       - 'tests/test_tacoma.py'
       - 'tests/test_spokane_city.py'
+      - 'tests/test_spokane_city_evidence.cjs'
       - 'tests/test_yakima_city.py'
       - 'tests/test_yakima_city_evidence.cjs'
       - 'tests/test_pierce_county.py'
@@ -43,6 +44,8 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Verify Spokane City evidence links
+        run: node --test tests/test_spokane_city_evidence.cjs
       - name: Verify Vancouver's scoped City workbooks
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
@@ -108,5 +111,26 @@ jobs:
         run: |
           python tests/test_everett.py --hosted-everett
           node --test tests/test_everett_evidence.cjs
+        env:
+          PYTHONPATH: src
+
+  spokane-source-probe:
+    name: Spokane official source access
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.head_ref == 'fix/spokane-city-pdf-evidence'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check access hold before probing the archive and exact PDF
+        run: python tests/test_spokane_city.py --hosted-spokane-city-source-probe
         env:
           PYTHONPATH: src

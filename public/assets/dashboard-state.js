@@ -45,6 +45,13 @@ window.PermitDashboardConfig = Object.freeze({
         url.searchParams.get('f') === 'pjson' && url.searchParams.get('returnGeometry') === 'false' &&
         url.searchParams.getAll('where').length === 1 &&
         url.searchParams.get('where') === "PermitID = '" + permit.permit_number + "'") return url.href;
+    const spokaneReport = /^\/documents\/business\/statistics\/daily-activity-report\/(20\d{2})\/daily-activity-report-\1-\d{2}-\d{2}\.pdf$/;
+    const spokanePage = permit.raw?.source_page;
+    if (permit.jurisdiction === 'City of Spokane' && permit.source_name === 'City of Spokane Daily Activity Report' &&
+        /^B\d{7}BLD[CR]$/.test(permit.permit_number) && url.protocol === 'https:' && !url.port &&
+        !url.username && !url.password && !url.search && hostname === 'static.spokanecity.org' &&
+        spokaneReport.test(url.pathname) && Number.isInteger(spokanePage) && spokanePage >= 1 && spokanePage <= 100 &&
+        url.hash === '#page=' + spokanePage) return url.href;
     const officialReport = (
       (hostname === 'www.go2kennewick.com' && route.startsWith('/archivecenter/viewfile/')) ||
       (['www.yakimacounty.us', 'www.grantcountywa.gov', 'www.okanogancounty.gov'].includes(hostname) &&

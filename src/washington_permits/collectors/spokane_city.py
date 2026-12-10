@@ -70,15 +70,14 @@ def _category(permit_id, units, brief, detail):
 
 
 def _parse_building(start, issue_date, body, report, digest):
-    _, brief, units_text = start
+    permit_id, brief, units_text, issue_page = start
     if not units_text.isdecimal():
-        raise ValueError(f'Spokane City building record {start[0]} lacks its printed housing count')
-    permit_id = start[0]
+        raise ValueError(f'Spokane City building record {permit_id} lacks its printed housing count')
     units = int(units_text)
     details = [(page, columns, line) for page, columns, line in body if STATUS.match(line)]
     if len(details) != 1:
         raise ValueError(f'Spokane City building record {permit_id} lacks one identifiable status row')
-    page, columns, line = details[0]
+    detail_page, columns, line = details[0]
     address = line[columns[2]:columns[3]].strip()
     description = line[columns[3]:columns[4]].strip()
     category = _category(permit_id, units, brief, description)
@@ -93,10 +92,11 @@ def _parse_building(start, issue_date, body, report, digest):
     return Permit(state='WA', jurisdiction='City of Spokane', permit_number=permit_id, issued_date=issue_date,
                   permit_type=f'{category} / New', building_use=category, project_name=project or names[category],
                   address=address, units=units or None, valuation=float(amount[1].replace(',', '')), status='Issued',
-                  source_name=SOURCE, source_url=f'{report.url}#page={page}', raw={
+                  source_name=SOURCE, source_url=f'{report.url}#page={issue_page}', raw={
                       'permitclass': category, 'permittypedesc': 'New', 'description': names[category],
                       'source_scope_text': description, 'source_status': STATUS.match(line)[1],
-                      'source_page': page, 'source_period_start': report.start.isoformat(),
+                      'source_page': issue_page, 'source_detail_page': detail_page,
+                      'source_period_start': report.start.isoformat(),
                       'source_period_end': report.end.isoformat(), 'source_pdf_sha256': digest,
                   })
 
@@ -134,7 +134,7 @@ def parse_report(content, report):
                     raise ValueError('duplicate Spokane City permit or issue date outside the linked week')
                 body = []
                 unit_match = re.search(r'\b(\d+)\s*$', line[cols[5] - 5:])
-                start = (number, line[cols[3]:cols[4]].strip(), unit_match[1] if unit_match else '')
+                start = (number, line[cols[3]:cols[4]].strip(), unit_match[1] if unit_match else '', page_num)
                 rows[number] = (issue, start, body)
             elif body is not None:
                 body.append((page_num, cols, line))
