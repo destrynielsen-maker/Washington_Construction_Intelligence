@@ -114,6 +114,34 @@ class SpokaneCountyTests(unittest.TestCase):
         result = parse_rows([FIELDS, rockford], today=TODAY, digest="control", jurisdiction="Rockford")
         self.assertEqual(result.permits, [])
 
+    def test_county_new_dwellings_with_mead_works_plat_and_roof_solar(self):
+        work = "Residential New Dwelling"
+        with_solar = (
+            "SINGLE FAMILY DWELLING W/GARAGE-GAS WITH ROOF MOUNTED SOLAR "
+            "(GSL 39#) LT5/BLK3 FINAL PLAT OF MEAD WORKS ADDITION PN-2108-22"
+        )
+        with_plat = "MEAD WORKS ADDITION BLOCK 3 LOT 3"
+        exterior = "SINGLE-FAMILY DWELLING W/GARAGE, GAS (GSL 39#) "
+        rows = [
+            row("B2606972", "2026-12-08", work, with_solar),
+            row("B2606288", "2026-11-13", work, exterior + with_plat),
+            row("B2607250", "2026-12-08", work, with_solar + " AND INTERIOR REMODEL"),
+            row("B2607251", "2026-12-08", work, with_solar + " AND ATTACHED ADU"),
+            row("B2607252", "2026-12-08", work, "ROOF MOUNTED SOLAR FOR SINGLE-FAMILY DWELLING"),
+            row("B2607253", "2026-12-08", work, exterior + "ADDITION " + with_plat),
+            row("B2607254", "2026-12-08", "Residential Addition", with_solar),
+            row("B2607255", "2026-12-08", work, with_solar, status="READY TO ISSUE"),
+        ]
+        result = parse_rows([FIELDS, *rows], today=date(2026, 12, 11), digest="control")
+        self.assertEqual(
+            [(permit.permit_number, permit.issued_date) for permit in result.permits],
+            [("B2606972", "2026-12-08"), ("B2606288", "2026-11-13")],
+        )
+
+        rockford = row("B2607256", "2026-12-08", work, with_solar, issuer="Rockford")
+        result = parse_rows([FIELDS, rockford], today=date(2026, 12, 11), digest="control", jurisdiction="Rockford")
+        self.assertEqual(result.permits, [])
+
     def test_disputed_final_status_does_not_depend_on_row_order(self):
         source = "Residential New Dwelling"
         initial = row("B2607219", "2026-11-19", source, "NEW SFD")

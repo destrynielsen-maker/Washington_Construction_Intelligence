@@ -70,7 +70,7 @@ jobs:
       - name: Verify Spokane County's issued new dwellings in native XLS
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'fix/spokane-county-plat-additions'
+          github.head_ref == 'fix/spokane-county-plat-solar'
         env:
           PYTHONPATH: src
         shell: python
@@ -87,13 +87,17 @@ jobs:
               "B2606214": ("2026-11-24", "Single Family"),
               "B2606146": ("2026-11-18", "Single Family"),
               "B2604200": ("2026-08-20", "Multifamily"),
+              "B2606972": ("2026-12-08", "Single Family"),
+              "B2606981": ("2026-12-01", "Single Family"),
+              "B2606288": ("2026-11-13", "Single Family"),
+              "B2605803": ("2026-10-28", "Single Family"),
           }
           with new_session() as session:
               workbook = download_workbook(session)
               collector = SpokaneCountyCollector()
               with patch("washington_permits.collectors.spokane_county.download_workbook", return_value=workbook):
-                  first = collector.collect(session, today=date(2026, 12, 10))
-                  repeated = collector.collect(session, today=date(2026, 12, 10))
+                  first = collector.collect(session, today=date(2026, 12, 11))
+                  repeated = collector.collect(session, today=date(2026, 12, 11))
           assert first.permits == repeated.permits
           assert len({p.key for p in first.permits}) == len(first.permits) >= 134
           assert all(p.jurisdiction == COUNTY for p in first.permits)
