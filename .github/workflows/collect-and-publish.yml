@@ -52,6 +52,10 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m washington_permits.main
+      - name: Refresh the separate Pasco development status export
+        env:
+          PYTHONPATH: src
+        run: python -m washington_permits.pasco_development
       - name: Verify the issued ledger before writing history
         env:
           PYTHONPATH: src
@@ -75,7 +79,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/permits.json data/sepa-state.json public/data public/feeds public/planning.html
+          git add -- data/permits.json data/sepa-state.json data/pasco-development-state.json public/data public/feeds public/planning.html
           if ! git diff --cached --quiet; then
             git commit -m "Update Washington permit intelligence"
             git push

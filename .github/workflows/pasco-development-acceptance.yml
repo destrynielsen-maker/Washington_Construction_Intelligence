@@ -1,0 +1,58 @@
+name: Pasco development status acceptance (no deployment)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/pasco_development.py'
+      - 'tests/test_pasco_development.py'
+      - '.github/workflows/pasco-development-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    if: github.head_ref == 'feat/pasco-development-status' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run repository regressions
+        run: python -m unittest discover -s tests -v
+      - name: Verify public source controls and isolated publication
+        run: |
+          python - <<'PY'
+          import csv
+          from io import StringIO
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+
+          from washington_permits import pasco_development as source
+
+          rows, edition = source.collect()
+          projects, withheld = source.project_records(rows)
+          assert len(rows) == 89
+          assert len(projects) == 75 and withheld == {"missing_or_composite_case_reference": 14}
+          control = next(project for project in projects if project["case_reference"] == "SPLAT2025-001")
+          assert control["project_name"] == "Sawyer Short Plat"
+          assert control["source_status"] == "Under Review" and control["completion_date"] is None
+          with TemporaryDirectory() as root:
+              data = Path(root)
+              payload = source.run(data, fetch=lambda: (rows, edition))
+              raw = (data / "public/data/pasco-development.csv").read_text()
+              csv_ids = {row["id"] for row in csv.DictReader(StringIO(raw))}
+              assert csv_ids == {project["id"] for project in payload["projects"]}
+              assert not (data / "public/data/sepa-planning.json").exists()
+              assert not (data / "data/permits.json").exists()
+              assert not (data / "public/feeds").exists()
+              print(payload["source_health"])
+          PY
