@@ -1,0 +1,2878 @@
+{
+  "health": {
+    "status": "successful",
+    "last_attempt_at": "2026-12-11T08:46:56+00:00",
+    "last_successful_collection_at": "2026-12-11T08:46:56+00:00",
+    "publisher_last_data_edit_at": "2026-10-26T22:47:30.320000+00:00",
+    "source_feature_count": 89,
+    "published_current_case_count": 75,
+    "source_status_counts": {
+      "Under Construction": 30,
+      "Complete": 48,
+      "Under Review": 11
+    },
+    "published_current_status_counts": {
+      "Complete": 41,
+      "Under Construction": 25,
+      "Under Review": 9
+    },
+    "withheld_features": {
+      "missing_or_composite_case_reference": 14
+    },
+    "latest_reported_completion": "2026-10-21"
+  },
+  "current_ids": [
+    "WA:pasco-development:B20-3052",
+    "WA:pasco-development:B21-0219",
+    "WA:pasco-development:B21-1729",
+    "WA:pasco-development:B21-1965",
+    "WA:pasco-development:B21-2079",
+    "WA:pasco-development:B21-2190",
+    "WA:pasco-development:B22-1201",
+    "WA:pasco-development:B22-1593",
+    "WA:pasco-development:B22-1599",
+    "WA:pasco-development:B22-1651",
+    "WA:pasco-development:B22-1960",
+    "WA:pasco-development:B22-2564",
+    "WA:pasco-development:B22-2911",
+    "WA:pasco-development:B22-2917",
+    "WA:pasco-development:B22-3057",
+    "WA:pasco-development:B23-0753",
+    "WA:pasco-development:B23-1108",
+    "WA:pasco-development:B23-1723",
+    "WA:pasco-development:B23-2172",
+    "WA:pasco-development:B23-2505",
+    "WA:pasco-development:B23-3120",
+    "WA:pasco-development:B23-3200",
+    "WA:pasco-development:B23-3254",
+    "WA:pasco-development:B23-3895",
+    "WA:pasco-development:B24-0155",
+    "WA:pasco-development:B24-0376",
+    "WA:pasco-development:B24-0525",
+    "WA:pasco-development:B24-0577",
+    "WA:pasco-development:B24-0583",
+    "WA:pasco-development:B24-0624",
+    "WA:pasco-development:B24-0689",
+    "WA:pasco-development:B24-0716",
+    "WA:pasco-development:B24-1312",
+    "WA:pasco-development:B24-2306",
+    "WA:pasco-development:B24-325",
+    "WA:pasco-development:B25-0060",
+    "WA:pasco-development:B25-0185",
+    "WA:pasco-development:B25-0309",
+    "WA:pasco-development:B25-0350",
+    "WA:pasco-development:B25-0495",
+    "WA:pasco-development:B25-0589",
+    "WA:pasco-development:B25-0952",
+    "WA:pasco-development:EXEC2024-006",
+    "WA:pasco-development:FP2024-003",
+    "WA:pasco-development:FP2024-004",
+    "WA:pasco-development:FP2024-008",
+    "WA:pasco-development:FP2025-002",
+    "WA:pasco-development:FP2025-003",
+    "WA:pasco-development:PP2020-003",
+    "WA:pasco-development:PP2023-001",
+    "WA:pasco-development:PP2024-003",
+    "WA:pasco-development:PP2024-004",
+    "WA:pasco-development:PP2024-006",
+    "WA:pasco-development:PP2024-007",
+    "WA:pasco-development:PP2025-004",
+    "WA:pasco-development:PP2025-005",
+    "WA:pasco-development:PRAM2025-029",
+    "WA:pasco-development:PRAM2026-006",
+    "WA:pasco-development:PRAM2026-020",
+    "WA:pasco-development:PRAM2026-021",
+    "WA:pasco-development:SDIV2021-003",
+    "WA:pasco-development:SDIV2024-007",
+    "WA:pasco-development:SDIV2024-008",
+    "WA:pasco-development:SDIV2025-003",
+    "WA:pasco-development:SDIV2025-004",
+    "WA:pasco-development:SDIV2025-005",
+    "WA:pasco-development:SDIV2025-009",
+    "WA:pasco-development:SEPA2023-051",
+    "WA:pasco-development:SEPA2025-038",
+    "WA:pasco-development:SP2024-013",
+    "WA:pasco-development:SP2024-019",
+    "WA:pasco-development:SPLAT2024-004",
+    "WA:pasco-development:SPLAT2024-008",
+    "WA:pasco-development:SPLAT2025-001",
+    "WA:pasco-development:SPLAT2026-003"
+  ],
+  "tracked_projects": {
+    "WA:pasco-development:SDIV2024-008": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2024-008",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2024-008",
+        "project_name": "Glacier Park Phase 1",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 160,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-08-28",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2024-008",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2024-008",
+            "project_name": "Glacier Park Phase 1",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 160,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-08-28",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2025-009": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2025-009",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2025-009",
+        "project_name": "Three Rivers Ranch",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 125,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2025-009",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2025-009",
+            "project_name": "Three Rivers Ranch",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 125,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2024-007": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2024-007",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2024-007",
+        "project_name": "Desert Flats",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 119,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2024-007",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2024-007",
+            "project_name": "Desert Flats",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 119,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2021-003": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2021-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2021-003",
+        "project_name": "Barker Ranch First Addition (phase 1-4)",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 206,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2021-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2021-003",
+            "project_name": "Barker Ranch First Addition (phase 1-4)",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 206,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-3057": {
+      "facts": {
+        "id": "WA:pasco-development:B22-3057",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-3057",
+        "project_name": "Burns Pasco Apartments",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 225,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-02-23",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-3057",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-3057",
+            "project_name": "Burns Pasco Apartments",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 225,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-02-23",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-3254": {
+      "facts": {
+        "id": "WA:pasco-development:B23-3254",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-3254",
+        "project_name": "Columbia Shores",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 480,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-3254",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-3254",
+            "project_name": "Columbia Shores",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 480,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2023-001": {
+      "facts": {
+        "id": "WA:pasco-development:PP2023-001",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2023-001",
+        "project_name": "Magnolia Heights",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 400,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2023-001",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2023-001",
+            "project_name": "Magnolia Heights",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 400,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-1651": {
+      "facts": {
+        "id": "WA:pasco-development:B22-1651",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-1651",
+        "project_name": "Terrace Heights Apartments",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "6701 W ARGENT RD",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2024-09-05",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-1651",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-1651",
+            "project_name": "Terrace Heights Apartments",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "6701 W ARGENT RD",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2024-09-05",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B21-1729": {
+      "facts": {
+        "id": "WA:pasco-development:B21-1729",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B21-1729",
+        "project_name": "Pasco Haven - Catholic Housing",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "301 S 20TH AVE",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2024-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B21-1729",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B21-1729",
+            "project_name": "Pasco Haven - Catholic Housing",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "301 S 20TH AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2024-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B21-0219": {
+      "facts": {
+        "id": "WA:pasco-development:B21-0219",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B21-0219",
+        "project_name": "Columbia River Walk Apartments",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "2120 W A ST",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2023-12-19",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B21-0219",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B21-0219",
+            "project_name": "Columbia River Walk Apartments",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "2120 W A ST",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2023-12-19",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-1593": {
+      "facts": {
+        "id": "WA:pasco-development:B22-1593",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-1593",
+        "project_name": "The Heights",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "5801 ROAD 92",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-1593",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-1593",
+            "project_name": "The Heights",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "5801 ROAD 92",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-1960": {
+      "facts": {
+        "id": "WA:pasco-development:B22-1960",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-1960",
+        "project_name": "Affinity At Broadmoor LLC",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "6105 ROAD 108",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-06-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-1960",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-1960",
+            "project_name": "Affinity At Broadmoor LLC",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "6105 ROAD 108",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-06-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-1599": {
+      "facts": {
+        "id": "WA:pasco-development:B22-1599",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-1599",
+        "project_name": "Hydro At Broadmoor Apartments",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "10602 BURNS RD",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-06-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-1599",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-1599",
+            "project_name": "Hydro At Broadmoor Apartments",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "10602 BURNS RD",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-06-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B21-1965": {
+      "facts": {
+        "id": "WA:pasco-development:B21-1965",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B21-1965",
+        "project_name": "Amazon Warehouse",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "1202 S ROAD 40 EAST",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B21-1965",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B21-1965",
+            "project_name": "Amazon Warehouse",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "1202 S ROAD 40 EAST",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-2564": {
+      "facts": {
+        "id": "WA:pasco-development:B22-2564",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-2564",
+        "project_name": "Local Bounti",
+        "source_type": "INDUSTRIAL",
+        "source_status": "Complete",
+        "development_site": "950 S ELM AVE",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-03-18",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-2564",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-2564",
+            "project_name": "Local Bounti",
+            "source_type": "INDUSTRIAL",
+            "source_status": "Complete",
+            "development_site": "950 S ELM AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-03-18",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-0753": {
+      "facts": {
+        "id": "WA:pasco-development:B23-0753",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-0753",
+        "project_name": "Pasco High School #3",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "6091 BURNS RD",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-08-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-0753",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-0753",
+            "project_name": "Pasco High School #3",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "6091 BURNS RD",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-08-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-2917": {
+      "facts": {
+        "id": "WA:pasco-development:B22-2917",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-2917",
+        "project_name": "Darigold Inc.",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "8201 N RAILROAD AVE",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-2917",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-2917",
+            "project_name": "Darigold Inc.",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "8201 N RAILROAD AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-1201": {
+      "facts": {
+        "id": "WA:pasco-development:B22-1201",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-1201",
+        "project_name": "Reser's",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "5526 N CAPITOL AVE",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-1201",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-1201",
+            "project_name": "Reser's",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "5526 N CAPITOL AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B20-3052": {
+      "facts": {
+        "id": "WA:pasco-development:B20-3052",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B20-3052",
+        "project_name": "A Street Sports Fields Phase 1",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "2200 E A ST",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B20-3052",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B20-3052",
+            "project_name": "A Street Sports Fields Phase 1",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "2200 E A ST",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B21-2190": {
+      "facts": {
+        "id": "WA:pasco-development:B21-2190",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B21-2190",
+        "project_name": "Amazon Distribution Center",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B21-2190",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B21-2190",
+            "project_name": "Amazon Distribution Center",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0155": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0155",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0155",
+        "project_name": "Tri-Prep Expansion",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-07-08",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0155",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0155",
+            "project_name": "Tri-Prep Expansion",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-07-08",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B22-2911": {
+      "facts": {
+        "id": "WA:pasco-development:B22-2911",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B22-2911",
+        "project_name": "Tarragon",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": 1401660,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-2911",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-2911",
+            "project_name": "Tarragon",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 1401660,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B21-2079": {
+      "facts": {
+        "id": "WA:pasco-development:B21-2079",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B21-2079",
+        "project_name": "Reser's",
+        "source_type": "INDUSTRIAL",
+        "source_status": "Complete",
+        "development_site": "5526 N CAPITOL AVE",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-01-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B21-2079",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B21-2079",
+            "project_name": "Reser's",
+            "source_type": "INDUSTRIAL",
+            "source_status": "Complete",
+            "development_site": "5526 N CAPITOL AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-01-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2025-005": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2025-005",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2025-005",
+        "project_name": "Madison Park North",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 475,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2025-005",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2025-005",
+            "project_name": "Madison Park North",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 475,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0350": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0350",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0350",
+        "project_name": "Midland Townhomes North",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0350",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0350",
+            "project_name": "Midland Townhomes North",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-1312": {
+      "facts": {
+        "id": "WA:pasco-development:B24-1312",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-1312",
+        "project_name": "Midland Townhomes Central",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": "5705 Midland Dr",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-1312",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-1312",
+            "project_name": "Midland Townhomes Central",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": "5705 Midland Dr",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-1723": {
+      "facts": {
+        "id": "WA:pasco-development:B23-1723",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-1723",
+        "project_name": "Midland Townhomes South",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": "5651 MIDLAND LN ",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-02-18",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-1723",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-1723",
+            "project_name": "Midland Townhomes South",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": "5651 MIDLAND LN ",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-02-18",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0060": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0060",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0060",
+        "project_name": "Goodwill",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "7511 WRIGLEY DR",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-09-02",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0060",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0060",
+            "project_name": "Goodwill",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "7511 WRIGLEY DR",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-09-02",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0185": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0185",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0185",
+        "project_name": "Pasco Aquatics Center",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": "5204 ROAD 108",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-07-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0185",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0185",
+            "project_name": "Pasco Aquatics Center",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": "5204 ROAD 108",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-07-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-3895": {
+      "facts": {
+        "id": "WA:pasco-development:B23-3895",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-3895",
+        "project_name": "Tierra Vida Apartment Expansion",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": "3209 E A ST",
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-02-02",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-3895",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-3895",
+            "project_name": "Tierra Vida Apartment Expansion",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": "3209 E A ST",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-02-02",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2025-003": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2025-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2025-003",
+        "project_name": "Alvarado Place",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": "9903 W COURT ST",
+        "planned_lots": 14,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2025-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2025-003",
+            "project_name": "Alvarado Place",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": "9903 W COURT ST",
+            "planned_lots": 14,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SDIV2025-004": {
+      "facts": {
+        "id": "WA:pasco-development:SDIV2025-004",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SDIV2025-004",
+        "project_name": "Peak Townplace",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SDIV2025-004",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SDIV2025-004",
+            "project_name": "Peak Townplace",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2024-003": {
+      "facts": {
+        "id": "WA:pasco-development:PP2024-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2024-003",
+        "project_name": "Barker Heights",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 210,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2024-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2024-003",
+            "project_name": "Barker Heights",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 210,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:EXEC2024-006": {
+      "facts": {
+        "id": "WA:pasco-development:EXEC2024-006",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "EXEC2024-006",
+        "project_name": "Solstice Phase 4",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 322,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:EXEC2024-006",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "EXEC2024-006",
+            "project_name": "Solstice Phase 4",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 322,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2024-007": {
+      "facts": {
+        "id": "WA:pasco-development:PP2024-007",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2024-007",
+        "project_name": "The Grove",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 103,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2024-007",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2024-007",
+            "project_name": "The Grove",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 103,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SEPA2023-051": {
+      "facts": {
+        "id": "WA:pasco-development:SEPA2023-051",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SEPA2023-051",
+        "project_name": "Chapel Hill Apartments",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": 1,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SEPA2023-051",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SEPA2023-051",
+            "project_name": "Chapel Hill Apartments",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": 1,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0624": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0624",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0624",
+        "project_name": "Columbia Basin Health Association",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": 28840,
+        "completion_date": "2026-01-14",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0624",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0624",
+            "project_name": "Columbia Basin Health Association",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 28840,
+            "completion_date": "2026-01-14",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SP2024-019": {
+      "facts": {
+        "id": "WA:pasco-development:SP2024-019",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SP2024-019",
+        "project_name": "Corwin Ford New Auto Dealership",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": 50065,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SP2024-019",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SP2024-019",
+            "project_name": "Corwin Ford New Auto Dealership",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 50065,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-2172": {
+      "facts": {
+        "id": "WA:pasco-development:B23-2172",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-2172",
+        "project_name": "Project Hawk",
+        "source_type": "INDUSTRIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": 87750,
+        "completion_date": "2025-06-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-2172",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-2172",
+            "project_name": "Project Hawk",
+            "source_type": "INDUSTRIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 87750,
+            "completion_date": "2025-06-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2020-003": {
+      "facts": {
+        "id": "WA:pasco-development:PP2020-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2020-003",
+        "project_name": "Seven Sister",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 92,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2020-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2020-003",
+            "project_name": "Seven Sister",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 92,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0376": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0376",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0376",
+        "project_name": "Empire Living Apartments",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 1,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0376",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0376",
+            "project_name": "Empire Living Apartments",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 1,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:FP2025-002": {
+      "facts": {
+        "id": "WA:pasco-development:FP2025-002",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "FP2025-002",
+        "project_name": "Allison Court",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 13,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-08-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:FP2025-002",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "FP2025-002",
+            "project_name": "Allison Court",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 13,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-08-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0495": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0495",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0495",
+        "project_name": "Riverhawk Place Townhomes",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 1,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-08-19",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0495",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0495",
+            "project_name": "Riverhawk Place Townhomes",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 1,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-08-19",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-2505": {
+      "facts": {
+        "id": "WA:pasco-development:B23-2505",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-2505",
+        "project_name": "Old Dominion Freight",
+        "source_type": "INDUSTRIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-12-29",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-2505",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-2505",
+            "project_name": "Old Dominion Freight",
+            "source_type": "INDUSTRIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-12-29",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-3120": {
+      "facts": {
+        "id": "WA:pasco-development:B23-3120",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-3120",
+        "project_name": "Davita Kidney Center",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2024-11-25",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-3120",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-3120",
+            "project_name": "Davita Kidney Center",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2024-11-25",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-2306": {
+      "facts": {
+        "id": "WA:pasco-development:B24-2306",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-2306",
+        "project_name": "Idaho Central Credit Union",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-2306",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-2306",
+            "project_name": "Idaho Central Credit Union",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0589": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0589",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0589",
+        "project_name": "Summer Hub",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-11-17",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0589",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0589",
+            "project_name": "Summer Hub",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-11-17",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0525": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0525",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0525",
+        "project_name": "Home2Suites",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-07-30",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0525",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0525",
+            "project_name": "Home2Suites",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-07-30",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0716": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0716",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0716",
+        "project_name": "A-1 Properties",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-09-17",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0716",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0716",
+            "project_name": "A-1 Properties",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-09-17",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-325": {
+      "facts": {
+        "id": "WA:pasco-development:B24-325",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-325",
+        "project_name": "Airport Expansion Rental Facility",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-04-22",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-325",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-325",
+            "project_name": "Airport Expansion Rental Facility",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-04-22",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-1108": {
+      "facts": {
+        "id": "WA:pasco-development:B23-1108",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-1108",
+        "project_name": "Burns Corner Gas Station",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-06-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-1108",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-1108",
+            "project_name": "Burns Corner Gas Station",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-06-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0577": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0577",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0577",
+        "project_name": "Overturf Kia Dealership",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-02-22",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0577",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0577",
+            "project_name": "Overturf Kia Dealership",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-02-22",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SP2024-013": {
+      "facts": {
+        "id": "WA:pasco-development:SP2024-013",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SP2024-013",
+        "project_name": "Sun Ridge Storage",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SP2024-013",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SP2024-013",
+            "project_name": "Sun Ridge Storage",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0952": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0952",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0952",
+        "project_name": "Oregon Potato Office",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-06-15",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0952",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0952",
+            "project_name": "Oregon Potato Office",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-06-15",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B25-0309": {
+      "facts": {
+        "id": "WA:pasco-development:B25-0309",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B25-0309",
+        "project_name": "CBC Student Housing Expansion",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 1,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-10-21",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0309",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0309",
+            "project_name": "CBC Student Housing Expansion",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 1,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-10-21",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0689": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0689",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0689",
+        "project_name": "Surf Thru Express Car wash",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-07-15",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0689",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0689",
+            "project_name": "Surf Thru Express Car wash",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-07-15",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B24-0583": {
+      "facts": {
+        "id": "WA:pasco-development:B24-0583",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B24-0583",
+        "project_name": "Mid Columbia Gym",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-06-06",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B24-0583",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B24-0583",
+            "project_name": "Mid Columbia Gym",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-06-06",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SPLAT2024-008": {
+      "facts": {
+        "id": "WA:pasco-development:SPLAT2024-008",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SPLAT2024-008",
+        "project_name": "Albert",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 7,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SPLAT2024-008",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SPLAT2024-008",
+            "project_name": "Albert",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 7,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SPLAT2025-001": {
+      "facts": {
+        "id": "WA:pasco-development:SPLAT2025-001",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SPLAT2025-001",
+        "project_name": "Sawyer Short Plat",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SPLAT2025-001",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SPLAT2025-001",
+            "project_name": "Sawyer Short Plat",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SPLAT2024-004": {
+      "facts": {
+        "id": "WA:pasco-development:SPLAT2024-004",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SPLAT2024-004",
+        "project_name": "McClory 9 Lot Short Plat",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SPLAT2024-004",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SPLAT2024-004",
+            "project_name": "McClory 9 Lot Short Plat",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PRAM2025-029": {
+      "facts": {
+        "id": "WA:pasco-development:PRAM2025-029",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PRAM2025-029",
+        "project_name": "Glacier Park North",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PRAM2025-029",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PRAM2025-029",
+            "project_name": "Glacier Park North",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:FP2024-003": {
+      "facts": {
+        "id": "WA:pasco-development:FP2024-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "FP2024-003",
+        "project_name": "Vida 2 Helena St Addition 1",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 15,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-04-28",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:FP2024-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "FP2024-003",
+            "project_name": "Vida 2 Helena St Addition 1",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 15,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-04-28",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:FP2024-004": {
+      "facts": {
+        "id": "WA:pasco-development:FP2024-004",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "FP2024-004",
+        "project_name": "Vida 2 Helena St Addition 2",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 15,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-04-28",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:FP2024-004",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "FP2024-004",
+            "project_name": "Vida 2 Helena St Addition 2",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 15,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-04-28",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:B23-3200": {
+      "facts": {
+        "id": "WA:pasco-development:B23-3200",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "B23-3200",
+        "project_name": "Orion High School",
+        "source_type": "COMMERCIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": "2025-08-01",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B23-3200",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B23-3200",
+            "project_name": "Orion High School",
+            "source_type": "COMMERCIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": "2025-08-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2025-004": {
+      "facts": {
+        "id": "WA:pasco-development:PP2025-004",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2025-004",
+        "project_name": "Wilson Acres",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": 693,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2025-004",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2025-004",
+            "project_name": "Wilson Acres",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": 693,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2025-005": {
+      "facts": {
+        "id": "WA:pasco-development:PP2025-005",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2025-005",
+        "project_name": "Desert Bloom Subdivision",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2025-005",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2025-005",
+            "project_name": "Desert Bloom Subdivision",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SEPA2025-038": {
+      "facts": {
+        "id": "WA:pasco-development:SEPA2025-038",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SEPA2025-038",
+        "project_name": "Pasco Black Development Retail",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": 128000,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SEPA2025-038",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SEPA2025-038",
+            "project_name": "Pasco Black Development Retail",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 128000,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PRAM2026-020": {
+      "facts": {
+        "id": "WA:pasco-development:PRAM2026-020",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PRAM2026-020",
+        "project_name": "Cherry Bloom",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": 134,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PRAM2026-020",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PRAM2026-020",
+            "project_name": "Cherry Bloom",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": 134,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:FP2024-008": {
+      "facts": {
+        "id": "WA:pasco-development:FP2024-008",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "FP2024-008",
+        "project_name": "The Dunes",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 224,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:FP2024-008",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "FP2024-008",
+            "project_name": "The Dunes",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 224,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PRAM2026-021": {
+      "facts": {
+        "id": "WA:pasco-development:PRAM2026-021",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PRAM2026-021",
+        "project_name": "Thanksgiving CT and Industrial Site",
+        "source_type": "INDUSTRIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PRAM2026-021",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PRAM2026-021",
+            "project_name": "Thanksgiving CT and Industrial Site",
+            "source_type": "INDUSTRIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2024-006": {
+      "facts": {
+        "id": "WA:pasco-development:PP2024-006",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2024-006",
+        "project_name": "Crossings at Pearl Street",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Complete",
+        "development_site": null,
+        "planned_lots": 71,
+        "planned_building_sq_ft": null,
+        "completion_date": "2026-08-27",
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2024-006",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2024-006",
+            "project_name": "Crossings at Pearl Street",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Complete",
+            "development_site": null,
+            "planned_lots": 71,
+            "planned_building_sq_ft": null,
+            "completion_date": "2026-08-27",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PRAM2026-006": {
+      "facts": {
+        "id": "WA:pasco-development:PRAM2026-006",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PRAM2026-006",
+        "project_name": "Sandifur Mixed Use",
+        "source_type": "COMMERCIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": null,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PRAM2026-006",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PRAM2026-006",
+            "project_name": "Sandifur Mixed Use",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:PP2024-004": {
+      "facts": {
+        "id": "WA:pasco-development:PP2024-004",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "PP2024-004",
+        "project_name": "Kimmie Estates",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 11,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2024-004",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2024-004",
+            "project_name": "Kimmie Estates",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 11,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:FP2025-003": {
+      "facts": {
+        "id": "WA:pasco-development:FP2025-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "FP2025-003",
+        "project_name": "Glacier Park Phase 1",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Construction",
+        "development_site": null,
+        "planned_lots": 109,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:FP2025-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "FP2025-003",
+            "project_name": "Glacier Park Phase 1",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 109,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    },
+    "WA:pasco-development:SPLAT2026-003": {
+      "facts": {
+        "id": "WA:pasco-development:SPLAT2026-003",
+        "record_kind": "development_status",
+        "jurisdiction": "Pasco",
+        "case_reference": "SPLAT2026-003",
+        "project_name": "ROAD 76 DEVELOPMENT",
+        "source_type": "RESIDENTIAL",
+        "source_status": "Under Review",
+        "development_site": null,
+        "planned_lots": 8,
+        "planned_building_sq_ft": null,
+        "completion_date": null,
+        "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-12-11T08:46:56+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SPLAT2026-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SPLAT2026-003",
+            "project_name": "ROAD 76 DEVELOPMENT",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": 8,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        }
+      ],
+      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "first_observed_at": "2026-12-11T08:46:56+00:00"
+    }
+  }
+}
