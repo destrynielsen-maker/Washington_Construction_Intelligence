@@ -75,3 +75,15 @@ class OkanoganCountyTests(TestCase):
         for text in conflicts:
             with self.subTest(text=text), self.assertRaises(ValueError):
                 parse([text], NOVEMBER, 1, TODAY, URL, 'fixture')
+
+    def test_december_heading_without_article_keeps_actual_issued_window(self):
+        december = date(2026, 12, 1)
+        today = date(2026, 12, 11)
+        header = HEADER.replace('for the WEEK', 'for WEEK').replace('NOVEMBER\n2-6, 2026', 'DECEMBER 1-4,\n2026')
+        body = 'SINGLE FAMILY DWELLING\n' + row('26-0001', issued='12/1/2026')
+        permits, observed, end = parse([header + body + FOOTER], december, 1, today, URL, 'fixture')
+        self.assertEqual((permits[0].issued_date, observed, end),
+                         ('2026-12-01', {'26-0001': '2026-12-01'}, date(2026, 12, 4)))
+        self.assertEqual(permits[0].raw['source_period_start'], '2026-12-01')
+        with self.assertRaisesRegex(ValueError, 'issue date outside the report'):
+            parse([header + body.replace('12/1/2026', '12/5/2026') + FOOTER], december, 1, today, URL, 'fixture')
