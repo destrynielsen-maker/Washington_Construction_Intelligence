@@ -75,6 +75,20 @@ Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|spokane county|b2606972</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606972
+Issued: 2026-12-08
+Address: 12182 N MONTFORT ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2606711</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -715,6 +729,20 @@ Issued: 2026-12-01
 Address: 5823 REDTAIL DR
 Contractor: STRIZHAK HAVEN RANCH LLC
 Valuation: 311156.11
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|spokane county|b2606981</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606981
+Issued: 2026-12-01
+Address: 2435 E PLATH AVE
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2183,6 +2211,20 @@ Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|spokane county|b2606288</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606288
+Issued: 2026-11-13
+Address: 12210 N MONTFORT ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2605703</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3468,48 +3510,6 @@ Address: 567 S DIRECTOR ST
 Contractor: 
 Valuation: 234759.0
 Units: 1</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7144204-cn</guid>
-      <title>[Seattle] Construct new northwest one-family dwelling (Unit B1)  per plan. (Establish use as housing for six attached dwelling units in three structures and two detached dwelling units  per land use code. Construct three new two-family dwellings and two new one-family dwellings  per plan. Review and processing for five records under 7103522)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7144204-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7144204-CN
-Issued: 2026-10-30
-Address: 565 S DIRECTOR ST
-Contractor: 
-Valuation: 234759.0
-Units: 1</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7144203-cn</guid>
-      <title>[Seattle] Construct new southeast two-family dwelling (Unit A3)  per plan. (Establish use as housing for six attached dwelling units in three structures and two detached dwelling units  per land use code. Construct three new two-family dwellings and two new one-family dwellings  per plan. Review and processing for five records under 7103522)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7144203-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7144203-CN
-Issued: 2026-10-30
-Address: 569 S DIRECTOR ST
-Contractor: 
-Valuation: 329547.0
-Units: 2</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7144201-cn</guid>
-      <title>[Seattle] Construct new east central two-family dwelling (Unit A2)  per plan. (Establish use as housing for six attached dwelling units in three structures and two detached dwelling units  per land use code. Construct three new two-family dwellings and two new one-family dwellings  per plan. Review and processing for five records under 7103522)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7144201-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7144201-CN
-Issued: 2026-10-30
-Address: 571 S DIRECTOR ST
-Contractor: 
-Valuation: 335508.0
-Units: 2</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
