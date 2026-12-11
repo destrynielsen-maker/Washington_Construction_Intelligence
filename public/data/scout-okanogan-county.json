@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:54:03+00:00",
+  "generated_at": "2026-12-11T18:01:51+00:00",
   "issuer": "Okanogan County",
   "source_date_start": "2026-09-13",
   "source_date_end": "2026-12-11",
@@ -38,6 +38,25 @@
       "valuation": 290057.0,
       "score": 15,
       "source_url": "https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1",
+      "source_name": "Okanogan County Weekly Building Permits Issued",
+      "status": "Issued",
+      "source_notice": ""
+    },
+    {
+      "key": "WA|okanogan county|26-0338",
+      "state": "WA",
+      "jurisdiction": "Okanogan County",
+      "permit_number": "26-0338",
+      "issued_date": "2026-12-01",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New single-family dwelling",
+      "address": "Parcel 4029283002 · Oroville",
+      "contractor": null,
+      "units": null,
+      "valuation": 297328.0,
+      "score": 15,
+      "source_url": "https://www.okanogancounty.gov/DocumentCenter/View/9368/122026-WEEK-1-WEB-Report#page=1",
       "source_name": "Okanogan County Weekly Building Permits Issued",
       "status": "Issued",
       "source_notice": ""
