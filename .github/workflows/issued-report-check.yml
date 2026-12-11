@@ -43,6 +43,30 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Verify Okanogan County's two official weekly issues
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/okanogan-december-week-heading'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date
+
+          from washington_permits.collectors.okanogan_county import OkanoganCountyPermitCollector
+
+          collector = OkanoganCountyPermitCollector()
+          first = collector.collect(today=date(2026, 12, 11))
+          second = collector.collect(today=date(2026, 12, 11))
+          assert first == second
+          assert first.observed_count == 7
+          assert first.observed_dates == ['2026-11-23', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-04']
+          permit, = first.permits
+          assert (permit.jurisdiction, permit.permit_number, permit.issued_date) == ('Okanogan County', '26-0338', '2026-12-01')
+          assert permit.raw['source_period_end'] == '2026-12-04'
+          assert permit.raw['source_pdf_sha256'] == 'b321fa51a12a388bbce08250d5a11775f3d04fe3a81611b2f404bc7a5e0b63b4'
+          assert permit.source_url.endswith('/9368/122026-WEEK-1-WEB-Report#page=1')
+          print(first.note)
       - name: Verify Spokane County's issued new dwellings in native XLS
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&

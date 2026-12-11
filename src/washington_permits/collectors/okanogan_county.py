@@ -18,7 +18,7 @@ from .issued_reports import _download, report_anchors
 INDEX = 'https://www.okanogancounty.gov/374/Monthly-Reports'
 SOURCE = 'Okanogan County Weekly Building Permits Issued'
 ARCHIVE_WEEK = re.compile(r'(?P<month>0[1-9]|1[0-2])(?P<year>20\d{2}) WEEK (?P<week>[1-5]) WEB Report', re.I)
-TITLE = re.compile(r'Okanogan County Building Permits Issued for the WEEK ([1-5]) of ([A-Za-z]+) (.+)', re.I)
+TITLE = re.compile(r'Okanogan County Building Permits Issued for (?:the )?WEEK ([1-5]) of ([A-Za-z]+) (.+)', re.I)
 SHORT_PERIOD = re.compile(r'(\d{1,2})\s*[-–]\s*(\d{1,2}), (20\d{2})')
 FULL_DAY = r'\d{1,2}/\d{1,2}/20\d{2}'
 FULL_PERIOD = re.compile(rf'({FULL_DAY})\s*(?:TO|[-–])\s*({FULL_DAY})', re.I)
