@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7138836-cn</guid>
+      <title>[Seattle] Establish use as housing for two attached units per the land use code. Construct a two-family dwelling and associated shoring  per plans</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138836-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 7138836-CN
+Issued: 2026-12-09
+Address: 317 HIGHLAND DR
+Contractor: 
+Valuation: 1333730.0
+Units: 2</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldcc-2026-00469</guid>
       <title>[Richland] New Commercial Construction</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/6be5ccdf-40b6-40aa-b24e-edab91b51f5e</link>
@@ -3490,20 +3504,6 @@ Contractor:
 Valuation: 1391623.0
 Units: 5</description>
       <pubDate>Fri, 17 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7131748-cn</guid>
-      <title>[Seattle] Construct SE one-family dwelling BLDG4  per plan. (Establish use as single-family residence with or without attached accessory dwelling units  per land use code. Construct (3) one-family dwellings and (1) two-family dwelling  per plan. Review and processing for four records under 7116067-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7131748-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7131748-CN
-Issued: 2026-07-16
-Address: 9604 MARY AVE NW
-Contractor: 
-Valuation: 477039.0
-Units: 1</description>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

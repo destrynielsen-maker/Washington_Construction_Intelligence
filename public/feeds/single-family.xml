@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7136433-cn</guid>
+      <title>[Seattle] Construct New North middle one family dwelling (unit B)  per plan. (Establish use as housing for detached dwelling units  per land use code.   Construct (6) one family dwellings  per plan.   Review and processing for 6 records under 7098126-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136433-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7136433-CN
+Issued: 2026-12-09
+Address: 11033 15TH AVE NE
+Contractor: 
+Valuation: 274911.0
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldrc-2026-01578</guid>
       <title>[Richland] Single Family Dwelling</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/7a76ac60-2979-4b26-bb2b-f79605cc1f7f</link>
@@ -3494,20 +3508,6 @@ Issued: 2026-10-08
 Address: 1516 W LATTING LN
 Contractor: 
 Valuation: 
-Units: 1</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128930-cn</guid>
-      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing south detached dwelling to remain. Construct north one-family dwelling  per plan.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128930-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128930-CN
-Issued: 2026-10-08
-Address: 3912 S WARSAW ST
-Contractor: 
-Valuation: 230858.0
 Units: 1</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>

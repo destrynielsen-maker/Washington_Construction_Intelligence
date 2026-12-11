@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7138836-cn</guid>
+      <title>[Seattle] Establish use as housing for two attached units per the land use code. Construct a two-family dwelling and associated shoring  per plans</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138836-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 7138836-CN
+Issued: 2026-12-09
+Address: 317 HIGHLAND DR
+Contractor: 
+Valuation: 1333730.0
+Units: 2</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7136433-cn</guid>
+      <title>[Seattle] Construct New North middle one family dwelling (unit B)  per plan. (Establish use as housing for detached dwelling units  per land use code.   Construct (6) one family dwellings  per plan.   Review and processing for 6 records under 7098126-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136433-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7136433-CN
+Issued: 2026-12-09
+Address: 11033 15TH AVE NE
+Contractor: 
+Valuation: 274911.0
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldrc-2026-01578</guid>
       <title>[Richland] Single Family Dwelling</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/7a76ac60-2979-4b26-bb2b-f79605cc1f7f</link>
@@ -3482,34 +3510,6 @@ Address: 12234 4TH AVE NW
 Contractor: 
 Valuation: 379563.0
 Units: </description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7103522-cn</guid>
-      <title>[Seattle] Construct new northeast two-family dwelling (Unit A1)   per plan. (Establish use as housing for six attached dwelling units in three structures and two detached dwelling units  per land use code. Construct three new two-family dwellings and two new one-family dwellings  per plan. Review and processing for five records under 7103522)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7103522-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7103522-CN
-Issued: 2026-10-30
-Address: 573 S DIRECTOR ST
-Contractor: 
-Valuation: 338116.0
-Units: 2</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605894</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605894
-Issued: 2026-10-30
-Address: 8068 W 56TH AVE
-Contractor: 
-Valuation: 
-Units: 1</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

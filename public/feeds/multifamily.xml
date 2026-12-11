@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7138836-cn</guid>
+      <title>[Seattle] Establish use as housing for two attached units per the land use code. Construct a two-family dwelling and associated shoring  per plans</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138836-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 7138836-CN
+Issued: 2026-12-09
+Address: 317 HIGHLAND DR
+Contractor: 
+Valuation: 1333730.0
+Units: 2</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7134983-cn</guid>
       <title>[Seattle] Construct west two-family dwelling (Duplex3)  per plan.  (Establish use as attached housing  per land use code.  Construct (3) two-family dwellings  per plan. Construct (3) new two-family dwellings  per plan. Review and processing for three records under 7127487-CN).</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7134983-CN</link>
@@ -3489,20 +3503,6 @@ Contractor:
 Valuation: 358422.0
 Units: 3</description>
       <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7123117-cn</guid>
-      <title>[Seattle] Construct SOUTH two-family dwelling (Duplex 2)  per plan. ([Land use description.] Construct (2) two-family dwellings  per plan. Review and processing for (2) records under 7100978-CN.).)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7123117-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7123117-CN
-Issued: 2026-07-02
-Address: 125 N 74TH ST
-Contractor: 
-Valuation: 644614.0
-Units: 2</description>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
