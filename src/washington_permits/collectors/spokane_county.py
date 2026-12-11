@@ -51,6 +51,16 @@ NEW_SINGLE_DESCRIPTION = re.compile(
 SINGLE_CONFLICT = re.compile(r"\b(?:adu|accessory dwelling|manufactured|mobile home)\b", re.I)
 ONE_UNIT = re.compile(r"0*1\s*[- ]?unit", re.I)
 DEMOLISH = re.compile(r"\b(?:demolish(?:ed|es|ing)?|tear[- ]down)\b", re.I)
+COUNTY_PRIMARY_DWELLING_WITH_GARAGE = re.compile(
+    r"^(?:new\s+)?(?:single|one)[ -]family\s+(?:dwelling|residence|home)\s+w/(?:attached\s+)?garage\b",
+    re.I,
+)
+COUNTY_ACCESSORY_SOLAR = re.compile(r"\b(?:roof(?:top|[ -]mounted) solar|gas-solar)\b", re.I)
+COUNTY_MEAD_WORKS_PLAT = re.compile(
+    r"(?P<plat>\b(?:final plat of mead works|mead works(?: 1st)?)) addition\b"
+    r"(?=\s+(?:block|blk)\s*\d+\s*[,;]?\s+(?:lot|lt)\s*\d+\b|\s+pn-\d{4}-\d{2}\b)",
+    re.I,
+)
 COUNTY_FAMILY_SPACING = re.compile(r"\b(single|one)\s*-\s*family\b", re.I)
 COUNTY_PLAT_ADDITION = re.compile(
     r"(?P<plat_before_lot>(?:\)\s+|\s+-\s+|\.\s+)(?:[a-z][a-z0-9'-]*\s+){2,7}"
@@ -127,6 +137,10 @@ def _category(permit_type: str, description: str, *, county: bool) -> str | None
     if county and (work == GENERIC_DWELLING or category == "Single Family"):
         description = COUNTY_FAMILY_SPACING.sub(r"\1-family", description)
         # A recorded plat's lot and block can be listed alongside the new dwelling scope.
+        if work == GENERIC_DWELLING and COUNTY_PRIMARY_DWELLING_WITH_GARAGE.search(description):
+            description = COUNTY_MEAD_WORKS_PLAT.sub(r"\g<plat>", description)
+            # The County workbook lists roof solar as accessory scope on these new principal buildings.
+            description = COUNTY_ACCESSORY_SOLAR.sub("", description)
         description = COUNTY_PLAT_ADDITION.sub(r"\g<plat_before_lot>\g<plat_after_lot>", description)
     excluded = {match.casefold() for match in EXCLUDE.findall(description)}
     if DEMOLISH.search(description):
