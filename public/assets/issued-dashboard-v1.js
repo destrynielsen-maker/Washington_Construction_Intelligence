@@ -1,6 +1,27 @@
 (() => {
   const config = window.PermitDashboardConfig;
   const element = id => document.getElementById(id);
+  const sourceGeography = {"Seattle": ["Seattle", "King"], "Richland": ["Richland", "Benton"], "Pasco": ["Pasco", "Franklin"], "Kennewick": ["Kennewick", "Benton"], "City of Yakima": ["Yakima", "Yakima"], "Bellevue": ["Bellevue", "King"], "Vancouver": ["Vancouver", "Clark"], "City of Everett": ["Everett", "Snohomish"], "Tacoma": ["Tacoma", "Pierce"], "Liberty Lake": ["Liberty Lake", "Spokane"], "Rockford": ["Rockford", "Spokane"], "Othello": ["Othello", "Adams"], "Moses Lake": ["Moses Lake", "Grant"], "Spokane County": [null, "Spokane"], "Benton County": [null, "Benton"], "Yakima County": [null, "Yakima"], "Okanogan County": [null, "Okanogan"], "Pierce County": [null, "Pierce"], "Grant County": [null, "Grant"], "Kittitas County": [null, "Kittitas"]};
+  const postalCity = /,\s*([\p{L}][\p{L}\s.'-]*?),\s*(?:Washington|WA)(?:[,\s]+\d{5}(?:-\d{4})?)?\s*$/iu;
+  function placeCounty(permit) {
+    const supplied = permit.county || permit.raw?.county;
+    const county = supplied === 'MULT' ? 'Multnomah'
+      : supplied || sourceGeography[permit.jurisdiction]?.[1];
+    return county && !/\bcounty$/i.test(county) ? county + ' County' : county;
+  }
+  function placeCity(permit) {
+    return permit.city || permit.raw?.site_city || permit.raw?.reported_city ||
+      sourceGeography[permit.jurisdiction]?.[0] || postalCity.exec(permit.address || '')?.[1];
+  }
+  const geography = PermitGeography.mount({
+    countyHost: document.getElementById('countyGeography'),
+    cityHost: document.getElementById('cityGeography'),
+    getCounty: placeCounty,
+    getCity: placeCity,
+    getState: permit => permit.state || 'WA',
+    onChange: render,
+  });
+
   const filterIds = [
     'search', 'classification', 'jurisdiction', 'days', 'dateBasis', 'issuedFrom', 'issuedTo',
     'minScore', 'maxScore', 'minUnits', 'minValuation', 'maxValuation'
@@ -137,6 +158,7 @@
     const minValuation = numberOrNull(controls.minValuation.value);
     const maxValuation = numberOrNull(controls.maxValuation.value);
     return state.records.filter(permit => {
+      if (!geography.matches(permit)) return false;
       const date = permit.issued_date || '';
       const score = Number(permit.score || 0);
       const units = numberOrNull(permit.units);
@@ -334,6 +356,7 @@
   }
 
   function resetFilters() {
+    geography.clear();
     for (const control of Object.values(controls)) control.value = '';
     controls.days.value = '30';
     controls.minScore.value = '30';
@@ -366,6 +389,7 @@
     const [permits, health] = await Promise.allSettled([readJson('data/permits.json'), readJson('data/sources.json')]);
     if (permits.status === 'fulfilled' && Array.isArray(permits.value.permits)) {
       state.records = permits.value.permits.map(preparePermit);
+      geography.setRecords(state.records);
       state.byKey = new Map(state.records.map(permit => [permit.key, permit]));
       element('total').textContent = state.records.length.toLocaleString();
       for (const [id, type] of [['single', 'SINGLE_FAMILY'], ['multi', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']]) {

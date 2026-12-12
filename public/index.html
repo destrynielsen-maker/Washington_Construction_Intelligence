@@ -7,6 +7,7 @@
   <title>Washington Construction Intelligence</title>
   <link rel="stylesheet" href="assets/issued-dashboard-v1.css">
   <link rel="stylesheet" href="assets/permit-ui-v1.css">
+  <link rel="stylesheet" href="assets/permit-geography-v1.css">
 </head>
 <body>
 <header class="site-header">
@@ -43,6 +44,8 @@
   <section class="panel" id="permits" aria-labelledby="permits-heading">
     <h2 id="permits-heading">Construction opportunities</h2>
     <div class="filters">
+      <div id="countyGeography"></div>
+      <div id="cityGeography"></div>
       <label for="search">Search
         <input id="search" type="search" placeholder="Permit number, project, address, firm…">
       </label>
@@ -170,6 +173,7 @@
 </main>
 <script src="assets/permit-ui-v1.js"></script>
 <script src="assets/dashboard-state.js"></script>
+<script src="assets/permit-geography-v1.js"></script>
 <script src="assets/issued-dashboard-v1.js"></script>
 </body>
 </html>
