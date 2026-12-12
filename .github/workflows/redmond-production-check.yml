@@ -1,0 +1,35 @@
+name: Redmond issued permit check (no deployment)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/redmond-production-check.yml'
+      - 'src/washington_permits/collectors/redmond.py'
+      - 'src/washington_permits/collectors/richland.py'
+      - 'src/washington_permits/collectors/__init__.py'
+      - 'tests/test_redmond.py'
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Verify shared Tyler behavior and Redmond scope
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p 'test_richland.py'
+          python -m unittest discover -s tests -p 'test_redmond.py'
+          python tests/test_redmond.py --official
