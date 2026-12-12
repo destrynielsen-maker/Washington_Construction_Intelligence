@@ -1,0 +1,30 @@
+name: Franklin County planning intake acceptance (no deployment)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/franklin_planning_*.py'
+      - 'tests/test_franklin_planning_*.py'
+      - 'data/franklin-county-planning-intake.json'
+      - '.github/workflows/franklin-planning-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify reviewed evidence and isolated CSV, JSON and reader
+        run: python -m unittest discover -s tests -p 'test_franklin_planning_*.py' -v
