@@ -493,10 +493,9 @@
   function applyViewDefaults() {
     geography.clear();
     for (const control of Object.values(controls)) control.value = '';
-    const opportunities = isOpportunityView();
-    controls.days.value = opportunities ? '30' : '0';
-    controls.minScore.value = opportunities ? '30' : '0';
-    state.sort = opportunities ? 'score' : 'issued';
+    controls.days.value = '0';
+    controls.minScore.value = '0';
+    state.sort = isOpportunityView() ? 'score' : 'issued';
     state.direction = 'desc';
     render();
   }

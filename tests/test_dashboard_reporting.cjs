@@ -113,10 +113,17 @@ test('full issued inventory is the default and pagination and CSV cover all matc
   const numberColumn = app.csv().headers.indexOf('permit_number');
   assert.equal(new Set(app.csv().rows.map(row => row[numberColumn])).size, 123);
   app.change('record-view', 'opportunities');
+  assert.equal(app.get('count').textContent, '123 matching permits of 123 published');
+  assert.equal(app.get('days').value, '0');
+  assert.equal(app.get('minScore').value, '0');
+  assert.equal(app.get('windowStatus').textContent, '');
+  assert.equal(app.get('score-min').hidden, false);
+  app.change('days', '30');
+  assert.equal(app.get('matchingTotal').textContent, '122');
+  app.change('minScore', '30');
   assert.equal(app.get('count').textContent, '121 matching permits of 123 published');
   assert.equal(app.get('minScore').value, '30');
   assert.match(app.get('windowStatus').textContent, /Score 30\+/);
-  assert.equal(app.get('score-min').hidden, false);
   app.change('minScore', '0');
   assert.equal(app.get('matchingTotal').textContent, '122');
   assert.doesNotMatch(app.get('windowStatus').textContent, /Score 30/);
@@ -141,6 +148,8 @@ test('full issued inventory is the default and pagination and CSV cover all matc
 test('custom date bounds replace a rolling preset and reset restores the full permit inventory', async () => {
   const app = await dashboard(many());
   app.change('record-view', 'opportunities');
+  app.change('days', '30');
+  app.change('minScore', '30');
   app.change('issuedFrom', '2026-09-01');
   app.change('issuedTo', '2026-10-31');
   assert.equal(app.get('days').value, '30');
