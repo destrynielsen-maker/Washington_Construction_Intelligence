@@ -7,26 +7,28 @@
   "date_basis": "Completion dates come from the City field. Other status timestamps record collection observations.",
   "source_health": {
     "status": "successful",
-    "last_attempt_at": "2026-12-11T08:46:56+00:00",
-    "last_successful_collection_at": "2026-12-11T08:46:56+00:00",
-    "publisher_last_data_edit_at": "2026-10-26T22:47:30.320000+00:00",
-    "source_feature_count": 89,
+    "last_attempt_at": "2026-12-12T12:53:26+00:00",
+    "last_successful_collection_at": "2026-12-12T12:53:26+00:00",
+    "publisher_last_data_edit_at": "2026-12-11T22:13:04.949000+00:00",
+    "source_feature_count": 92,
     "published_current_case_count": 75,
     "source_status_counts": {
-      "Under Construction": 30,
-      "Complete": 48,
-      "Under Review": 11
-    },
-    "published_current_status_counts": {
-      "Complete": 41,
-      "Under Construction": 25,
+      "Under Construction": 36,
+      "Complete": 45,
+      "Hidden": 2,
       "Under Review": 9
     },
+    "published_current_status_counts": {
+      "Complete": 38,
+      "Under Construction": 28,
+      "Hidden": 2,
+      "Under Review": 7
+    },
     "withheld_features": {
-      "missing_or_composite_case_reference": 14
+      "missing_or_composite_case_reference": 17
     },
     "latest_reported_completion": "2026-10-21",
-    "freshness_status": "stale"
+    "freshness_status": "fresh"
   },
   "projects": [
     {
@@ -44,7 +46,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -80,7 +82,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -116,7 +118,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -152,7 +154,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -188,7 +190,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -224,7 +226,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -260,7 +262,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -296,7 +298,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -332,7 +334,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -368,7 +370,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -404,7 +406,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -440,7 +442,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -476,7 +478,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -504,7 +506,7 @@
       "case_reference": "B22-2917",
       "project_name": "Darigold Inc.",
       "source_type": "COMMERCIAL",
-      "source_status": "Complete",
+      "source_status": "Hidden",
       "development_site": "8201 N RAILROAD AVE",
       "planned_lots": null,
       "planned_building_sq_ft": null,
@@ -512,7 +514,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -524,6 +526,23 @@
             "project_name": "Darigold Inc.",
             "source_type": "COMMERCIAL",
             "source_status": "Complete",
+            "development_site": "8201 N RAILROAD AVE",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        },
+        {
+          "observed_at": "2026-12-12T12:53:26+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B22-2917",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B22-2917",
+            "project_name": "Darigold Inc.",
+            "source_type": "COMMERCIAL",
+            "source_status": "Hidden",
             "development_site": "8201 N RAILROAD AVE",
             "planned_lots": null,
             "planned_building_sq_ft": null,
@@ -548,7 +567,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -584,7 +603,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -620,7 +639,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -656,7 +675,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -692,7 +711,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -728,7 +747,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -764,7 +783,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -800,7 +819,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -836,7 +855,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -872,7 +891,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -908,7 +927,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -944,7 +963,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -980,7 +999,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1016,7 +1035,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1052,7 +1071,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1088,7 +1107,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1124,7 +1143,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1160,7 +1179,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1196,7 +1215,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1232,7 +1251,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1268,7 +1287,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1304,7 +1323,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1332,15 +1351,15 @@
       "case_reference": "B25-0185",
       "project_name": "Pasco Aquatics Center",
       "source_type": "COMMERCIAL",
-      "source_status": "Complete",
+      "source_status": "Hidden",
       "development_site": "5204 ROAD 108",
       "planned_lots": null,
       "planned_building_sq_ft": null,
-      "completion_date": "2026-07-01",
+      "completion_date": null,
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1356,6 +1375,23 @@
             "planned_lots": null,
             "planned_building_sq_ft": null,
             "completion_date": "2026-07-01",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        },
+        {
+          "observed_at": "2026-12-12T12:53:26+00:00",
+          "facts": {
+            "id": "WA:pasco-development:B25-0185",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "B25-0185",
+            "project_name": "Pasco Aquatics Center",
+            "source_type": "COMMERCIAL",
+            "source_status": "Hidden",
+            "development_site": "5204 ROAD 108",
+            "planned_lots": null,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
             "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
           }
         }
@@ -1376,7 +1412,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1412,7 +1448,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1448,7 +1484,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1484,7 +1520,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1520,7 +1556,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1556,7 +1592,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1592,7 +1628,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1628,7 +1664,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1664,7 +1700,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1700,7 +1736,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1736,7 +1772,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1772,7 +1808,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1808,7 +1844,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1844,7 +1880,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1880,7 +1916,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1908,15 +1944,15 @@
       "case_reference": "PP2024-006",
       "project_name": "Crossings at Pearl Street",
       "source_type": "RESIDENTIAL",
-      "source_status": "Complete",
+      "source_status": "Under Construction",
       "development_site": null,
       "planned_lots": 71,
       "planned_building_sq_ft": null,
-      "completion_date": "2026-08-27",
+      "completion_date": null,
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1932,6 +1968,23 @@
             "planned_lots": 71,
             "planned_building_sq_ft": null,
             "completion_date": "2026-08-27",
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        },
+        {
+          "observed_at": "2026-12-12T12:53:26+00:00",
+          "facts": {
+            "id": "WA:pasco-development:PP2024-006",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "PP2024-006",
+            "project_name": "Crossings at Pearl Street",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
+            "development_site": null,
+            "planned_lots": 71,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
             "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
           }
         }
@@ -1952,7 +2005,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -1988,7 +2041,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2024,7 +2077,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2060,7 +2113,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2096,7 +2149,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2132,7 +2185,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2168,7 +2221,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2204,7 +2257,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2240,7 +2293,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2276,7 +2329,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2312,7 +2365,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2348,7 +2401,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2384,7 +2437,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2420,7 +2473,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2456,7 +2509,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2484,7 +2537,7 @@
       "case_reference": "SEPA2025-038",
       "project_name": "Pasco Black Development Retail",
       "source_type": "COMMERCIAL",
-      "source_status": "Under Review",
+      "source_status": "Under Construction",
       "development_site": null,
       "planned_lots": null,
       "planned_building_sq_ft": 128000,
@@ -2492,7 +2545,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2504,6 +2557,23 @@
             "project_name": "Pasco Black Development Retail",
             "source_type": "COMMERCIAL",
             "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": null,
+            "planned_building_sq_ft": 128000,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        },
+        {
+          "observed_at": "2026-12-12T12:53:26+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SEPA2025-038",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SEPA2025-038",
+            "project_name": "Pasco Black Development Retail",
+            "source_type": "COMMERCIAL",
+            "source_status": "Under Construction",
             "development_site": null,
             "planned_lots": null,
             "planned_building_sq_ft": 128000,
@@ -2528,7 +2598,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2564,7 +2634,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2600,7 +2670,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2636,7 +2706,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2672,7 +2742,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2700,7 +2770,7 @@
       "case_reference": "SPLAT2026-003",
       "project_name": "ROAD 76 DEVELOPMENT",
       "source_type": "RESIDENTIAL",
-      "source_status": "Under Review",
+      "source_status": "Under Construction",
       "development_site": null,
       "planned_lots": 8,
       "planned_building_sq_ft": null,
@@ -2708,7 +2778,7 @@
       "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map",
       "present_in_latest_snapshot": true,
       "first_observed_at": "2026-12-11T08:46:56+00:00",
-      "last_observed_at": "2026-12-11T08:46:56+00:00",
+      "last_observed_at": "2026-12-12T12:53:26+00:00",
       "observed_revisions": [
         {
           "observed_at": "2026-12-11T08:46:56+00:00",
@@ -2720,6 +2790,23 @@
             "project_name": "ROAD 76 DEVELOPMENT",
             "source_type": "RESIDENTIAL",
             "source_status": "Under Review",
+            "development_site": null,
+            "planned_lots": 8,
+            "planned_building_sq_ft": null,
+            "completion_date": null,
+            "source_url": "https://www.pasco-wa.gov/1704/Development-Projects-Map"
+          }
+        },
+        {
+          "observed_at": "2026-12-12T12:53:26+00:00",
+          "facts": {
+            "id": "WA:pasco-development:SPLAT2026-003",
+            "record_kind": "development_status",
+            "jurisdiction": "Pasco",
+            "case_reference": "SPLAT2026-003",
+            "project_name": "ROAD 76 DEVELOPMENT",
+            "source_type": "RESIDENTIAL",
+            "source_status": "Under Construction",
             "development_site": null,
             "planned_lots": 8,
             "planned_building_sq_ft": null,
