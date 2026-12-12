@@ -42,7 +42,8 @@
     direction: 'desc', ready: false
   };
   const classLabels = {
-    SINGLE_FAMILY: 'Single family', MULTIFAMILY: 'Multifamily', COMMERCIAL: 'Commercial'
+    SINGLE_FAMILY: 'Single family', MULTIFAMILY: 'Multifamily', COMMERCIAL: 'Commercial',
+    RESIDENTIAL: 'Residential (type unspecified)'
   };
   const healthLabels = {
     healthy: 'Healthy', stale: 'Stale', warning: 'Warning', degraded: 'Degraded',
@@ -62,13 +63,68 @@
   }
 
   function safeUrl(value) {
-    if (!value) return null;
-    try {
-      const parsed = new URL(value);
-      return ['http:', 'https:'].includes(parsed.protocol) ? parsed : null;
-    } catch {
-      return null;
+    const safe = PermitUI.safeExternalUrl(value);
+    return safe ? new URL(safe) : null;
+  }
+
+  function classificationLabel(value) {
+    return classLabels[value] || (value ? String(value).replaceAll('_', ' ') : 'Type not reported');
+  }
+
+  function categoryTotals(records) {
+    const totals = new Map();
+    for (const permit of records) totals.set(permit.classification, (totals.get(permit.classification) || 0) + 1);
+    return [...totals].sort(([a], [b]) => collator.compare(classificationLabel(a), classificationLabel(b)))
+      .map(([type, count]) => classificationLabel(type) + ': ' + count.toLocaleString()).join(' · ');
+  }
+
+  function recordLinks(permit) {
+    const evidence = safeUrl(permit.evidence);
+    const original = safeUrl(permit.sourceLink);
+    const sourceInfo = state.health.get(permit.jurisdiction);
+    let source = safeUrl(sourceInfo?.source_url);
+    const knownSource = original && (source?.hostname === original.hostname ||
+      permit.jurisdiction === 'Laramie County' && original.hostname === 'www.laramiecountywy.gov' &&
+      permit.raw?.report_url === permit.source_url);
+    let evidenceLabel = 'Open official record';
+    let sourceLabel = 'Open source information';
+    let linkNote = '';
+    if (evidence) {
+      if (/\.xlsx?$/i.test(evidence.pathname)) evidenceLabel = 'Open official workbook';
+      else if (/^#page=\d+$/.test(evidence.hash)) evidenceLabel = 'Open official report, page ' + evidence.hash.slice(6);
+      else if (evidence.hostname === 'socobd.com') evidenceLabel = 'Open official daily report';
+    } else if (permit.jurisdiction === 'Kennewick' && original?.hostname === 'www.go2kennewick.com' &&
+        original.pathname.toLowerCase().startsWith('/archivecenter/viewfile/')) {
+      source = original;
+      sourceLabel = 'Open latest report';
+      linkNote = 'This report URL changes weekly and may no longer contain this permit. The collected fields preserve the original report period, page and document hash.';
+    } else if (['Deschutes County', 'Redmond'].includes(permit.jurisdiction) && original?.hostname === 'webapps.deschutes.org' && original.pathname === '/CDDPermits/') {
+      source = original;
+      sourceLabel = 'Open issued report results';
+      linkNote = 'These are report results, not a permanent permit page. Find permit ' + permit.permit_number + ' in the report; results can move between pages.';
+    } else if (knownSource && /\.pdf$/i.test(original.pathname)) {
+      source = original;
+      sourceLabel = 'Open official report PDF';
+      linkNote = 'The source provides a report without a verified page link for this permit. Find permit ' + permit.permit_number + ' in the document.';
+    } else if (knownSource && (/(?:FeatureServer|MapServer)\/\d+\/?$/i.test(original.pathname) ||
+        original.hostname === 'www.arcgis.com' && original.pathname === '/home/item.html')) {
+      source = original;
+      sourceLabel = 'Open source dataset';
+      linkNote = 'A verified permit-specific link is not published. Search this official dataset for permit ' + permit.permit_number + '.';
+    } else if (knownSource && /\/(?:search\/permit\.aspx|lookup-record)\/?$/i.test(original.pathname) &&
+        !original.searchParams.has('ActivityNo')) {
+      source = original;
+      sourceLabel = 'Search official source';
+      linkNote = 'A verified permit-specific link is not published. Search the source for permit ' + permit.permit_number + '.';
+    } else if (!evidence) {
+      // An unrecognized record URL may identify a different permit. Only use the
+      // issuer's source page as navigation; retain the original URL as collected text.
+      linkNote = 'A verified official record link is not published. The original source URL is included in the collected fields.';
     }
+    return {
+      evidenceUrl: evidence?.href || '', evidenceLabel,
+      sourceUrl: source?.href || '', sourceLabel, linkNote
+    };
   }
 
   function permitKey(permit) {
@@ -83,11 +139,11 @@
     const sourceUrl = safeUrl(permit.source_url);
     const searchText = [
       permit.address, permit.contractor, permit.owner, permit.project_name, permit.permit_number,
-      permit.permit_type, permit.classification, classLabels[permit.classification],
+      permit.permit_type, permit.classification, classificationLabel(permit.classification),
       permit.jurisdiction, permit.building_use, config.identity?.(permit)
     ].join(' ').toLowerCase();
     return {
-      ...permit, key: permitKey(permit), dateBasis, searchText,
+      ...permit, collectedRecord: permit, key: permitKey(permit), dateBasis, searchText,
       sourceLink: sourceUrl?.href || '', evidence: sourceUrl ? config.evidence(sourceUrl, permit) : ''
     };
   }
@@ -103,6 +159,10 @@
   }
 
   function dateWindow() {
+    // Either explicit endpoint defines a custom range and replaces the rolling preset.
+    if (controls.issuedFrom.value || controls.issuedTo.value) {
+      return {from: controls.issuedFrom.value, through: controls.issuedTo.value, custom: true};
+    }
     const rollingDays = Number(controls.days.value);
     let cutoff = '';
     if (rollingDays) {
@@ -111,17 +171,16 @@
       cutoff = date.toISOString().slice(0, 10);
     }
     return {
-      from: cutoff > controls.issuedFrom.value ? cutoff : controls.issuedFrom.value,
-      through: controls.issuedTo.value
+      from: cutoff, through: '', custom: false
     };
   }
 
-  function dateWindowLabel(from, through, basis) {
+  function dateWindowLabel(from, through, basis, custom) {
     const period = from && through ? from + ' through ' + through : from ? 'Since ' + from
       : through ? 'Through ' + through : 'All dates';
     const evidence = basis === 'official' ? 'official issue dates'
       : basis === 'observed' ? 'first observed issued dates' : 'all date evidence';
-    return period + ' · ' + evidence + ' · score ' + controls.minScore.value + '+';
+    return (custom ? 'Custom dates: ' : '') + period + ' · ' + evidence + ' · score ' + controls.minScore.value + '+';
   }
 
   function sortValue(permit, key) {
@@ -203,8 +262,15 @@
     const dateType = permit.dateBasis === 'observed' ? 'First observed issued'
       : permit.dateBasis === 'official' ? 'Issued' : 'Date unavailable';
     const date = permit.issued_date ? '<br><span>' + esc(permit.issued_date) + '</span>' : '';
-    const evidence = permit.evidence ? '<br><a href="' + esc(permit.evidence) +
-      '" target="_blank" rel="noopener noreferrer">Official evidence</a>' : '';
+    const links = recordLinks(permit);
+    const number = links.evidenceUrl ? '<a data-action="official-record" href="' + esc(links.evidenceUrl) +
+      '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(permit.permit_number + ' — ' + links.evidenceLabel) +
+      '">' + esc(permit.permit_number) + '</a>' : '<span>' + esc(permit.permit_number) + '</span>';
+    const officialUrl = links.evidenceUrl || links.sourceUrl;
+    const official = officialUrl ? '<br><a data-action="official-source" href="' + esc(officialUrl) +
+      '" target="_blank" rel="noopener noreferrer">' + esc(links.evidenceUrl ? links.evidenceLabel : links.sourceLabel) + '</a>'
+      : '<br><span class="muted">Official link unavailable</span>';
+    const details = '<br><a data-action="view-details" href="' + href + '">View details</a>';
     const owner = config.showOwner ? '<td data-label="Owner"><span>' + esc(permit.owner || '—') + '</span></td>' : '';
     const confidence = config.showConfidence && permit.new_construction_confidence
       ? '<br><span class="muted">' + esc(permit.new_construction_confidence) + '</span>' : '';
@@ -212,11 +278,11 @@
       <td data-label="Project"><span><a href="${href}"><strong>${esc(project)}</strong></a>${otherAddress
         ? '<br><span class="muted">' + esc(otherAddress) + '</span>' : ''}</span></td>
       <td data-label="Jurisdiction"><span>${esc(permit.jurisdiction)}</span></td>
-      <td data-label="Permit"><span><a href="${href}">${esc(permit.permit_number)}</a>${evidence}${confidence}</span></td>
+      <td data-label="Permit"><span>${number}${details}${official}${confidence}</span></td>
       <td data-label="Milestone"><span>${dateType}${date}</span></td>
       ${owner}
       <td data-label="Contractor"><span>${esc(permit.contractor || '—')}</span></td>
-      <td data-label="Type"><span><span class="badge">${esc(classLabels[permit.classification] || permit.classification)}</span>
+      <td data-label="Type"><span><span class="badge">${esc(classificationLabel(permit.classification))}</span>
         <br><span class="muted">${esc(permit.permit_type)}</span></span></td>
       <td data-label="Units"><span>${esc(permit.units ?? '—')}</span></td>
       <td data-label="Valuation"><span>${permit.valuation == null ? '—' : currency.format(permit.valuation)}</span></td>
@@ -229,6 +295,9 @@
     const start = state.page * pageSize;
     const end = Math.min(start + pageSize, total);
     element('rows').innerHTML = state.matches.slice(start, end).map(permitRow).join('');
+    element('shownStatus').textContent = total ? 'Showing ' + (start + 1).toLocaleString() + '–' +
+      end.toLocaleString() + ' of ' + total.toLocaleString() + ' matching permits · ' + pageSize + ' per page'
+      : 'Showing 0 permits';
     resultTable.hidden = !total;
     pager.hidden = total <= pageSize;
     element('previousPage').disabled = state.page === 0;
@@ -239,12 +308,14 @@
 
   function render() {
     if (!state.ready) return;
-    const {from, through} = dateWindow();
+    const {from, through, custom} = dateWindow();
     const basis = controls.dateBasis.value;
     state.matches = selectedPermits(from, through, basis);
     state.page = 0;
-    element('count').textContent = state.matches.length.toLocaleString() + ' matching permits';
-    element('windowStatus').textContent = dateWindowLabel(from, through, basis);
+    element('count').textContent = state.matches.length.toLocaleString() + ' matching permits of ' +
+      state.records.length.toLocaleString() + ' published';
+    element('matchingTypes').textContent = categoryTotals(state.matches);
+    element('windowStatus').textContent = dateWindowLabel(from, through, basis, custom);
     const empty = element('emptyState');
     empty.hidden = state.matches.length !== 0;
     empty.textContent = empty.hidden ? '' : emptyMessage(from, through);
@@ -275,19 +346,20 @@
     const raw = permit.raw || {};
     const contractorRole = config.contractorRole?.(permit) || 'Contractor reported by source';
     const sourceInfo = state.health.get(permit.jurisdiction);
+    const links = recordLinks(permit);
     return {
       title: permit.project_name || permit.address || 'Permit ' + permit.permit_number,
       issuer: permit.jurisdiction,
       id: permit.permit_number,
-      classification: [classLabels[permit.classification], permit.permit_type].filter(Boolean).join(' · '),
+      classification: [classificationLabel(permit.classification), permit.permit_type].filter(Boolean).join(' · '),
       milestone: permit.dateBasis === 'observed' ? 'Issuance observed' : 'Issued',
       officialDate: permit.dateBasis === 'official' ? permit.issued_date : null,
       address: permit.address,
       parties: [{name: permit.contractor, role: contractorRole}, {name: permit.owner, role: 'Owner reported by source'}],
       units: permit.units, valuation: permit.valuation, score: permit.score,
       description: config.description?.(permit) ?? (raw.description && raw.description !== permit.project_name ? raw.description : ''),
-      evidenceUrl: permit.evidence,
-      sourceUrl: permit.evidence ? sourceInfo?.source_url : permit.sourceLink || sourceInfo?.source_url,
+      ...links,
+      collectedRecord: permit.collectedRecord,
       facts: [
         ['First observed issued', permit.dateBasis === 'observed' ? permit.issued_date : null],
         ['Application date', raw.application_date || raw.official_application_date || raw.official_application_timestamp],
@@ -295,6 +367,7 @@
         ['Official permit ID', config.identity?.(permit)],
         ['Source status', permit.status],
         ['Source', permit.source_name],
+        ['Coverage note', sourceInfo?.note],
         ['Source terms', raw.source_notice],
         ['Coverage status', sourceInfo ? healthLabels[sourceInfo.status] || sourceInfo.status : null]
       ]
@@ -318,7 +391,7 @@
     const available = new Map();
     for (const permit of state.records) {
       if (!available.has(permit.jurisdiction)) available.set(permit.jurisdiction, new Set());
-      const label = classLabels[permit.classification];
+      const label = classificationLabel(permit.classification);
       if (label) available.get(permit.jurisdiction).add(label);
     }
     const healthy = sources.filter(source => source.status === 'healthy').length;
@@ -339,7 +412,9 @@
         <h3>${name} <span class="source-${status}">${esc(healthLabels[source.status] || 'Status unavailable')}</span></h3>
         <p class="muted">Published types: ${esc(types)}</p>
         ${scope ? '<p>' + esc(scope) + '</p>' : ''}
-        <p>${(source.records_seen ?? 0).toLocaleString()} source records · ${(source.qualifying_records ?? 0).toLocaleString()} qualifying</p>
+        <p>${source.technical_status === 'error' ? 'Latest collection unavailable' :
+          'Latest collection: ' + (source.records_seen ?? 0).toLocaleString() + ' source records · ' +
+          (source.qualifying_records ?? 0).toLocaleString() + ' qualifying'}</p>
         <dl class="health-dates">
           <dt>Latest source date</dt><dd>${esc(source.newest_permit_date || 'Unavailable')}</dd>
           <dt>Last attempt</dt><dd>${esc(dateForDisplay(source.last_attempt_at))}</dd>
@@ -353,6 +428,14 @@
         ${officialSource ? '<a href="' + esc(officialSource.href) + '" target="_blank" rel="noopener noreferrer">Source information</a>' : ''}
       </article>`;
     }).join('');
+  }
+
+  function showAllPublished() {
+    geography.clear();
+    for (const control of Object.values(controls)) control.value = '';
+    controls.days.value = '0';
+    controls.minScore.value = '0';
+    render();
   }
 
   function resetFilters() {
@@ -381,6 +464,7 @@
     element('previousPage').addEventListener('click', () => { state.page -= 1; renderPage(); });
     element('nextPage').addEventListener('click', () => { state.page += 1; renderPage(); });
     element('reset').addEventListener('click', resetFilters);
+    element('showAll').addEventListener('click', showAllPublished);
     element('exportCsv').addEventListener('click', exportCsv);
   }
 
@@ -395,6 +479,11 @@
       for (const [id, type] of [['single', 'SINGLE_FAMILY'], ['multi', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']]) {
         element(id).textContent = state.records.filter(permit => permit.classification === type).length.toLocaleString();
       }
+      const extraTypes = [...new Set(state.records.map(permit => permit.classification))]
+        .filter(type => !['SINGLE_FAMILY', 'MULTIFAMILY', 'COMMERCIAL'].includes(type));
+      for (const type of extraTypes) controls.classification.add(new Option(classificationLabel(type), type));
+      element('additionalTypesCard').hidden = extraTypes.length === 0;
+      element('additionalTypes').textContent = categoryTotals(state.records.filter(permit => extraTypes.includes(permit.classification)));
       element('valuation').textContent = currency.format(state.records.reduce((sum, permit) => sum + (permit.valuation || 0), 0));
       element('updated').textContent = 'Snapshot ' + (permits.value.generated_at || 'date unavailable');
       state.ready = true;
