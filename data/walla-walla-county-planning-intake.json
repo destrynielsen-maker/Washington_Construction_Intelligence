@@ -1,0 +1,73 @@
+{
+  "issuer": "Walla Walla County",
+  "reviewed_at": "2026-12-12T06:02:00+00:00",
+  "period_start": "2026-07-07",
+  "period_end": "2026-12-08",
+  "scope": "Selected county subdivision and construction-related land use notices. These observations show official notice or scheduled hearing dates and conditional plat decisions. Issued building permits are tracked separately.",
+  "next_edition": "Check the county notice index for the Knowles decision after the December 29 comment deadline and for the Soaring Hawk hearing and decision when posted.",
+  "events": [
+    {
+      "case_reference": "SUB26-06",
+      "event_kind": "application_notice",
+      "event_date": "2026-12-08",
+      "project_name": "Knowles Farm Center Cluster Short Plat",
+      "description": "Application to separate an approximately 10-acre farm center lot from a resource parcel along Valley Chapel Road. The county set a December 29 comment deadline.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/planning/Public%20Notices/2026/SUB26-06%20CAP26-18%20SEPA26-15%20NOA%20ODNS%202026.12.08.pdf?t=202612081353270#page=2",
+      "document_sha256": "bee1979e5cef448dffff5394740310a3126d3b576ca723908e14a374bea9ff8f"
+    },
+    {
+      "case_reference": "SUB26-07",
+      "event_kind": "application_notice",
+      "event_date": "2026-11-19",
+      "project_name": "Soaring Hawk PUD and plat amendment",
+      "description": "The joint notice for SUB26-07 and SUB26-08 describes seven proposed additional lots east of Peppers Bridge Road. The notice lists a hearing to be scheduled.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/planning/Public%20Notices/2026/NOAODNS%20for%20website%20post.pdf?t=202611171051510#page=2",
+      "document_sha256": "72e1fbccb1f3b90471ad40da32b611444b82da6c1b54bbf53fa24ad4517e7175"
+    },
+    {
+      "case_reference": "SDP26-01",
+      "event_kind": "application_notice",
+      "event_date": "2026-09-12",
+      "project_name": "Amazon Attalia Data Center Campus",
+      "description": "The site development application describes three data center buildings of approximately 220,000 square feet each, plus accessory facilities, near Sundance Road between Dodd and Worden roads.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/Projects/Amazon/SDP26-01%20SEPA26-05%20Notice%20of%20Application%202026.09.12.pdf?t=202609161452470#page=1",
+      "document_sha256": "cd8f5389868a72059786548f800c2acbbea36ca631233561a9c1090729185236"
+    },
+    {
+      "case_reference": "SUB26-05",
+      "event_kind": "conditional_plat_approval",
+      "event_date": "2026-08-18",
+      "project_name": "Bennington Farm Center Short Plat",
+      "description": "County planning approved the short plat with conditions. The land division creates a farm center lot and a resource parcel off Frog Hollow Road.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/planning/Public%20Notices/2026/SUB26-05%2C%20CAP26-06%2C%20SEPA26-03%20NOD.pdf?t=202608181139260#page=2",
+      "document_sha256": "a686dcedac0ecf21d0e2551937adede0722971936a7c53f070015beaba140c1f"
+    },
+    {
+      "case_reference": "CUP26-02",
+      "event_kind": "hearing_listed",
+      "event_date": "2026-08-10",
+      "project_name": "Figgins Winery case storage",
+      "description": "The county notice scheduled an August 10 hearing for the proposed 6,000-square-foot storage building. The hearing result remains unverified in this edition.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/hearing%20examiner/2026/CUP26-02/CUP26-02%20WP26-02%20CAP26-09%20NOHP%202026.08.10.pdf?t=202607221232080#page=2",
+      "document_sha256": "9be9e8d882cb05d402b0693e0b85ac3129a65c86c0ae7b7c4ab72b355023a627"
+    },
+    {
+      "case_reference": "SUB26-04",
+      "event_kind": "application_notice",
+      "event_date": "2026-08-06",
+      "project_name": "Anderson Cluster Subdivision",
+      "description": "The application proposes three cluster lots of roughly two acres each and a residual parcel at 5681 North Highway 125.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/planning/Public%20Notices/2026/SUB26-04%20CAP25-35%20Notice%20of%20Application%202026.08.06.pdf?t=202608061616300#page=1",
+      "document_sha256": "1707d4e5ce32063e5cb1a97dc1d925dc257086859c5ccfc060479f51490ad1a2"
+    },
+    {
+      "case_reference": "CUP26-02",
+      "event_kind": "application_notice",
+      "event_date": "2026-07-07",
+      "project_name": "Figgins Winery case storage",
+      "description": "The conditional use application describes a new 6,000-square-foot case storage building at the existing winery off Mill Creek Road.",
+      "source_url": "https://www.wwcowa.gov/document_center/commdev/planning/Public%20Notices/2026/CUP26-02%20WP26-02%20CAP26-09%20SEPA%2026-06%20NOA.pdf?t=202607061651500#page=1",
+      "document_sha256": "dec4fc74b487c29fc80be0d5f4f0440ed71876f68be84a0c8c2e458fbcab2568"
+    }
+  ]
+}

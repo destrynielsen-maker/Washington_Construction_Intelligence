@@ -1,0 +1,31 @@
+name: Walla Walla County reviewed planning acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/washington_permits/walla_walla_planning.py'
+      - 'tests/test_walla_walla_planning.py'
+      - 'data/walla-walla-county-planning-intake.json'
+      - '.github/workflows/walla-walla-planning-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  reviewed-planning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+      VERIFY_WALLA_WALLA_OFFICIAL_PDFS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify official notices and separate publication formats
+        run: python -m unittest discover -s tests -p test_walla_walla_planning.py -v

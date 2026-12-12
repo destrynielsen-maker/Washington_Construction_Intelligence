@@ -60,6 +60,10 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m washington_permits.franklin_planning_publish
+      - name: Publish the reviewed Walla Walla County planning edition
+        env:
+          PYTHONPATH: src
+        run: python -m washington_permits.walla_walla_planning
       - name: Verify the issued ledger before writing history
         env:
           PYTHONPATH: src
