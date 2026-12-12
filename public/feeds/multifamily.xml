@@ -5,6 +5,76 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7156401-cn</guid>
+      <title>[Seattle] Establish use as housing for two attached dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7156401-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7156401-CN
+Issued: 2026-12-10
+Address: 2841 NW 74TH ST
+Contractor: 
+Valuation: 716752.0
+Units: 2</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7143190-cn</guid>
+      <title>[Seattle] Construct SW unit 4 SFR per plans (Establish use as housing for three detached and two stacked dwelling units  per land use code. Construct (1) two-family and (3) one-family dwellings  per plans. Reviews and processing for four records under 7130839-CN.)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143190-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7143190-CN
+Issued: 2026-12-10
+Address: 11513 PHINNEY AVE N
+Contractor: 
+Valuation: 424362.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7143188-cn</guid>
+      <title>[Seattle] Construct NW unit 3 SFR per plans (Establish use as housing for three detached and two stacked dwelling units  per land use code. Construct (1) two-family and (3) one-family dwellings  per plans. Reviews and processing for four records under 7130839-CN.)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143188-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7143188-CN
+Issued: 2026-12-10
+Address: 11515 PHINNEY AVE N
+Contractor: 
+Valuation: 424146.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7143187-cn</guid>
+      <title>[Seattle] Construct NE unit 1 SFR per plans (Establish use as housing for three detached and two stacked dwelling units  per land use code. Construct (1) two-family and (3) one-family dwellings  per plans. Reviews and processing for four records under 7130839-CN.)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7143187-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7143187-CN
+Issued: 2026-12-10
+Address: 11517 PHINNEY AVE N
+Contractor: 
+Valuation: 403058.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7130839-cn</guid>
+      <title>[Seattle] Construct SE duplex unit 2  per plans (Establish use as housing for three detached and two stacked dwelling units  per land use code. Construct (1) two-family and (3) one-family dwellings  per plans. Reviews and processing for four records under 7130839-CN.)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7130839-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 7130839-CN
+Issued: 2026-12-10
+Address: 11511 PHINNEY AVE N
+Contractor: 
+Valuation: 482797.0
+Units: 2</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7138836-cn</guid>
       <title>[Seattle] Establish use as housing for two attached units per the land use code. Construct a two-family dwelling and associated shoring  per plans</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138836-CN</link>
@@ -3432,76 +3502,6 @@ Address: 5053 25TH AVE SW
 Contractor: 
 Valuation: 358422.0
 Units: </description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121104-cn</guid>
-      <title>[Seattle] Construct middle one-family dwelling (SFR2)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7101525-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121104-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7121104-CN
-Issued: 2026-07-07
-Address: 5053 B 25TH AVE SW
-Contractor: 
-Valuation: 355814.0
-Units: </description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121088-cn</guid>
-      <title>[Seattle] Construct west one-family dwelling (SFR3)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7102488-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121088-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7121088-CN
-Issued: 2026-07-07
-Address: 5057 C 25TH AVE SW
-Contractor: 
-Valuation: 380500.0
-Units: 1</description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7121087-cn</guid>
-      <title>[Seattle] Construct middle one-family dwelling (SFR2)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7102488-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7121087-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7121087-CN
-Issued: 2026-07-07
-Address: 5057 B 25TH AVE SW
-Contractor: 
-Valuation: 355814.0
-Units: 1</description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7102488-cn</guid>
-      <title>[Seattle] Construct east one-family dwelling (SFR1)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7102488-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7102488-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7102488-CN
-Issued: 2026-07-07
-Address: 5057 A 25TH AVE SW
-Contractor: 
-Valuation: 358422.0
-Units: 1</description>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7101525-cn</guid>
-      <title>[Seattle] Construct east one-family dwelling (SFR1)  per plan. (Establish use as single-family residence per land use code. Construct (2) one-family dwellings and one duplex  per plan. Review and processing for three records under 7101525-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7101525-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7101525-CN
-Issued: 2026-07-07
-Address: 5053 A 25TH AVE SW
-Contractor: 
-Valuation: 358422.0
-Units: 3</description>
       <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
