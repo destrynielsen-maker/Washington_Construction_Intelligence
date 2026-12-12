@@ -8,13 +8,14 @@
   <link rel="stylesheet" href="assets/issued-dashboard-v1.css">
   <link rel="stylesheet" href="assets/permit-ui-v1.css">
   <link rel="stylesheet" href="assets/permit-geography-v1.css">
+  <link rel="stylesheet" href="assets/dashboard-layout-v1.css">
 </head>
-<body>
+<body class="permit-dashboard">
 <header class="site-header">
   <div class="header-inner">
     <div>
       <h1>Washington Construction Intelligence</h1>
-      <p>Issued building permits for covered Washington jurisdictions and construction types</p>
+      <p>Published snapshot · <time id="updated">Loading…</time></p>
     </div>
     <div class="appearance-control">
       <label for="appearance">Appearance</label>
@@ -27,30 +28,26 @@
   </div>
 </header>
 <main>
-  <nav class="site-nav" aria-label="Dashboard sections">
-    <a href="#permits">Permits</a>
-    <a href="#coverage-panel">Source health</a>
-    <a href="#downloads">Downloads</a>
-    <a href="#rss">RSS feeds</a>
-    <a href="planning.html">Planning and SEPA</a>
-  </nav>
-  <h2 id="published-heading">Published permit totals</h2>
-  <p class="muted">All retained qualifying issued permits from the covered sources. Planning records are separate. Filters apply to the matching results below.</p>
-  <section class="cards" aria-labelledby="published-heading">
-    <div class="card"><div class="label">Published permits</div><div class="value" id="total">—</div></div>
-    <div class="card"><div class="label">Single family</div><div class="value" id="single">—</div></div>
-    <div class="card"><div class="label">Multifamily</div><div class="value" id="multi">—</div></div>
-    <div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div>
-    <div class="card" id="additionalTypesCard" hidden><div class="label">Additional published types</div><div class="value" id="additionalTypes"></div></div>
-    <div class="card"><div class="label">Published known valuation</div><div class="value" id="valuation">—</div></div>
-  </section>
-  <section class="panel" id="permits" aria-labelledby="permits-heading">
-    <h2 id="permits-heading">Construction opportunities</h2>
-    <div class="filters">
+  <section class="panel record-workspace" id="permits" aria-label="Browse Washington permits">
+    <div class="permit-toolbar record-toolbar">
+      <label for="record-view">View
+        <select id="record-view">
+          <option value="building" selected>Building permits</option>
+          <option value="opportunities">Sales opportunities</option>
+        </select>
+      </label>
+      <button id="exportCsv" type="button" aria-label="Export filtered CSV" disabled>Export CSV</button>
+      <button id="reset" type="button" aria-label="Reset filters">Reset</button>
+      <a class="planning-link" href="planning.html">Planning and SEPA</a>
+    </div>
+    <div class="filters record-filters">
+      <label for="search">Search
+        <input id="search" type="search" autocomplete="off" placeholder="Permit, address, builder or project">
+      </label>
       <div id="countyGeography"></div>
       <div id="cityGeography"></div>
-      <label for="search">Search
-        <input id="search" type="search" placeholder="Permit number, project, address, firm…">
+      <label for="jurisdiction">Issuing authority
+        <select id="jurisdiction"><option value="">All issuers</option></select>
       </label>
       <label for="classification">Type
         <select id="classification">
@@ -60,14 +57,11 @@
           <option value="COMMERCIAL">Commercial</option>
         </select>
       </label>
-      <label for="jurisdiction">Jurisdiction
-        <select id="jurisdiction"><option value="">All jurisdictions</option></select>
-      </label>
-      <label for="days">Date window
+      <label for="days">Date range
         <select id="days">
-          <option value="0">All dates</option>
+          <option value="0" selected>All dates</option>
           <option value="7">Last 7 days</option>
-          <option value="30" selected>Last 30 days</option>
+          <option value="30">Last 30 days</option>
           <option value="90">Last 90 days</option>
           <option value="365">Last year</option>
         </select>
@@ -86,35 +80,50 @@
       <div class="advanced-grid">
         <label for="issuedFrom">From date<input id="issuedFrom" type="date"></label>
         <label for="issuedTo">Through date<input id="issuedTo" type="date"></label>
-        <label for="minScore">Minimum score
+        <label for="minScore" id="score-min" hidden>Minimum score
           <select id="minScore">
-            <option value="0">Any score</option>
+            <option value="0" selected>Any score</option>
             <option value="20">Score 20+</option>
-            <option value="30" selected>Score 30+</option>
+            <option value="30">Score 30+</option>
             <option value="40">Score 40+</option>
             <option value="50">Score 50+</option>
           </select>
         </label>
-        <label for="maxScore">Maximum score<input id="maxScore" type="number"></label>
+        <label for="maxScore" id="score-max" hidden>Maximum score<input id="maxScore" type="number"></label>
         <label for="minUnits">Minimum units<input id="minUnits" type="number"></label>
         <label for="minValuation">Minimum valuation ($)<input id="minValuation" type="number"></label>
         <label for="maxValuation">Maximum valuation ($)<input id="maxValuation" type="number"></label>
       </div>
     </details>
-    <div class="permit-toolbar">
-      <button id="showAll" type="button">Show all published permits</button>
-      <button id="reset" type="button">Reset to last 30 days, score 30+</button>
-      <button id="exportCsv" type="button" disabled>Export filtered CSV</button>
+    <p class="muted inventory-line">Published issued permits in covered markets <strong id="total">—</strong></p>
+    <div class="cards record-metrics" aria-label="Matching records summary">
+      <div class="card"><div class="label">Matching records</div><div class="value" id="matchingTotal">—</div></div>
+      <div class="card"><div class="label">Single-family</div><div class="value" id="single">—</div></div>
+      <div class="card"><div class="label">Multifamily</div><div class="value" id="multi">—</div></div>
+      <div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div>
+      <div class="card" id="additionalTypesCard" hidden>
+        <div class="label">Other or unknown</div>
+        <div class="value" id="additionalTypes"></div>
+        <div class="label" id="additionalTypesBreakdown"></div>
+      </div>
+      <div class="card valuation-card">
+        <div class="label">Reported permit valuation</div>
+        <div class="value" id="valuation">—</div>
+        <div class="label" id="valuationCoverage"></div>
+      </div>
     </div>
-    <p class="muted" id="updated"></p>
-    <div id="count" role="status" aria-live="polite">Loading permit records…</div>
-    <div id="windowStatus" class="muted"></div>
-    <div id="matchingTypes" class="muted"></div>
-    <div id="shownStatus" role="status" aria-live="polite"></div>
+    <p id="windowStatus" class="muted"></p>
+  </section>
+  <section class="panel results-panel" aria-labelledby="permits-heading">
+    <div class="result-heading">
+      <h2 id="permits-heading">Building permits</h2>
+      <p id="count" class="muted" role="status" aria-live="polite">Loading permit records…</p>
+    </div>
+    <p id="shownStatus" class="muted" role="status" aria-live="polite"></p>
     <div class="permit-mobile-sort">
       <label for="mobileSort">Sort by</label>
       <select id="mobileSort">
-        <option value="score">Score</option>
+        <option value="score" id="score-sort-option" hidden disabled>Score</option>
         <option value="issued">Issue or observation date</option>
         <option value="type">Type</option>
         <option value="jurisdiction">Jurisdiction</option>
@@ -133,13 +142,13 @@
           <tr>
             <th scope="col"><button type="button" data-sort="project">Project / Address <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="jurisdiction">Jurisdiction <span aria-hidden="true"></span></button></th>
-            <th scope="col"><button type="button" data-sort="permit">Permit <span aria-hidden="true"></span></button></th>
+            <th scope="col"><button type="button" data-sort="permit">Record <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="issued">Milestone date <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="contractor">Reported contractor <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="type">Type <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="units">Units <span aria-hidden="true"></span></button></th>
             <th scope="col"><button type="button" data-sort="valuation">Valuation <span aria-hidden="true"></span></button></th>
-            <th scope="col"><button type="button" data-sort="score">Score <span aria-hidden="true"></span></button></th>
+            <th scope="col" hidden><button type="button" data-sort="score">Score <span aria-hidden="true"></span></button></th>
           </tr>
         </thead>
         <tbody id="rows"></tbody>
@@ -151,32 +160,35 @@
       <button id="nextPage" type="button">Next</button>
     </nav>
   </section>
-  <section class="panel permit-health" id="coverage-panel" aria-labelledby="coverage-heading">
-    <h2 id="coverage-heading">Source health</h2>
-    <p id="coverage" role="status">Loading source health…</p>
-    <p id="coverageFreshness" class="muted"></p>
-    <div class="health-grid" id="sourceCards"></div>
-  </section>
-  <section class="panel" id="downloads">
-    <h2>Downloads</h2>
-    <div class="links">
-      <a href="data/permits.json">Permit JSON</a>
-      <a href="data/permits.csv">All permits CSV</a>
-      <a href="data/sources.json">Source health JSON</a>
-      <a href="data/scout-index.html">Scout city and county exports</a>
-      <a href="data/pasco-development.csv.html">Pasco development status</a>
-      <a href="data/franklin-county-planning.csv.html">Franklin County planning</a>
-    </div>
-  </section>
-  <section class="panel" id="rss">
-    <h2>RSS feeds</h2>
-    <div class="links">
-      <a href="feeds/new-construction.xml">All new construction</a>
-      <a href="feeds/multifamily.xml">Multifamily</a>
-      <a href="feeds/single-family.xml">Single family</a>
-      <a href="feeds/commercial.xml">Commercial</a>
-      <a href="feeds/top-opportunities.xml">Top opportunities</a>
-    </div>
+  <section class="dashboard-secondary" aria-label="Source information and subscriptions">
+    <details class="permit-health" id="coverage-panel" data-secondary>
+      <summary id="coverage-heading">Source coverage and collector health</summary>
+      <p id="coverage" role="status">Loading source health…</p>
+      <p id="coverageFreshness" class="muted"></p>
+      <div class="health-grid" id="sourceCards"></div>
+    </details>
+    <details id="downloads" data-secondary>
+      <summary>Downloads and data notes</summary>
+      <p class="muted">The permit inventory covers retained qualifying issues from participating sources. An observation date records when issued status was first seen. Reported valuations are summed for matching records with a supplied value.</p>
+      <div class="links">
+        <a href="data/permits.json">Permit JSON</a>
+        <a href="data/permits.csv">All permits CSV</a>
+        <a href="data/sources.json">Source health JSON</a>
+        <a href="data/scout-index.html">Scout city and county exports</a>
+        <a href="data/pasco-development.csv.html">Pasco development status</a>
+        <a href="data/franklin-county-planning.csv.html">Franklin County planning</a>
+      </div>
+    </details>
+    <details id="rss" data-secondary>
+      <summary>RSS feeds</summary>
+      <div class="links">
+        <a href="feeds/new-construction.xml">All new construction</a>
+        <a href="feeds/multifamily.xml">Multifamily</a>
+        <a href="feeds/single-family.xml">Single family</a>
+        <a href="feeds/commercial.xml">Commercial</a>
+        <a href="feeds/top-opportunities.xml">Top opportunities</a>
+      </div>
+    </details>
   </section>
 </main>
 <script src="assets/permit-ui-v1.js"></script>
