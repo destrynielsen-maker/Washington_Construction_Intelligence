@@ -27,6 +27,7 @@
     'minScore', 'maxScore', 'minUnits', 'minValuation', 'maxValuation'
   ];
   const controls = Object.fromEntries(filterIds.map(id => [id, element(id)]));
+  const view = element('record-view');
   const sortButtons = [...document.querySelectorAll('th button[data-sort]')];
   const resultTable = document.querySelector('.permit-results');
   const pager = document.querySelector('.permit-pager');
@@ -37,13 +38,22 @@
   const currency = new Intl.NumberFormat('en-US', {
     style: 'currency', currency: 'USD', maximumFractionDigits: 0
   });
+  const summaryCurrency = new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'});
+  const snapshotTime = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Denver', year: 'numeric', month: 'short', day: 'numeric',
+    hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
+  });
   const state = {
-    records: [], byKey: new Map(), health: new Map(), matches: [], page: 0, sort: 'score',
+    records: [], byKey: new Map(), health: new Map(), matches: [], page: 0, sort: 'issued',
     direction: 'desc', ready: false
   };
+  const typeCards = [
+    ['single', 'SINGLE_FAMILY'], ['multi', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']
+  ];
+  const mainTypes = new Set(typeCards.map(([, type]) => type));
   const classLabels = {
     SINGLE_FAMILY: 'Single family', MULTIFAMILY: 'Multifamily', COMMERCIAL: 'Commercial',
-    RESIDENTIAL: 'Residential (type unspecified)'
+    RESIDENTIAL: 'Residential (type unspecified)', UNKNOWN: 'Type not reported'
   };
   const healthLabels = {
     healthy: 'Healthy', stale: 'Stale', warning: 'Warning', degraded: 'Degraded',
@@ -73,9 +83,16 @@
 
   function categoryTotals(records) {
     const totals = new Map();
-    for (const permit of records) totals.set(permit.classification, (totals.get(permit.classification) || 0) + 1);
+    for (const permit of records) {
+      const type = permit.classification || 'UNKNOWN';
+      totals.set(type, (totals.get(type) || 0) + 1);
+    }
     return [...totals].sort(([a], [b]) => collator.compare(classificationLabel(a), classificationLabel(b)))
       .map(([type, count]) => classificationLabel(type) + ': ' + count.toLocaleString()).join(' · ');
+  }
+
+  function isOpportunityView() {
+    return view.value === 'opportunities';
   }
 
   function recordLinks(permit) {
@@ -149,7 +166,9 @@
   }
 
   function numberOrNull(value) {
-    return value == null || value === '' ? null : Number(value);
+    if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
+    const number = Number(value);
+    return Number.isFinite(number) ? number : null;
   }
 
   function dateForDisplay(value) {
@@ -176,11 +195,17 @@
   }
 
   function dateWindowLabel(from, through, basis, custom) {
+    const minScore = isOpportunityView() ? Number(controls.minScore.value) : 0;
+    const maxScore = isOpportunityView() ? numberOrNull(controls.maxScore.value) : null;
+    if (!from && !through && !basis && !minScore && maxScore == null) return '';
     const period = from && through ? from + ' through ' + through : from ? 'Since ' + from
       : through ? 'Through ' + through : 'All dates';
     const evidence = basis === 'official' ? 'official issue dates'
       : basis === 'observed' ? 'first observed issued dates' : 'all date evidence';
-    return (custom ? 'Custom dates: ' : '') + period + ' · ' + evidence + ' · score ' + controls.minScore.value + '+';
+    const parts = [custom ? 'Custom dates · ' + period : period, evidence];
+    if (minScore) parts.push('Score ' + minScore + '+');
+    if (maxScore != null) parts.push('Maximum score ' + maxScore);
+    return parts.join(' · ');
   }
 
   function sortValue(permit, key) {
@@ -211,8 +236,8 @@
     const search = controls.search.value.trim().toLowerCase();
     const classification = controls.classification.value;
     const jurisdiction = controls.jurisdiction.value;
-    const minScore = Number(controls.minScore.value);
-    const maxScore = numberOrNull(controls.maxScore.value);
+    const minScore = isOpportunityView() ? Number(controls.minScore.value) : 0;
+    const maxScore = isOpportunityView() ? numberOrNull(controls.maxScore.value) : null;
     const minUnits = numberOrNull(controls.minUnits.value);
     const minValuation = numberOrNull(controls.minValuation.value);
     const maxValuation = numberOrNull(controls.maxValuation.value);
@@ -223,7 +248,7 @@
       const units = numberOrNull(permit.units);
       const valuation = numberOrNull(permit.valuation);
       return (!search || permit.searchText.includes(search)) &&
-        (!classification || permit.classification === classification) &&
+        (!classification || (permit.classification || 'UNKNOWN') === classification) &&
         (!jurisdiction || permit.jurisdiction === jurisdiction) &&
         (!basis || permit.dateBasis === basis) &&
         (!from || date >= from) && (!through || Boolean(date) && date <= through) &&
@@ -274,19 +299,22 @@
     const owner = config.showOwner ? '<td data-label="Owner"><span>' + esc(permit.owner || '—') + '</span></td>' : '';
     const confidence = config.showConfidence && permit.new_construction_confidence
       ? '<br><span class="muted">' + esc(permit.new_construction_confidence) + '</span>' : '';
+    const valuation = numberOrNull(permit.valuation);
+    const score = isOpportunityView() ? '<td data-label="Score"><strong>' + esc(permit.score ?? '—') +
+      '</strong></td>' : '';
     return `<tr data-permit-key="${esc(permit.key)}">
       <td data-label="Project"><span><a href="${href}"><strong>${esc(project)}</strong></a>${otherAddress
         ? '<br><span class="muted">' + esc(otherAddress) + '</span>' : ''}</span></td>
       <td data-label="Jurisdiction"><span>${esc(permit.jurisdiction)}</span></td>
-      <td data-label="Permit"><span>${number}${details}${official}${confidence}</span></td>
+      <td data-label="Record" class="record-actions"><div>${number}${details}${official}${confidence}</div></td>
       <td data-label="Milestone"><span>${dateType}${date}</span></td>
       ${owner}
       <td data-label="Contractor"><span>${esc(permit.contractor || '—')}</span></td>
       <td data-label="Type"><span><span class="badge">${esc(classificationLabel(permit.classification))}</span>
         <br><span class="muted">${esc(permit.permit_type)}</span></span></td>
       <td data-label="Units"><span>${esc(permit.units ?? '—')}</span></td>
-      <td data-label="Valuation"><span>${permit.valuation == null ? '—' : currency.format(permit.valuation)}</span></td>
-      <td data-label="Score"><strong>${esc(permit.score ?? '—')}</strong></td>
+      <td data-label="Valuation"><span>${valuation == null ? '—' : currency.format(valuation)}</span></td>
+      ${score}
     </tr>`;
   }
 
@@ -306,6 +334,31 @@
       ? (start + 1).toLocaleString() + '–' + end.toLocaleString() + ' of ' + total.toLocaleString() : '';
   }
 
+  function renderMatchingSummary(records) {
+    const totals = new Map();
+    let valuation = 0;
+    let reported = 0;
+    for (const permit of records) {
+      totals.set(permit.classification, (totals.get(permit.classification) || 0) + 1);
+      const amount = numberOrNull(permit.valuation);
+      if (amount != null) {
+        valuation += amount;
+        reported += 1;
+      }
+    }
+    const other = records.filter(permit => !mainTypes.has(permit.classification));
+    element('matchingTotal').textContent = records.length.toLocaleString();
+    for (const [id, type] of typeCards) {
+      element(id).textContent = (totals.get(type) || 0).toLocaleString();
+    }
+    element('additionalTypesCard').hidden = !other.length;
+    element('additionalTypes').textContent = other.length.toLocaleString();
+    element('additionalTypesBreakdown').textContent = categoryTotals(other);
+    element('valuation').textContent = reported ? summaryCurrency.format(valuation) : '—';
+    element('valuationCoverage').textContent = 'Value reported for ' + reported.toLocaleString() +
+      ' of ' + records.length.toLocaleString() + ' records';
+  }
+
   function render() {
     if (!state.ready) return;
     const {from, through, custom} = dateWindow();
@@ -314,13 +367,20 @@
     state.page = 0;
     element('count').textContent = state.matches.length.toLocaleString() + ' matching permits of ' +
       state.records.length.toLocaleString() + ' published';
-    element('matchingTypes').textContent = categoryTotals(state.matches);
+    renderMatchingSummary(state.matches);
+    const opportunities = isOpportunityView();
+    element('permits-heading').textContent = opportunities ? 'Sales opportunities' : 'Building permits';
+    element('score-min').hidden = !opportunities;
+    element('score-max').hidden = !opportunities;
+    element('score-sort-option').hidden = !opportunities;
+    element('score-sort-option').disabled = !opportunities;
     element('windowStatus').textContent = dateWindowLabel(from, through, basis, custom);
     const empty = element('emptyState');
     empty.hidden = state.matches.length !== 0;
     empty.textContent = empty.hidden ? '' : emptyMessage(from, through);
     element('exportCsv').disabled = !state.matches.length;
     for (const button of sortButtons) {
+      if (button.dataset.sort === 'score') button.parentElement.hidden = !opportunities;
       const active = button.dataset.sort === state.sort;
       button.querySelector('span').textContent = active ? state.direction === 'asc' ? '▲' : '▼' : '';
       if (active) button.parentElement.setAttribute('aria-sort', state.direction === 'asc' ? 'ascending' : 'descending');
@@ -430,22 +490,20 @@
     }).join('');
   }
 
-  function showAllPublished() {
+  function applyViewDefaults() {
     geography.clear();
     for (const control of Object.values(controls)) control.value = '';
-    controls.days.value = '0';
-    controls.minScore.value = '0';
+    const opportunities = isOpportunityView();
+    controls.days.value = opportunities ? '30' : '0';
+    controls.minScore.value = opportunities ? '30' : '0';
+    state.sort = opportunities ? 'score' : 'issued';
+    state.direction = 'desc';
     render();
   }
 
   function resetFilters() {
-    geography.clear();
-    for (const control of Object.values(controls)) control.value = '';
-    controls.days.value = '30';
-    controls.minScore.value = '30';
-    state.sort = 'score';
-    state.direction = 'desc';
-    render();
+    view.value = 'building';
+    applyViewDefaults();
   }
 
   async function readJson(path) {
@@ -454,7 +512,13 @@
     return response.json();
   }
 
+  function revealLinkedDisclosure() {
+    const id = window.location.hash.slice(1);
+    if (['coverage-panel', 'downloads', 'rss'].includes(id)) element(id).open = true;
+  }
+
   function bindControls() {
+    view.addEventListener('change', applyViewDefaults);
     for (const [id, control] of Object.entries(controls)) {
       control.addEventListener(control.type === 'number' || id === 'search' ? 'input' : 'change', render);
     }
@@ -464,8 +528,9 @@
     element('previousPage').addEventListener('click', () => { state.page -= 1; renderPage(); });
     element('nextPage').addEventListener('click', () => { state.page += 1; renderPage(); });
     element('reset').addEventListener('click', resetFilters);
-    element('showAll').addEventListener('click', showAllPublished);
     element('exportCsv').addEventListener('click', exportCsv);
+    window.addEventListener('hashchange', revealLinkedDisclosure);
+    revealLinkedDisclosure();
   }
 
   async function boot() {
@@ -476,19 +541,21 @@
       geography.setRecords(state.records);
       state.byKey = new Map(state.records.map(permit => [permit.key, permit]));
       element('total').textContent = state.records.length.toLocaleString();
-      for (const [id, type] of [['single', 'SINGLE_FAMILY'], ['multi', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']]) {
-        element(id).textContent = state.records.filter(permit => permit.classification === type).length.toLocaleString();
-      }
-      const extraTypes = [...new Set(state.records.map(permit => permit.classification))]
-        .filter(type => !['SINGLE_FAMILY', 'MULTIFAMILY', 'COMMERCIAL'].includes(type));
+      const extraTypes = [...new Set(state.records.map(permit => permit.classification || 'UNKNOWN'))]
+        .filter(type => !mainTypes.has(type));
       for (const type of extraTypes) controls.classification.add(new Option(classificationLabel(type), type));
-      element('additionalTypesCard').hidden = extraTypes.length === 0;
-      element('additionalTypes').textContent = categoryTotals(state.records.filter(permit => extraTypes.includes(permit.classification)));
-      element('valuation').textContent = currency.format(state.records.reduce((sum, permit) => sum + (permit.valuation || 0), 0));
-      element('updated').textContent = 'Snapshot ' + (permits.value.generated_at || 'date unavailable');
+      const generatedAt = permits.value.generated_at;
+      const timestamp = generatedAt ? new Date(generatedAt) : null;
+      if (timestamp && !Number.isNaN(timestamp.getTime())) {
+        element('updated').textContent = snapshotTime.format(timestamp);
+        element('updated').setAttribute('datetime', generatedAt);
+      } else {
+        element('updated').textContent = 'Time unavailable';
+      }
       state.ready = true;
     } else {
       element('count').textContent = 'Permit data unavailable';
+      element('updated').textContent = 'Time unavailable';
       element('emptyState').textContent = 'The published permit file could not be loaded. Source health and feed links remain available.';
       element('emptyState').hidden = false;
     }
