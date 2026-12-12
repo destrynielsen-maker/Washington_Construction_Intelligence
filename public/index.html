@@ -34,12 +34,15 @@
     <a href="#rss">RSS feeds</a>
     <a href="planning.html">Planning and SEPA</a>
   </nav>
-  <section class="cards" aria-label="Published dataset totals">
-    <div class="card"><div class="label">Qualifying permits</div><div class="value" id="total">—</div></div>
+  <h2 id="published-heading">Published permit totals</h2>
+  <p class="muted">All retained qualifying issued permits from the covered sources. Planning records are separate. Filters apply to the matching results below.</p>
+  <section class="cards" aria-labelledby="published-heading">
+    <div class="card"><div class="label">Published permits</div><div class="value" id="total">—</div></div>
     <div class="card"><div class="label">Single family</div><div class="value" id="single">—</div></div>
     <div class="card"><div class="label">Multifamily</div><div class="value" id="multi">—</div></div>
     <div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div>
-    <div class="card"><div class="label">Known valuation</div><div class="value" id="valuation">—</div></div>
+    <div class="card" id="additionalTypesCard" hidden><div class="label">Additional published types</div><div class="value" id="additionalTypes"></div></div>
+    <div class="card"><div class="label">Published known valuation</div><div class="value" id="valuation">—</div></div>
   </section>
   <section class="panel" id="permits" aria-labelledby="permits-heading">
     <h2 id="permits-heading">Construction opportunities</h2>
@@ -79,6 +82,7 @@
     </div>
     <details class="advanced">
       <summary>Advanced filters</summary>
+      <p class="muted">A From or Through date replaces the rolling date window. Clear both dates to use the preset.</p>
       <div class="advanced-grid">
         <label for="issuedFrom">From date<input id="issuedFrom" type="date"></label>
         <label for="issuedTo">Through date<input id="issuedTo" type="date"></label>
@@ -98,12 +102,15 @@
       </div>
     </details>
     <div class="permit-toolbar">
-      <button id="reset" type="button">Reset filters</button>
+      <button id="showAll" type="button">Show all published permits</button>
+      <button id="reset" type="button">Reset to last 30 days, score 30+</button>
       <button id="exportCsv" type="button" disabled>Export filtered CSV</button>
     </div>
     <p class="muted" id="updated"></p>
     <div id="count" role="status" aria-live="polite">Loading permit records…</div>
     <div id="windowStatus" class="muted"></div>
+    <div id="matchingTypes" class="muted"></div>
+    <div id="shownStatus" role="status" aria-live="polite"></div>
     <div class="permit-mobile-sort">
       <label for="mobileSort">Sort by</label>
       <select id="mobileSort">

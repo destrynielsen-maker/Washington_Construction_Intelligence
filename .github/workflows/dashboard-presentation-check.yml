@@ -6,6 +6,7 @@ on:
     paths:
       - public/index.html
       - public/assets/**
+      - tests/*.cjs
       - .github/workflows/dashboard-presentation-check.yml
 
 permissions:
@@ -24,6 +25,7 @@ jobs:
       - name: Validate JavaScript and existing export behavior
         run: |
           for script in public/assets/*.js; do node --check "$script"; done
+          node --test tests/*.cjs
           python -m unittest discover -s tests -p test_feeds.py -v
           python -m unittest discover -s tests -p test_classify.py -v
       - name: Verify snapshot IDs and public subscription links
