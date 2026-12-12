@@ -56,6 +56,10 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m washington_permits.pasco_development
+      - name: Publish the reviewed Franklin County planning intake
+        env:
+          PYTHONPATH: src
+        run: python -m washington_permits.franklin_planning_publish
       - name: Verify the issued ledger before writing history
         env:
           PYTHONPATH: src
