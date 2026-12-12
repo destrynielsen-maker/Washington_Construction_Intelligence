@@ -77,6 +77,20 @@ class OthelloReportsTests(TestCase):
         with self.assertRaises(ValueError):
             othello._parse(report_page(count=0, header=()), self.report, 'sha-proof')
 
+    def test_accounting_style_columns_keep_the_verified_issue_date(self):
+        period = ReportLink(date(2026, 11, 1), date(2026, 11, 30), report_url(2026, '2026-11'))
+        prefix = self.primary.rsplit('  ', 3)[0]
+        first = f'{prefix}    $     248,062.93    11/30/2026    $     7,707.10'
+        second = f'{prefix.replace("BLD2026-0088", "BLD2026-0091")}    $     -11/12/2026    $     47.00'
+        permits, observed = othello._parse(
+            report_page(first, second, title='November 2026 Building Permit Report'), period, 'sha-proof',
+        )
+        self.assertEqual(observed, {'BLD2026-0088': '2026-11-30', 'BLD2026-0091': '2026-11-12'})
+        self.assertEqual([permit.valuation for permit in permits], [248062.93, None])
+        with self.assertRaisesRegex(ValueError, 'verified issuance columns'):
+            othello._parse(report_page(first.replace('$     7,707.10', '7,707.10'),
+                                       title='November 2026 Building Permit Report'), period, 'sha-proof')
+
     def test_discovery_uses_exact_public_widget_paths_and_supports_year_rollover(self):
         index = (f'<div data-evo_media_folder_id="{othello.FOLDER_ID}" '
                  f'class="{" ".join(othello.WIDGET_CLASSES)}"></div>').encode()
@@ -94,6 +108,14 @@ class OthelloReportsTests(TestCase):
         self.assertEqual([report.end for report in reports], [date(2026, 1, 31), date(2025, 12, 31)])
         self.assertEqual([report.url for report in reports], [report_url(2026, '202601.pdf'), report_url(2025, '2025.12')])
         self.assertEqual([call.args[1] for call in download.call_args_list], list(bodies))
+
+    def test_discovery_accepts_same_origin_hyphenated_months(self):
+        folder = 'Building Permit Reports 2026'
+        files = [{'name': f'2026-{month}', 'frontend_url': report_url(2026, f'2026-{month}')}
+                 for month in ('10', '11')]
+        result = othello._year_reports(folder_payload(folder, files=files), folder, 2026, date(2026, 12, 11))
+        self.assertEqual([report.end for report in result], [date(2026, 10, 31), date(2026, 11, 30)])
+        self.assertEqual([report.url for report in result], [item['frontend_url'] for item in files])
 
     def test_discovery_rejects_duplicate_period_and_mismatched_path_or_origin(self):
         folder = 'Building Permit Reports 2026'
@@ -115,3 +137,65 @@ class OthelloReportsTests(TestCase):
                 othello.OthelloPermitCollector().collect(object(), today=date(2026, 11, 28))
         self.assertEqual(download.call_count, 1)
         self.assertEqual(download.call_args.args[1], othello.HOST + '/robots.txt')
+
+
+def hosted_othello():
+    import csv
+    from pathlib import Path
+    from shutil import copytree
+    from tempfile import TemporaryDirectory
+    from xml.etree import ElementTree
+
+    from washington_permits import pipeline
+    from washington_permits.storage import load_permits
+
+    def feeds(folder):
+        return {path.name: {item.findtext('guid'): item.findtext('pubDate')
+                            for item in ElementTree.parse(path).findall('./channel/item')}
+                for path in folder.glob('*.xml')}
+
+    collector = othello.OthelloPermitCollector()
+    end = date(2026, 12, 11)
+    with patch.object(othello, '_parse', wraps=othello._parse) as parse:
+        first = collector.collect(today=end)
+    assert first == collector.collect(today=end)
+    assert first.observed_count == 17 and not first.permits
+    assert first.observed_dates[0] == '2026-10-02' and first.observed_dates[-1] == '2026-11-30'
+    reports = [(args[0][1].url, args[0][2]) for args in parse.call_args_list]
+    assert reports == [
+        (report_url(2026, '2026-11'), 'b303f2f38d43ff4f9e9a673b57a86f25f6f1e99c1f4ce4944545385ed54a3660'),
+        (report_url(2026, '2026-10'), 'a737d6e41e8a8d13b59d73faa75efc1633ea3a6f5b76815a09a62db2b83236d1'),
+    ]
+
+    with TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        copytree('data', root / 'data')
+        copytree('public', root / 'public')
+        ledger = root / 'data/permits.json'
+        public = root / 'public'
+        before = load_permits(ledger)
+        before_feeds = feeds(public / 'feeds')
+        retained = before['WA|othello|bld2026-0088']
+        with patch.object(pipeline, 'COLLECTORS', [collector]):
+            with patch.object(collector, 'collect', return_value=first):
+                cleared = pipeline.run(root)['sources'][0]
+            assert cleared['technical_status'] == 'ok' and cleared['records_seen'] == 17
+            assert cleared['qualifying_records'] == 0 and cleared['newest_permit_date'] == '2026-11-30'
+            with patch.object(collector, 'collect', side_effect=TimeoutError('fixture unavailable')):
+                failed = pipeline.run(root)['sources'][0]
+            assert failed['technical_status'] == 'error' and failed['cached_qualifying_records'] == 1
+            assert failed['last_success_at'] == cleared['last_success_at']
+        assert load_permits(ledger) == before
+        assert feeds(public / 'feeds') == before_feeds and len(before_feeds) == 5
+        records = json.loads((public / 'data/permits.json').read_text(encoding='utf-8'))['permits']
+        with (public / 'data/permits.csv').open(encoding='utf-8', newline='') as stream:
+            tabular = list(csv.DictReader(stream))
+        for rows in records, tabular:
+            result = [(r['permit_number'], r['issued_date'], r['source_url'])
+                      for r in rows if r['jurisdiction'] == 'Othello']
+            assert result == [(retained.permit_number, retained.issued_date, retained.source_url)]
+    print(first.note)
+
+
+if __name__ == '__main__':
+    hosted_othello()

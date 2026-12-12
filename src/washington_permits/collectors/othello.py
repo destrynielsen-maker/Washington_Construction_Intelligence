@@ -30,12 +30,17 @@ SOURCE_NAME = 'City of Othello Building Permit Reports'
 USER_AGENT = 'WashingtonConstructionIntelligence/0.1 (public permit reports)'
 WIDGET_CLASSES = {'evo_cloud_widget', 'evo_param_media_folder', 'evo_param_hide_root_folder'}
 YEAR_FOLDER = re.compile(r'Building Permit Reports (20\d{2})')
-FILE_NAME = re.compile(r'(20\d{2})\.?(0[1-9]|1[0-2])(?:\.pdf)?')
+FILE_NAME = re.compile(r'(20\d{2})[.-]?(0[1-9]|1[0-2])(?:\.pdf)?')
 HEADER = ('PERMIT NUM', 'Primary Address', 'CONTRACTOR- BUSINESS', 'Work Description', 'SEL_SUBTYPE',
           'Sub Type', 'Total Valuation', 'Date Issued', 'Total Permit Fees')
 PERMIT_ID = re.compile(r'\bBLD\d{4}-\d{4,}\b')
 DATE = re.compile(r'\d{1,2}/\d{1,2}/20\d{2}')
-DOLLARS = re.compile(r'(?:-|(?:\d{1,12}|\d{1,3}(?:,\d{3}){1,3})(?:\.\d{2})?)\$')
+AMOUNT = r'(?:-|(?:\d{1,12}|\d{1,3}(?:,\d{3}){1,3})(?:\.\d{2})?)'
+DOLLARS = re.compile(rf'{AMOUNT}\$')
+ACCOUNTING_COLUMNS = re.compile(
+    rf'(?P<leading>.*?) {{2,}}\$ +(?P<valuation>{AMOUNT})(?: +|(?<=-))'
+    rf'(?P<issued>{DATE.pattern}) {{2,}}\$ +(?P<fee>{AMOUNT})'
+)
 TOTAL = re.compile(r'Total\s+(\d+)')
 
 
@@ -146,6 +151,9 @@ def _parse(pages, report, digest):
             if not PERMIT_ID.fullmatch(fields[0]):
                 continue
             number = fields[0]
+            if accounting := ACCOUNTING_COLUMNS.fullmatch(line):
+                fields = re.split(r' {2,}', accounting['leading'])
+                fields.extend((accounting['valuation'] + '$', accounting['issued'], accounting['fee'] + '$'))
             if (not verified_header or printed_total is not None or len(fields) < 7 or number in rows or
                     not all(DOLLARS.fullmatch(value) for value in (fields[-3], fields[-1])) or
                     not DATE.fullmatch(fields[-2])):

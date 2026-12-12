@@ -7,6 +7,7 @@ on:
       - 'src/washington_permits/collectors/**'
       - 'src/washington_permits/sepa*'
       - 'tests/test_issued_reports.py'
+      - 'tests/test_othello.py'
       - 'tests/test_vancouver.py'
       - 'tests/test_vancouver_evidence.cjs'
       - 'tests/test_bellevue.py'
@@ -41,6 +42,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src
+      - name: Verify Othello's latest two monthly permit reports and retained history
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/othello-monthly-filenames'
+        run: python tests/test_othello.py
         env:
           PYTHONPATH: src
       - name: Verify Okanogan County's two official weekly issues
