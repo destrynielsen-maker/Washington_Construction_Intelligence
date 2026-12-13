@@ -116,6 +116,11 @@ def verify_page(command, directory, expected_status):
                 return;
               }
               const allIds = ids();
+              const reviewed = [...document.querySelectorAll('.reviewed-evidence')].map(details => ({
+                id: details.closest('tr').dataset.documentId,
+                text: details.textContent,
+                links: [...details.querySelectorAll('a')].map(link => link.href)
+              }));
               const kind = byId('event-kind');
               kind.value = 'environmental_determination';
               kind.dispatchEvent(new Event('change'));
@@ -123,7 +128,7 @@ def verify_page(command, directory, expected_status):
               const links = [...document.querySelectorAll('.exports a')].map(link => link.getAttribute('href'));
               try {
                 done({
-                  ids: allIds, filtered, links, hashes: await Promise.all(links.map(hash)),
+                  ids: allIds, filtered, reviewed, links, hashes: await Promise.all(links.map(hash)),
                   status: contents('source-status'), documentCount: contents('document-count').replaceAll(',', ''),
                   caseCount: contents('case-count').replaceAll(',', ''), latestDocument: contents('latest-document'),
                   latestPublication: contents('latest-publication'),
@@ -143,6 +148,18 @@ def verify_page(command, directory, expected_status):
         row["document_id"] for row in notices if row["event_kind"] == "environmental_determination"
     ]:
         raise RuntimeError("Browser milestone order or filtering differs from JSON")
+    expected_reviewed = [(row["document_id"], row["reviewed_evidence"])
+                         for row in notices if row.get("reviewed_evidence")]
+    if len(view["reviewed"]) != len(expected_reviewed):
+        raise RuntimeError("Browser attached a different number of reviewed notices")
+    for actual, (identity, review) in zip(view["reviewed"], expected_reviewed, strict=True):
+        expected_terms = [review["scope_summary"], "Parcel references remain unresolved."]
+        expected_terms.extend(party["name"] for party in review["organizations"])
+        expected_terms.extend(reference["parcel_text"] for reference in review["parcel_resolution"]["references"]
+                              if reference["parcel_text"])
+        links = [document["source_url"] for document in review["documents"]]
+        if actual["id"] != identity or actual["links"] != links or not all(term in actual["text"] for term in expected_terms):
+            raise RuntimeError("Browser omitted or misattributed reviewed planning evidence")
     if view["links"] != expected_paths or view["hashes"] != expected_hashes:
         raise RuntimeError("Browser export links returned different files")
     if (view["documentCount"], view["caseCount"], view["latestDocument"], view["latestPublication"]) != (
