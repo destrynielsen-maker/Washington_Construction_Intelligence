@@ -7,7 +7,8 @@ from http.client import IncompleteRead
 from pathlib import Path
 from unittest.mock import patch
 
-from washington_permits.sepa import NOTICE_FIELDS, refresh
+from washington_permits.sepa import NOTICE_FIELDS, PUBLIC_NOTICE_FIELDS, refresh
+from washington_permits.sepa_evidence import RIDGELINE_NOTICE_ID, RIDGELINE_PACKET
 from washington_permits.sepa_source import (
     DATASET, FIELD_TYPES, METADATA, PublicClient, SepaError, collect_snapshot, normalize, territory_filter,
 )
@@ -172,13 +173,64 @@ class SepaTest(unittest.TestCase):
             payload = load_snapshot(public)
             with (public / "data" / "sepa-planning.csv").open(encoding="utf-8", newline="") as stream:
                 reader = csv.DictReader(stream)
-                self.assertEqual(tuple(reader.fieldnames), NOTICE_FIELDS)
+                self.assertEqual(tuple(reader.fieldnames), PUBLIC_NOTICE_FIELDS)
                 [row] = list(reader)
             self.assertEqual(row["document_id"], payload["notices"][0]["document_id"])
             self.assertEqual(json.loads(row["local_case_ids"]), payload["notices"][0]["local_case_ids"])
             self.assertEqual(row["proposal_name"], "'=UNTRUSTED()")
             self.assertTrue((public / "planning.html").exists())
             self.assertEqual({path.name for path in (public / "data").iterdir()}, {"sepa-planning.json", "sepa-planning.csv"})
+
+    def test_exact_ridgeline_planning_exhibits_do_not_change_collected_history(self):
+        ridgeline = {
+            **richland(197214, "202604576"),
+            "leadagencyname": "Liberty Lake City of", "countyname": "SPOKANE",
+            "leadagencyfilenumber": "LUA2026-0045 & LUA2026-0046",
+            "proposalname": "Ridgeline Apartments - 2nd Amendment to BSP2023-0033",
+            "leadagencyissuedate": "2026-10-26", "publisheddate": "2026-10-27",
+            "siteparcelnumber": "55174.2807, 55174.2808",
+        }
+        other = {**ridgeline, "sepanumber": "202604577", "separegisterid": "197215"}
+        source = Source([ridgeline, other])
+        with tempfile.TemporaryDirectory() as folder:
+            stage = Path(folder) / "sepa"
+            public, health = refresh(stage, client=source, now=NOW)
+            [notice, separate] = load_snapshot(public)["notices"]
+            self.assertEqual(health["notice_count"], 2)
+            self.assertEqual(health["case_count"], 0)
+            self.assertEqual(notice["document_id"], RIDGELINE_NOTICE_ID)
+            self.assertEqual(notice["local_case_ids"], [])
+            self.assertEqual(notice["local_file_numbers_raw"], "LUA2026-0045 & LUA2026-0046")
+            self.assertEqual(notice["event_kind"], "planning_application_notice")
+            self.assertEqual(notice["sepa_document_date"], "2026-10-26")
+            self.assertEqual(notice["site_parcel"], "55174.2807, 55174.2808")
+            self.assertIsNone(separate["reviewed_evidence"])
+            review = notice["reviewed_evidence"]
+            self.assertEqual(
+                (review["scope_kind"], review["proposed_apartments"], review["proposed_apartment_buildings"],
+                 review["proposed_building_stories"]),
+                ("proposed_site_plan", 72, 3, 3),
+            )
+            self.assertEqual(review["parcel_resolution"]["status"], "unresolved")
+            self.assertEqual([reference["parcel_text"] for reference in review["parcel_resolution"]["references"]],
+                             ["55174.2807, 55174.2808", "55174.2608"])
+            self.assertEqual([item["source_url"] for item in review["documents"]],
+                             [f"{RIDGELINE_PACKET}#page={page}" for page in (1, 3, 5, 42)])
+            self.assertEqual([(party["name"], party["role"]) for party in review["organizations"]], [
+                ("Ridgeline Square, LLC", "Owner in City notice"),
+                ("FAC Acquisitions, LLC", "Applicant in revised environmental checklist"),
+            ])
+            with (public / "data/sepa-planning.csv").open(newline="", encoding="utf-8") as stream:
+                reader = csv.DictReader(stream)
+                self.assertEqual(tuple(reader.fieldnames[:-1]), NOTICE_FIELDS)
+                [exported, separate_export] = list(reader)
+            self.assertEqual(json.loads(exported["reviewed_evidence"]), review)
+            self.assertEqual(separate_export["reviewed_evidence"], "")
+            state = (public.parent / "state.json").read_bytes()
+            self.assertNotIn(b"reviewed_evidence", state)
+            failed, _ = refresh(stage, client=Source([ridgeline], fail_after=0), now=NOW + timedelta(hours=1))
+            self.assertEqual(load_snapshot(failed)["notices"], [notice, separate])
+            self.assertEqual((failed.parent / "state.json").read_bytes(), state)
 
     def test_incomplete_generation_and_invalid_state_never_replace_active_generation(self):
         with tempfile.TemporaryDirectory() as folder:

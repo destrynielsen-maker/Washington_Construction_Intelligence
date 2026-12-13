@@ -11,7 +11,7 @@ from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
 from verify_sepa_browser import verify_browser
-from washington_permits.sepa import FRESHNESS_DAYS, NOTICE_FIELDS, OVERLAP_DAYS, refresh
+from washington_permits.sepa import FRESHNESS_DAYS, OVERLAP_DAYS, PUBLIC_NOTICE_FIELDS, refresh
 from washington_permits.sepa_source import RESOURCE, SCOPE, PublicClient, SepaError, collect_snapshot, evidence, verified_documents
 
 
@@ -22,6 +22,7 @@ DETERMINATION = "environmental_determination"
 BERMUDA = ["WA:richland:PLN-T1-2026-00498", "WA:richland:PLN-T1-2026-00510"]
 QUEENSGATE = ["WA:richland:PLN-T3A-2026-00008"]
 CONTROLS = {
+    "202604576": ("SPOKANE", "liberty-lake", APPLICATION, []),
     "202604689": ("BENTON", "richland", APPLICATION, BERMUDA),
     "202604980": ("BENTON", "richland", DETERMINATION, BERMUDA),
     "202604736": ("BENTON", "richland", APPLICATION, QUEENSGATE),
@@ -52,7 +53,7 @@ def digest(value):
 
 
 def csv_cell(value):
-    if isinstance(value, list):
+    if isinstance(value, (list, dict)):
         return json.dumps(value, ensure_ascii=False)
     if value is None:
         return ""
@@ -65,10 +66,10 @@ def verify_exports(public):
     notices = snapshot["notices"]
     with (path / "sepa-planning.csv").open(encoding="utf-8", newline="") as stream:
         csv_rows = csv.DictReader(stream)
-        require(csv_rows.fieldnames == list(NOTICE_FIELDS), "Unexpected CSV columns")
-        expected = [{key: csv_cell(notice[key]) for key in NOTICE_FIELDS} for notice in notices]
+        require(csv_rows.fieldnames == list(PUBLIC_NOTICE_FIELDS), "Unexpected CSV columns")
+        expected = [{key: csv_cell(notice[key]) for key in PUBLIC_NOTICE_FIELDS} for notice in notices]
         require(list(csv_rows) == expected, "CSV and JSON differ in values or row order")
-    require(all(set(notice) == set(NOTICE_FIELDS) for notice in notices), "Unexpected JSON notice fields")
+    require(all(set(notice) == set(PUBLIC_NOTICE_FIELDS) for notice in notices), "Unexpected JSON notice fields")
     require(notices and len({row["document_id"] for row in notices}) == len(notices), "Missing or duplicate milestones")
     return snapshot
 

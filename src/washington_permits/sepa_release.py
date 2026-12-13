@@ -12,7 +12,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from .models import Permit
-from .sepa import NOTICE_FIELDS, SCHEMA_VERSION, _csv_row, refresh
+from .sepa import PUBLIC_NOTICE_FIELDS, SCHEMA_VERSION, _csv_row, refresh
 from .sepa_source import PublicClient, SepaError
 
 
@@ -68,7 +68,7 @@ def _release_snapshot(public: Path, health: dict) -> dict:
     with (public / PLANNING_PATHS[2]).open(encoding="utf-8", newline="") as stream:
         header, *rows = csv.reader(stream)
     expected = [[str(value) if value is not None else "" for value in _csv_row(notice)] for notice in notices]
-    if tuple(header) != NOTICE_FIELDS or rows != expected or payload["source_health"] != health:
+    if tuple(header) != PUBLIC_NOTICE_FIELDS or rows != expected or payload["source_health"] != health:
         raise SepaError("release_export_mismatch")
     ids = [notice["document_id"] for notice in notices]
     if len(ids) != health["notice_count"] or len(ids) != len(set(ids)) or not all(

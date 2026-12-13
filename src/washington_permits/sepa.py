@@ -16,6 +16,7 @@ from uuid import uuid4
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from .dashboard import _csv_value
+from .sepa_evidence import reviewed_evidence
 from .sepa_source import SCOPE_VERSION, PublicClient, SepaError, collect_snapshot, evidence, verified_documents
 
 
@@ -29,6 +30,7 @@ NOTICE_FIELDS = (
     "registry_published_date", "comment_deadline", "site_city", "site_parcel", "source_url",
     "first_observed_at", "last_observed_at",
 )
+PUBLIC_NOTICE_FIELDS = (*NOTICE_FIELDS, "reviewed_evidence")
 
 
 def _write_json(path: Path, payload: dict) -> None:
@@ -109,8 +111,9 @@ def _scope_health(state: dict, observed_at: str, as_of: date, start: date, end: 
 
 def _csv_row(notice: dict) -> list:
     return [
-        json.dumps(notice[field], ensure_ascii=False) if isinstance(notice[field], list) else _csv_value(notice[field])
-        for field in NOTICE_FIELDS
+        json.dumps(notice[field], ensure_ascii=False)
+        if isinstance(notice[field], (list, dict)) else _csv_value(notice[field])
+        for field in PUBLIC_NOTICE_FIELDS
     ]
 
 
@@ -120,7 +123,7 @@ def _stage_snapshot(stage: Path, state: dict, health: dict) -> Path:
     snapshots.mkdir(exist_ok=True)
     destination = snapshots / snapshot_id
     notices = [
-        {field: notice[field] for field in NOTICE_FIELDS}
+        {**{field: notice[field] for field in NOTICE_FIELDS}, "reviewed_evidence": reviewed_evidence(notice)}
         for _, notice in sorted(state["documents"].items())
     ]
     with TemporaryDirectory(dir=stage, prefix=".sepa-") as temp:
@@ -136,7 +139,7 @@ def _stage_snapshot(stage: Path, state: dict, health: dict) -> Path:
         })
         with (data / "sepa-planning.csv").open("w", encoding="utf-8", newline="") as stream:
             writer = csv.writer(stream)
-            writer.writerow(NOTICE_FIELDS)
+            writer.writerow(PUBLIC_NOTICE_FIELDS)
             writer.writerows(_csv_row(notice) for notice in notices)
         shutil.copyfile(Path(__file__).with_name("sepa_planning.html"), public / "planning.html")
         _write_json(root / "current.json", {"schema_version": SCHEMA_VERSION, "snapshot": snapshot_id})
