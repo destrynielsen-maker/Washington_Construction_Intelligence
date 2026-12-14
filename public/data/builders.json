@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:55:19+00:00",
+  "generated_at": "2026-12-14T18:52:52+00:00",
   "builders": [
     {
       "contractor": "Ranchland Homes",
@@ -8,6 +8,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 2849572.7600000002,
+      "jurisdictions": [
+        "Kennewick"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "Simplicity Homes LLC",
+      "permits_90d": 5,
+      "single_family": 5,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 878178.94,
       "jurisdictions": [
         "Kennewick"
       ],
@@ -298,18 +310,6 @@
       "combined_valuation": 239000.0,
       "jurisdictions": [
         "Benton County"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "Simplicity Homes LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 153018.5,
-      "jurisdictions": [
-        "Kennewick"
       ],
       "top_score": 20
     },
