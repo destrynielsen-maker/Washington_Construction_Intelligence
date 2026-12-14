@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T07:10:12+00:00",
+  "generated_at": "2026-12-14T12:55:19+00:00",
   "issuer": "Liberty Lake",
-  "source_date_start": "2026-09-15",
-  "source_date_end": "2026-12-13",
+  "source_date_start": "2026-09-16",
+  "source_date_end": "2026-12-14",
   "permits": [
     {
       "key": "WA|liberty lake|bld2026-0429",
@@ -399,25 +399,6 @@
       "valuation": 353715.5,
       "score": 15,
       "source_url": "https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0300%27&outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&returnGeometry=false&f=pjson",
-      "source_name": "City of Liberty Lake ArcGIS issued building permits",
-      "status": "Issued",
-      "source_notice": ""
-    },
-    {
-      "key": "WA|liberty lake|bld2026-0063",
-      "state": "WA",
-      "jurisdiction": "Liberty Lake",
-      "permit_number": "BLD2026-0063",
-      "issued_date": "2026-09-15",
-      "classification": "COMMERCIAL",
-      "permit_type": "New commercial building",
-      "project_name": "New commercial building",
-      "address": "19505 E  BROADWAY AVE, LIBERTY LAKE",
-      "contractor": null,
-      "units": null,
-      "valuation": 1690127,
-      "score": 40,
-      "source_url": "https://services.arcgis.com/sAiTgWHcD4FbRdCu/arcgis/rest/services/Permits_Issued_to_Date__01_01_2026_-_03_31_2026/FeatureServer/0/query?where=PERMIT_NUM+%3D+%27BLD2026-0063%27&outFields=FID%2CPERMIT_NUM%2CDate_Issued%2CSEL_PERMITTYPE%2CSEL_SUBTYPE%2CSEL_TYPEOFWORK%2CSEL_BLDGUSE%2CNUM_UNITS%2CPrimary_Address%2CTotal_Valuation&returnGeometry=false&f=pjson",
       "source_name": "City of Liberty Lake ArcGIS issued building permits",
       "status": "Issued",
       "source_notice": ""
