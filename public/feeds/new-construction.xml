@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|spokane county|b2607026</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2607026
+Issued: 2026-12-14
+Address: 10159 N MOLLY ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|spokane county|b2606444</guid>
+      <title>[Spokane County] New single-family dwelling</title>
+      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2606444
+Issued: 2026-12-14
+Address: 10171 N MOLLY ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7159616-cn</guid>
       <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code.  Construct new one-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7159616-CN</link>
@@ -3495,34 +3523,6 @@ Address: 3609 SW HOLDEN ST
 Contractor: 
 Valuation: 1097454.0
 Units: 3</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128543-cn</guid>
-      <title>[Seattle] Construct new north townhouse  per plan. (Establish use as housing for two 3-unit townhouses  per land use code. Construct two new townhouse structures  per plan. Review and processing for 2 records under 7128543-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128543-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 7128543-CN
-Issued: 2026-11-03
-Address: 3611 SW HOLDEN ST
-Contractor: 
-Valuation: 1089466.0
-Units: 3</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7137416-cn</guid>
-      <title>[Seattle] Construct EAST two-family dwelling  per plan. [Establish use as housing for (4) attached dwelling units in two structures  per land use code. Construct two-family dwellings  per plan. Review and processing for (2) construction records under 7112646-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7137416-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: 7137416-CN
-Issued: 2026-11-03
-Address: 7512 A 26TH AVE NE
-Contractor: 
-Valuation: 657770.0
-Units: 2</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
