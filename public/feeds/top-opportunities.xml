@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7153442-cn</guid>
+      <title>[Seattle] Construct new East one family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code. Construct one and two family dwellings  per plan. Review and processing for two records under 7149589-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7153442-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7153442-CN
+Issued: 2026-12-14
+Address: 2603 E GALER ST
+Contractor: 
+Valuation: 536077.0
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7149589-cn</guid>
+      <title>[Seattle] Construct new West two family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code.   Construct one and two family dwellings  per plan.   Review and processing for two records under 7149589-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7149589-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7149589-CN
+Issued: 2026-12-14
+Address: 1426 26TH AVE E
+Contractor: 
+Valuation: 603047.0
+Units: 2</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7156401-cn</guid>
       <title>[Seattle] Establish use as housing for two attached dwelling units  per land use code. Construct new two-family dwelling  per plan.</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7156401-CN</link>
@@ -3476,34 +3504,6 @@ Contractor:
 Valuation: 274536.0
 Units: </description>
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7119433-cn</guid>
-      <title>[Seattle] Construct NORTH one-family dwelling  per plan. [[LAND USE DESCRIPTION] Construct alterations to add garage and convert existing one-family dwelling to two-family dwelling and construct new one-family dwellings  per plan. Review and processing for (3) construction records under 7092853-CN. Existing detached accessory garage to be demolished.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7119433-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7119433-CN
-Issued: 2026-07-23
-Address: 12509 PHINNEY AVE N
-Contractor: 
-Valuation: 344795.0
-Units: </description>
-      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|6947801-cn</guid>
-      <title>[Seattle] Construct east townhouse building  per plan. (Establish use as a new 5 unit townhouse per land use code.  Construct two new townhouse buildings  per plan. Review and processing for two records under 6853386)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6947801-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 55
-Permit: 6947801-CN
-Issued: 2026-07-22
-Address: 6719 42ND AVE S
-Contractor: 
-Valuation: 1544606.0
-Units: 5</description>
-      <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

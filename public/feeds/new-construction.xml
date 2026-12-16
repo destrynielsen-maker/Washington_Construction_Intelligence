@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7153442-cn</guid>
+      <title>[Seattle] Construct new East one family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code. Construct one and two family dwellings  per plan. Review and processing for two records under 7149589-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7153442-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7153442-CN
+Issued: 2026-12-14
+Address: 2603 E GALER ST
+Contractor: 
+Valuation: 536077.0
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7149589-cn</guid>
+      <title>[Seattle] Construct new West two family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code.   Construct one and two family dwellings  per plan.   Review and processing for two records under 7149589-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7149589-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7149589-CN
+Issued: 2026-12-14
+Address: 1426 26TH AVE E
+Contractor: 
+Valuation: 603047.0
+Units: 2</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2607026</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -30,6 +58,34 @@ Address: 10171 N MOLLY ST
 Contractor: 
 Valuation: 
 Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7132018-cn</guid>
+      <title>[Seattle] Construct new (North unit #2) one family dwelling  per plan. (Allow housing for two new detached dwelling unit  per land use code. Construct two new one family dwellings  per plan. Review and processing for two records under 7114450-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7132018-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7132018-CN
+Issued: 2026-12-14
+Address: 3704 SW GENESEE ST
+Contractor: 
+Valuation: 404551.0
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7114450-cn</guid>
+      <title>[Seattle] Construct new (South unit #1) one family dwelling  per plan. (Allow housing for two new detached dwelling unit  per land use code. Construct two new one family dwellings  per plan. Review and processing for two records under 7114450-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7114450-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7114450-CN
+Issued: 2026-12-14
+Address: 3706 SW GENESEE ST
+Contractor: 
+Valuation: 404551.0
+Units: 2</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3468,62 +3524,6 @@ Contractor:
 Valuation: 
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605909</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605909
-Issued: 2026-11-04
-Address: 8056 W 55TH AVE
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2603362</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2603362
-Issued: 2026-11-04
-Address: 1050 W SLATON LN
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|okanogan county|26-0321</guid>
-      <title>[Okanogan County] New single-family dwelling</title>
-      <link>https://www.okanogancounty.gov/DocumentCenter/View/9168/112026-WEEK-1-WEB-Report#page=1</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-0321
-Issued: 2026-11-04
-Address: Parcel 3023090002 · Methow
-Contractor: 
-Valuation: 290057.0
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7145059-cn</guid>
-      <title>[Seattle] Construct new south townhouse  per plan. (Establish use as housing for two 3-unit townhouses  per land use code. Construct two new townhouses  per plan. Review and processing for 2 records under 7128543-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145059-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 7145059-CN
-Issued: 2026-11-03
-Address: 3609 SW HOLDEN ST
-Contractor: 
-Valuation: 1097454.0
-Units: 3</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
