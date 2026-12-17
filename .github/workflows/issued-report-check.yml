@@ -78,7 +78,7 @@ jobs:
       - name: Verify Spokane County's issued new dwellings in native XLS
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'fix/spokane-county-plat-solar'
+          (github.head_ref == 'fix/spokane-county-plat-solar' || github.head_ref == 'fix/spokane-county-home-titles')
         env:
           PYTHONPATH: src
         shell: python
@@ -106,6 +106,23 @@ jobs:
               with patch("washington_permits.collectors.spokane_county.download_workbook", return_value=workbook):
                   first = collector.collect(session, today=date(2026, 12, 11))
                   repeated = collector.collect(session, today=date(2026, 12, 11))
+                  later = collector.collect(session, today=date(2026, 12, 16))
+                  replay = collector.collect(session, today=date(2026, 12, 16))
+          assert later == replay and later.observed_count >= 1300
+          assert len({p.key for p in later.permits}) == len(later.permits) >= 155
+          assert all(p.jurisdiction == COUNTY for p in later.permits)
+          assert max(later.observed_dates) >= "2026-12-15"
+          expected = {
+              "B2602962": ("2026-08-28", "23402 E BEAGLES LN"),
+              "B2605130": ("2026-09-18", "12146 N MONTFORT ST"),
+              "B2604376": ("2026-09-08", "12114 N MONTFORT ST"),
+              "B2605679": ("2026-10-16", "12220 N SARAGOSSA DR"),
+              "B2606979": ("2026-12-15", "2472 E PLATH AVE"),
+          }
+          assert {p.permit_number: (p.issued_date, p.address)
+                  for p in later.permits if p.permit_number in expected and p.status == "ISSUED"
+                  and p.building_use == "Single Family" and p.units == 1} == expected
+          print(f"{later.observed_count} verified County issues, {len(later.permits)} qualifying, five controls matched.")
           assert first.permits == repeated.permits
           assert len({p.key for p in first.permits}) == len(first.permits) >= 134
           assert all(p.jurisdiction == COUNTY for p in first.permits)

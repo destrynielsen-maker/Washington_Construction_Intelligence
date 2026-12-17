@@ -142,6 +142,37 @@ class SpokaneCountyTests(unittest.TestCase):
         result = parse_rows([FIELDS, rockford], today=date(2026, 12, 11), digest="control", jurisdiction="Rockford")
         self.assertEqual(result.permits, [])
 
+    def test_county_issued_primary_home_variants_keep_ancillary_and_other_issuer_exclusions(self):
+        scope = "Residential New Dwelling"
+        controls = {
+            "B2602962": ("2026-08-28", "SINGLE FAMILY DWELLING WITH ATTACHED RV BAY AND GARAGE WITH ROOF MOUNTED SOLAR-ELEC"),
+            "B2605130": ("2026-09-18", "SINGLE-FAMILY DWELLING W/GARAGE AND ROOF MOUNTED SOLAR, GAS "
+                         "(GSL 39#) MEAD WORKS ADDITION, BLOCK 3 LOT 8"),
+            "B2604376": ("2026-09-08", "NEW SINGLE FAMILY RESIDENCE WITH CRAWL SPACE, COVERED PATIO, GARAGE, "
+                         "GAS HEAT. MEAD WORKS ADDITION PN-2108-22 (AFN 7413566) BLOCK 3 LOT 10"),
+            "B2605679": ("2026-10-16", "NEW SFR W/ ATTACHED GARAGE- GAS-MEAD WORKS 1ST ADDITION BLK 4 LOT 3"),
+            "B2606979": ("2026-12-15", "NEW SFR - 1586 SQ FT - GARAGE 502 SQ FT - 3 BED - 2 BATH - "
+                         "39 PSF GSL - ROOF MOUNTED SOLAR -MEAD WORKS ADDITION BLOCK 3, LOT 4"),
+        }
+        when = date(2026, 12, 16)
+        positive = [row(number, issued, scope, title) for number, (issued, title) in controls.items()]
+        example = controls["B2606979"][1]
+        wrong = [
+            row("B2607901", "2026-12-15", scope, example + " AND ATTACHED ADU"),
+            row("B2607902", "2026-12-15", scope, example + " SECOND STORY ADDITION"),
+            row("B2607903", "2026-12-15", scope, example + " AND REMODEL"),
+            row("B2607904", "2026-12-15", scope, example, status="READY TO ISSUE"),
+            row("B2607905", "2026-12-15", "Residential Addition", example),
+            row("B2607906", "2026-12-15", scope, "RV BAY AND GARAGE WITH ROOF MOUNTED SOLAR"),
+            row("B2607907", "2026-12-15", scope, "NEW SFR W/ ATTACHED GARAGE MEAD WORKS ADDITION, BLOCK 4"),
+        ]
+        result = parse_rows([FIELDS, *positive, *wrong, *positive], today=when, digest="control")
+        self.assertEqual([(p.permit_number, p.issued_date) for p in result.permits],
+                         [(number, control[0]) for number, control in controls.items()])
+        self.assertTrue(all(p.units == 1 and p.building_use == "Single Family" for p in result.permits))
+        other = [row(number, issued, scope, title, issuer="Rockford") for number, (issued, title) in controls.items()]
+        self.assertFalse(parse_rows([FIELDS, *other], today=when, digest="control", jurisdiction="Rockford").permits)
+
     def test_disputed_final_status_does_not_depend_on_row_order(self):
         source = "Residential New Dwelling"
         initial = row("B2607219", "2026-11-19", source, "NEW SFD")

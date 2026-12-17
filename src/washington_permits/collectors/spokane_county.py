@@ -52,13 +52,16 @@ SINGLE_CONFLICT = re.compile(r"\b(?:adu|accessory dwelling|manufactured|mobile h
 ONE_UNIT = re.compile(r"0*1\s*[- ]?unit", re.I)
 DEMOLISH = re.compile(r"\b(?:demolish(?:ed|es|ing)?|tear[- ]down)\b", re.I)
 COUNTY_PRIMARY_DWELLING_WITH_GARAGE = re.compile(
-    r"^(?:new\s+)?(?:single|one)[ -]family\s+(?:dwelling|residence|home)\s+w/(?:attached\s+)?garage\b",
+    r"^(?:(?:new\s+)?(?:single|one)[ -]family\s+(?:dwelling|residence|home)\s+w/(?:attached\s+)?garage"
+    r"|single[ -]family dwelling with attached rv bay and garage"
+    r"|new single[ -]family residence with crawl space, covered patio, garage"
+    r"|new sfr (?:w/\s*attached garage|-\s*\d+ sq ft\s*-\s*garage \d+ sq ft))\b",
     re.I,
 )
 COUNTY_ACCESSORY_SOLAR = re.compile(r"\b(?:roof(?:top|[ -]mounted) solar|gas-solar)\b", re.I)
 COUNTY_MEAD_WORKS_PLAT = re.compile(
     r"(?P<plat>\b(?:final plat of mead works|mead works(?: 1st)?)) addition\b"
-    r"(?=\s+(?:block|blk)\s*\d+\s*[,;]?\s+(?:lot|lt)\s*\d+\b|\s+pn-\d{4}-\d{2}\b)",
+    r"(?=,?\s+(?:block|blk)\s*\d+\s*[,;]?\s+(?:lot|lt)\s*\d+\b|\s+pn-\d{4}-\d{2}\b)",
     re.I,
 )
 COUNTY_FAMILY_SPACING = re.compile(r"\b(single|one)\s*-\s*family\b", re.I)
