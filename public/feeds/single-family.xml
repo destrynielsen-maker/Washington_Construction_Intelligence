@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|seattle|7147943-cn</guid>
+      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per standard plan 6800134-SP. Remove existing detached garage.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7147943-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7147943-CN
+Issued: 2026-12-15
+Address: 3635 NE 120TH ST
+Contractor: 
+Valuation: 127609.0
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2607026</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3509,20 +3523,6 @@ Contractor:
 Valuation: 
 Units: 1</description>
       <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7088950-cn</guid>
-      <title>[Seattle] Establish use as single-family residence per the land use code. Construct a one-family dwelling including paving  site work and maintaining portions of existing foundation  per plans</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7088950-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: 7088950-CN
-Issued: 2026-10-23
-Address: 8560 SAND POINT WAY NE
-Contractor: 
-Valuation: 1418022.0
-Units: 1</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

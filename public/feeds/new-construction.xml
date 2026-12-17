@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|seattle|7147943-cn</guid>
+      <title>[Seattle] Allow housing for one new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct new one-family dwelling  per standard plan 6800134-SP. Remove existing detached garage.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7147943-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7147943-CN
+Issued: 2026-12-15
+Address: 3635 NE 120TH ST
+Contractor: 
+Valuation: 127609.0
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7153442-cn</guid>
       <title>[Seattle] Construct new East one family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code. Construct one and two family dwellings  per plan. Review and processing for two records under 7149589-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7153442-CN</link>
@@ -3509,20 +3523,6 @@ Address: 8424 10TH AVE SW
 Contractor: 
 Valuation: 253976.0
 Units: 2</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7128792-cn</guid>
-      <title>[Seattle] Construct WEST one-family dwelling  per plan. [Allow housing for (1) new detached dwelling unit  per land use code. Existing detached dwelling to remain. Construct one-family dwelling and alterations to existing one-family dwelling  per plan. Review and processing for (2) construction records under 7128792-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7128792-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7128792-CN
-Issued: 2026-11-05
-Address: 4021 E GARFIELD ST
-Contractor: 
-Valuation: 284795.0
-Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
