@@ -66,6 +66,40 @@ class SpokaneCountyTests(unittest.TestCase):
         self.assertEqual([p.permit_number for p in result.permits], ["B2605460"])
         self.assertIn("1 conflicting", result.note)
 
+    def test_county_duplex_scope_in_the_official_description(self):
+        descriptions = [
+            "TWO-FAMILY DWELLING-DUPLEX W/GARAGES, ELECTRIC (GSL 39#) FINAL SHORT PLAT SP-1774-24 LOT 1",
+            "DUPLEX WITH ATTACHED GARAGES, ELECTRIC HEAT, SPOKANE COUNTY FINAL SHORT PLAT SP-1735-23 BLOCK 3; LOT 3 - GSL 39#",
+            "CONSTRUCT NEW DUPLEX W/ ATTACHED GARAGES- ELE- 39# GSL BLOCK 1 LT 4",
+            "DUPLEX W/GARAGES-ELEC-LT/BLK- SPOKANE COUNTY FINAL SHORT PLAT SP-1755-23 (GSL#39)",
+            "DUPLEX W/GARAGES-ELEC-LT1/BLK3- SPOKANE COUNTY FINAL SHORT PLAT SP-1755-23",
+        ]
+        rows = [row(f"B260010{i}", "2026-11-25", "Residential New Dwelling", desc)
+                for i, desc in enumerate(descriptions)]
+        result = parse_rows([FIELDS, *rows, *rows], today=TODAY, digest="xls")
+        self.assertEqual(len(result.permits), len(rows))
+        for permit in result.permits:
+            self.assertEqual((permit.project_name, permit.units), ("New duplex", 2))
+            self.assertIn("Project Description", permit.raw["source_unit_basis"])
+            self.assertEqual(permit.raw["source_workbook_sha256"], "xls")
+            self.assertEqual(classify_permit(permit).classification, "MULTIFAMILY")
+            self.assertEqual(permit.score, 40)
+
+    def test_no_unit_inference_on_other_permit_scopes_or_issuers(self):
+        for desc in ("NEW DUPLEX - UNIT A ONLY", "DUPLEX W/GARAGES, 4 UNITS", "TOWNHOUSE",
+                     "DUPLEX OR TRIPLEX", "2 DUPLEX BUILDINGS", "DUPLEX W/GARAGES, ELECTRIC AND ADU",
+                     "DUPLEX, ELECTRIC, SECOND BUILDING", "LOT 2 DUPLEX COURT"):
+            with self.subTest(description=desc):
+                entry = row("B2609999", "2026-11-25", "Residential New Dwelling", desc)
+                result = parse_rows([FIELDS, entry], today=TODAY, digest="xls")
+                for p in result.permits:
+                    self.assertIsNone(p.units)
+                    self.assertNotIn("source_unit_basis", p.raw)
+        town = row("B2600001", "2026-11-25", "Residential New Dwelling", "NEW DUPLEX", issuer="Rockford")
+        permit, = parse_rows([FIELDS, town], today=TODAY, digest="xls", jurisdiction="Rockford").permits
+        self.assertIsNone(permit.units)
+        self.assertNotIn("source_unit_basis", permit.raw)
+
     def test_principal_new_dwellings_can_include_incidental_work(self):
         source = "Residential New Dwelling"
         observations = [

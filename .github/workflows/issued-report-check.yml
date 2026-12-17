@@ -78,7 +78,8 @@ jobs:
       - name: Verify Spokane County's issued new dwellings in native XLS
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
-          (github.head_ref == 'fix/spokane-county-plat-solar' || github.head_ref == 'fix/spokane-county-home-titles')
+          (github.head_ref == 'fix/spokane-county-plat-solar' || github.head_ref == 'fix/spokane-county-home-titles' ||
+           github.head_ref == 'fix/spokane-county-duplex-units')
         env:
           PYTHONPATH: src
         shell: python
@@ -122,6 +123,21 @@ jobs:
           assert {p.permit_number: (p.issued_date, p.address)
                   for p in later.permits if p.permit_number in expected and p.status == "ISSUED"
                   and p.building_use == "Single Family" and p.units == 1} == expected
+          duplexes = {
+              "B2604414": ("2026-08-21", "11342 N STANDARD LN"),
+              "B2604136": ("2026-09-04", "704 S HENRY RD"),
+              "B2604137": ("2026-09-08", "718 S HENRY RD"),
+              "B2604723": ("2026-09-11", "4909 S UNITED RD"),
+              "B2605328": ("2026-10-21", "4860 S UNITED RD"),
+              "B2605461": ("2026-11-17", "4879 S UNITED RD"),
+              "B2604415": ("2026-11-19", "11356 N STANDARD LN"),
+              "B2605460": ("2026-11-25", "4863 S UNITED RD"),
+          }
+          assert {p.permit_number: (p.issued_date, p.address) for p in later.permits
+                  if p.units == 2 and p.project_name == "New duplex" and p.status == "ISSUED"
+                  and p.building_use == "Multifamily" and p.raw.get("source_unit_basis")} == duplexes
+          assert next(p for p in later.permits if p.permit_number == "B2604200").units is None
+          print("Verified eight County duplex IDs, issue dates, sites and two-unit scopes.")
           print(f"{later.observed_count} verified County issues, {len(later.permits)} qualifying, five controls matched.")
           assert first.permits == repeated.permits
           assert len({p.key for p in first.permits}) == len(first.permits) >= 134
