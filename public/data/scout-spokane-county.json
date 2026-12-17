@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T06:49:55+00:00",
+  "generated_at": "2026-12-17T08:22:26+00:00",
   "issuer": "Spokane County",
-  "source_date_start": "2026-09-18",
-  "source_date_end": "2026-12-16",
+  "source_date_start": "2026-09-19",
+  "source_date_end": "2026-12-17",
   "permits": [
     {
       "key": "WA|spokane county|b2606350",
@@ -1962,15 +1962,15 @@
       "source_notice": ""
     },
     {
-      "key": "WA|spokane county|b2604639",
+      "key": "WA|spokane county|b2605679",
       "state": "WA",
       "jurisdiction": "Spokane County",
-      "permit_number": "B2604639",
-      "issued_date": "2026-09-18",
+      "permit_number": "B2605679",
+      "issued_date": "2026-10-16",
       "classification": "SINGLE_FAMILY",
       "permit_type": "Single Family / New",
       "project_name": "New single-family dwelling",
-      "address": "4409 E CORALIE LN",
+      "address": "12220 N SARAGOSSA DR",
       "contractor": null,
       "units": 1,
       "valuation": null,
@@ -1981,15 +1981,15 @@
       "source_notice": ""
     },
     {
-      "key": "WA|spokane county|b2604483",
+      "key": "WA|spokane county|b2606979",
       "state": "WA",
       "jurisdiction": "Spokane County",
-      "permit_number": "B2604483",
-      "issued_date": "2026-09-18",
+      "permit_number": "B2606979",
+      "issued_date": "2026-12-15",
       "classification": "SINGLE_FAMILY",
       "permit_type": "Single Family / New",
       "project_name": "New single-family dwelling",
-      "address": "2529 E PLATH AVE",
+      "address": "2472 E PLATH AVE",
       "contractor": null,
       "units": 1,
       "valuation": null,
