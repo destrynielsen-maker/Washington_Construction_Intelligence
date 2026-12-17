@@ -44,6 +44,16 @@ TITLES = {
 }
 COMBINED_TYPE = "commercial/multi family new building"
 GENERIC_DWELLING = "residential new dwelling"
+# Only a single duplex scope followed by known garage, utility and plat annotations.
+# A townhouse, a project total, a single side or a mixed scope has no implied count.
+COUNTY_DUPLEX = re.compile(
+    r"(?:(?:construct )?new |two[- ]family dwelling[- ]+)?duplex"
+    r"(?: (?:w/ *|with )(?:attached )?garages?)?"
+    r"(?:[, -]+(?:electric(?: heat)?|elec?))?"
+    r"(?:[ ,;-]+(?:\(?gsl[ #]*\d+#?\)?|\d+# gsl|(?:spokane county )?final short plat sp-\d+-\d+"
+    r"|lt\d*/blk\d*|(?:block|lot|lt) \d+))*",
+    re.I,
+)
 SINGLE_DESCRIPTION = re.compile(r"\b(?:sfd|sfr|(?:single|one)[- ]family)\b", re.I)
 NEW_SINGLE_DESCRIPTION = re.compile(
     r"\bnew\s+(?:(?:single|one)[- ]family\s+(?:dwelling|residence|home)|sfd|sfr)\b", re.I,
@@ -217,16 +227,23 @@ def parse_rows(
         category = _category(work, description, county=jurisdiction == COUNTY)
         if not category or not address:
             continue
+        duplex = (
+            jurisdiction == COUNTY and category == "Multifamily" and work.casefold() == GENERIC_DWELLING
+            and COUNTY_DUPLEX.fullmatch(description) is not None
+        )
+        units = 1 if category == "Single Family" else 2 if duplex else None
         permits[identity] = Permit(
             state="WA", jurisdiction=jurisdiction, permit_number=number, issued_date=issued.isoformat(),
-            permit_type=f"{category} / New", building_use=category, project_name=TITLES[category],
-            address=address, units=1 if category == "Single Family" else None, status=status,
+            permit_type=f"{category} / New", building_use=category,
+            project_name="New duplex" if duplex else TITLES[category],
+            address=address, units=units, status=status,
             source_name=SOURCE_NAME, source_url=ITEM_URL,
             raw={
                 "permitclass": category, "permittypedesc": "New",
                 "source_permit_type": work, "source_status": status,
                 "source_final_date": final if finaled else None,
                 "source_workbook_sha256": digest,
+                **({"source_unit_basis": "Spokane County Project Description identifies one duplex"} if duplex else {}),
             },
         )
 
