@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:49:50+00:00",
+  "generated_at": "2026-12-17T00:50:18+00:00",
   "issuer": "Bellevue",
   "source_date_start": "2026-09-18",
   "source_date_end": "2026-12-16",
@@ -114,6 +114,25 @@
       "valuation": null,
       "score": 15,
       "source_url": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20126690%20BS/Bellevue",
+      "source_name": "Bellevue MyBuildingPermit issued search",
+      "status": "Issued",
+      "source_notice": ""
+    },
+    {
+      "key": "WA|bellevue|25 111247 bs",
+      "state": "WA",
+      "jurisdiction": "Bellevue",
+      "permit_number": "25 111247 BS",
+      "issued_date": "2026-12-16",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New primary single-family residence",
+      "address": "1232   170th Ave NE",
+      "contractor": null,
+      "units": 1,
+      "valuation": null,
+      "score": 15,
+      "source_url": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20111247%20BS/Bellevue",
       "source_name": "Bellevue MyBuildingPermit issued search",
       "status": "Issued",
       "source_notice": ""

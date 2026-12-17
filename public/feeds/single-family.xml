@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|bellevue|25 111247 bs</guid>
+      <title>[Bellevue] New primary single-family residence</title>
+      <link>https://permitsearch.mybuildingpermit.com/PermitDetails/25%20111247%20BS/Bellevue</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 25 111247 BS
+Issued: 2026-12-16
+Address: 1232   170th Ave NE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2606350</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3507,20 +3521,6 @@ Issued: 2026-10-23
 Address: 8560 SAND POINT WAY NE
 Contractor: 
 Valuation: 1418022.0
-Units: 1</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7105157-cn</guid>
-      <title>[Seattle] Construct new one family dwelling  per plan</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7105157-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7105157-CN
-Issued: 2026-10-23
-Address: 6522 48TH AVE NE
-Contractor: 
-Valuation: 810118.0
 Units: 1</description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
     </item>

@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|bellevue|25 111247 bs</guid>
+      <title>[Bellevue] New primary single-family residence</title>
+      <link>https://permitsearch.mybuildingpermit.com/PermitDetails/25%20111247%20BS/Bellevue</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 25 111247 BS
+Issued: 2026-12-16
+Address: 1232   170th Ave NE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2606350</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -3510,20 +3524,6 @@ Contractor:
 Valuation: 284795.0
 Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7092019-cn</guid>
-      <title>[Seattle] Construct NORTHWEST two-family dwelling  per plan. [Allow single-family residence with attached accessory dwelling unit and new single-family residence to existing single-family use  per Land Use Code. Construct one- and two-family dwellings  per plan. Existing one-family dwelling to remain. Review and processing for (2) construction records under 7092019-CN.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7092019-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7092019-CN
-Issued: 2026-11-04
-Address: 6753 12TH AVE SW
-Contractor: 
-Valuation: 475451.0
-Units: 2</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
