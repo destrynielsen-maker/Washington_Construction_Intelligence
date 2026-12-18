@@ -25,7 +25,7 @@ class Node {
   fire(type = 'change') { this.listeners.get(type)?.({target: this}); }
 }
 
-async function dashboard(permits) {
+async function dashboard(permits, now = '2026-12-12T12:00:00Z') {
   const html = fs.readFileSync(path.join(publicDir, 'index.html'), 'utf8');
   const ids = new Map([...html.matchAll(/\bid="([^"]+)"/g)].map(match => [match[1], new Node()]));
   for (const match of html.matchAll(/<select\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)) {
@@ -44,8 +44,8 @@ async function dashboard(permits) {
   const geo = {setRecords() {}, matches: () => true, clear() {}};
   const NativeDate = Date;
   class FixedDate extends NativeDate {
-    constructor(...args) { super(...(args.length ? args : ['2026-12-12T12:00:00Z'])); }
-    static now() { return NativeDate.parse('2026-12-12T12:00:00Z'); }
+    constructor(...args) { super(...(args.length ? args : [now])); }
+    static now() { return NativeDate.parse(now); }
   }
   const context = {
     URL, Intl, Map, Set, Date: FixedDate,
@@ -143,6 +143,42 @@ test('full issued inventory is the default and pagination and CSV cover all matc
   assert.equal(app.get('single').textContent, '0');
   assert.equal(app.get('additionalTypes').textContent, '1');
   assert.match(app.get('rows').innerHTML, /FIX-LOW/);
+});
+
+test('rolling ranges include exactly N Mountain dates in the table and complete CSV', async () => {
+  for (const [days, now, first, last] of [
+    [7, '2026-12-17T19:00:00Z', '2026-12-11', '2026-12-17'],
+    [30, '2026-12-18T06:59:59Z', '2026-11-18', '2026-12-17'],
+    [90, '2026-12-17T19:00:00Z', '2026-09-19', '2026-12-17'],
+    [7, '2026-12-18T07:00:00Z', '2026-12-12', '2026-12-18'],
+    [7, '2026-03-09T05:59:59Z', '2026-03-02', '2026-03-08'],
+    [7, '2026-11-02T06:59:59Z', '2026-10-26', '2026-11-01'],
+    [365, '2024-03-01T00:15:00Z', '2023-03-02', '2024-02-29']
+  ]) {
+    const adjacent = (iso, delta) => new Date(Date.parse(iso) + delta * 86400000).toISOString().slice(0, 10);
+    const app = await dashboard([
+      fixture('OLD', {issued_date: adjacent(first, -1)}),
+      fixture('FIRST', {issued_date: first}),
+      fixture('LAST', {issued_date: last, raw: {issued_date_basis: 'first_observed_issued'}}),
+      fixture('FUTURE', {issued_date: adjacent(last, 1)}),
+      fixture('MISSING', {issued_date: null})
+    ], now);
+    app.change('days', String(days));
+    assert.equal(app.get('matchingTotal').textContent, '2', now);
+    assert.equal(rowCount(app), 2);
+    assert.ok(app.get('windowStatus').textContent.includes(first + ' through ' + last + ' (Mountain calendar)'));
+    app.click('exportCsv');
+    const column = app.csv().headers.indexOf('permit_number');
+    assert.deepEqual(Array.from(app.csv().rows, row => row[column]), ['LAST', 'FIRST']);
+    app.change('dateBasis', 'official');
+    assert.equal(rowCount(app), 1);
+    assert.match(app.get('rows').innerHTML, /FIRST/);
+    app.change('dateBasis', 'observed');
+    assert.equal(rowCount(app), 1);
+    assert.match(app.get('rows').innerHTML, /LAST/);
+    app.click('reset');
+    assert.equal(rowCount(app), 5);
+  }
 });
 
 test('custom date bounds replace a rolling preset and reset restores the full permit inventory', async () => {
