@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01606</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/8e17948d-fe89-4e56-aa53-4f431cf13a9b</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01606
+Issued: 2026-12-17
+Address: 3717 SCOUT ST RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|bellevue|26 106878 bs</guid>
       <title>[Bellevue] New primary single-family residence</title>
       <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106878%20BS/Bellevue</link>
@@ -3508,20 +3522,6 @@ Issued: 2026-11-05
 Address: 14950 Douglas RD RD, Yakima, WA 98908
 Contractor: 
 Valuation: 366476.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2606234</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2606234
-Issued: 2026-11-05
-Address: 10535 E DAY MT SPOKANE RD
-Contractor: 
-Valuation: 
 Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>

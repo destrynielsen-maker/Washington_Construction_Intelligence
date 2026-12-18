@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|richland|bldrc-2026-01606</guid>
+      <title>[Richland] Single Family Dwelling</title>
+      <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/8e17948d-fe89-4e56-aa53-4f431cf13a9b</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDRC-2026-01606
+Issued: 2026-12-17
+Address: 3717 SCOUT ST RICHLAND WA 99352
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|bellevue|26 106878 bs</guid>
       <title>[Bellevue] New primary single-family residence</title>
       <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106878%20BS/Bellevue</link>
@@ -3505,20 +3519,6 @@ Score: 15
 Permit: 7150992-CN
 Issued: 2026-10-26
 Address: 11728 20TH AVE NE
-Contractor: 
-Valuation: 324505.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150991-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 2)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150991-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150991-CN
-Issued: 2026-10-26
-Address: 11726 20TH AVE NE
 Contractor: 
 Valuation: 324505.0
 Units: 1</description>
