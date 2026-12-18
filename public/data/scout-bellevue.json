@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:56:20+00:00",
+  "generated_at": "2026-12-18T00:51:39+00:00",
   "issuer": "Bellevue",
   "source_date_start": "2026-09-19",
   "source_date_end": "2026-12-17",
@@ -133,6 +133,25 @@
       "valuation": null,
       "score": 15,
       "source_url": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20126690%20BS/Bellevue",
+      "source_name": "Bellevue MyBuildingPermit issued search",
+      "status": "Issued",
+      "source_notice": ""
+    },
+    {
+      "key": "WA|bellevue|26 106878 bs",
+      "state": "WA",
+      "jurisdiction": "Bellevue",
+      "permit_number": "26 106878 BS",
+      "issued_date": "2026-12-17",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "Single Family / New",
+      "project_name": "New primary single-family residence",
+      "address": "4505   134th Ave NE",
+      "contractor": null,
+      "units": 1,
+      "valuation": null,
+      "score": 15,
+      "source_url": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106878%20BS/Bellevue",
       "source_name": "Bellevue MyBuildingPermit issued search",
       "status": "Issued",
       "source_notice": ""

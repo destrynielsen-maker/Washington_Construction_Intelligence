@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|bellevue|26 106878 bs</guid>
+      <title>[Bellevue] New primary single-family residence</title>
+      <link>https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106878%20BS/Bellevue</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26 106878 BS
+Issued: 2026-12-17
+Address: 4505   134th Ave NE
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldrc-2026-01585</guid>
       <title>[Richland] Single Family Dwelling</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/5e86673a-6c47-497f-a554-7ee7f16fb83a</link>
@@ -3507,20 +3521,6 @@ Issued: 2026-10-26
 Address: 11726 20TH AVE NE
 Contractor: 
 Valuation: 324505.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7138373-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct a new one-family dwelling with a garage.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138373-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7138373-CN
-Issued: 2026-10-26
-Address: 6306 CORLISS AVE N
-Contractor: 
-Valuation: 485211.0
 Units: 1</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
