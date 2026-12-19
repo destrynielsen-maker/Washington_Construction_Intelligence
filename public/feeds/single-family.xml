@@ -285,6 +285,21 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|pierce county|1055548</guid>
+      <title>[Pierce County] New detached single-family dwelling</title>
+      <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1055548&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 1055548
+Issued: 2026-12-10
+Address: 8120 KEY PENINSULA HWY SW -PROPOSED NEW HOME
+Contractor: 
+Valuation: 283670.05
+Units: 1
+Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|pierce county|1078379</guid>
       <title>[Pierce County] New detached single-family dwelling</title>
       <link>https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1078379&amp;%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription</link>
@@ -1054,6 +1069,20 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">WA|grant county|bf 26-0017</guid>
+      <title>[Grant County] New single family building</title>
+      <link>https://www.grantcountywa.gov/DocumentCenter/View/17612/12042026-Weekly-Building-Permit-Report</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: BF 26-0017
+Issued: 2026-12-01
+Address: 8133 Stratford Rd NE Moses Lake
+Contractor: 
+Valuation: 593259.92
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|spokane county|b2606981</guid>
       <title>[Spokane County] New single-family dwelling</title>
       <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
@@ -1276,6 +1305,34 @@ Address: 11037 C 15TH AVE NE
 Contractor: 
 Valuation: 239905.0
 Units: 2</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|grant county|bf 26-0485</guid>
+      <title>[Grant County] New single family building</title>
+      <link>https://www.grantcountywa.gov/DocumentCenter/View/17612/12042026-Weekly-Building-Permit-Report</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BF 26-0485
+Issued: 2026-11-30
+Address: 1834 NE RD E.7 Moses Lake
+Contractor: 
+Valuation: 380787.43
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|grant county|bf 26-0355</guid>
+      <title>[Grant County] New single family building</title>
+      <link>https://www.grantcountywa.gov/DocumentCenter/View/17612/12042026-Weekly-Building-Permit-Report</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BF 26-0355
+Issued: 2026-11-30
+Address: 4596 NE RD E Moses Lake
+Contractor: 
+Valuation: 250285.55
+Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3466,62 +3523,6 @@ Address: 3919 43RD AVE S
 Contractor: 
 Valuation: 570665.0
 Units: 2</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|benton county|bldr-2026-0094</guid>
-      <title>[Benton County] 3 BED, 2.5 BATH SINGLE STORY HOME</title>
-      <link>https://www.bentoncountywa.gov/Documents/Departments/Community%20Development/Building%20Division/Monthly%20Activity%20Reports/Building%20Reports%202026/October.pdf?t=202611041829230#page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: BLDR-2026-0094
-Issued: 2026-10-26
-Address: 21518 S 2021 PR, KENNEWICK, WA 99337
-Contractor: CLIFF THORN CONSTRUCTION
-Valuation: 289000.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|spokane county|b2605437</guid>
-      <title>[Spokane County] New single-family dwelling</title>
-      <link>https://www.arcgis.com/home/item.html?id=3fcb39ac614d41af9fd22b87af8ff245</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605437
-Issued: 2026-10-26
-Address: 55 W SLATON RD
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150993-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 4)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150993-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150993-CN
-Issued: 2026-10-26
-Address: 11730 20TH AVE NE
-Contractor: 
-Valuation: 324366.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7150992-cn</guid>
-      <title>[Seattle] Construct new one-family dwelling (Unit 3)  per plan. (Establish use as housing for four detached dwelling units  per land use code. Construct 4 new one-family dwellings  per plan. Review and processing for 4 records under 7128797-CN)</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7150992-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7150992-CN
-Issued: 2026-10-26
-Address: 11728 20TH AVE NE
-Contractor: 
-Valuation: 324505.0
-Units: 1</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

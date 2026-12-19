@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:50:01+00:00",
+  "generated_at": "2026-12-19T00:51:44+00:00",
   "issuer": "Pierce County",
   "source_date_start": "2026-09-20",
   "source_date_end": "2026-12-18",
@@ -361,6 +361,25 @@
       "valuation": 588531.54,
       "score": 20,
       "source_url": "https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1077712&%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription",
+      "source_name": "Pierce County Planning and Public Works Open Data",
+      "status": "Issued",
+      "source_notice": "Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf"
+    },
+    {
+      "key": "WA|pierce county|1055548",
+      "state": "WA",
+      "jurisdiction": "Pierce County",
+      "permit_number": "1055548",
+      "issued_date": "2026-12-10",
+      "classification": "SINGLE_FAMILY",
+      "permit_type": "New detached single-family dwelling",
+      "project_name": "New detached single-family dwelling",
+      "address": "8120 KEY PENINSULA HWY SW -PROPOSED NEW HOME",
+      "contractor": null,
+      "units": 1,
+      "valuation": 283670.05,
+      "score": 15,
+      "source_url": "https://open.piercecountywa.gov/resource/nhnt-v7ka.json?applicationnumber=1055548&%24select=applicationnumber%2Cissueddate%2Csiteaddress%2Capplicationstatus%2Capplicationtype%2Cworktype%2Cbuildingtype%2Chousingtype%2Cdwellingunits%2Cworkdescription",
       "source_name": "Pierce County Planning and Public Works Open Data",
       "status": "Issued",
       "source_notice": "Pierce County GIS data is provided as is, without warranty. https://matterhorn.piercecountywa.gov/disclaimer/PierceCountyGISDataTermsofUse.pdf"
