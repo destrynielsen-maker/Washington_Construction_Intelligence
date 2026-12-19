@@ -5,6 +5,62 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7145073-cn</guid>
+      <title>[Seattle] Construct northwest one-family dwelling (Establish use as housing for (4) detached dwelling units  per land use code. Construct (4) one-family dwellings  per plan. Review &amp; process for (4) records under 7120513-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145073-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7145073-CN
+Issued: 2026-12-17
+Address: 4126 PALATINE AVE N
+Contractor: 
+Valuation: 359566.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7145072-cn</guid>
+      <title>[Seattle] Construct northeast one-family dwelling (Establish use as housing for (4) detached dwelling units  per land use code. Construct (4) one-family dwellings  per plan. Review &amp; process for (4) records under 7120513-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145072-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7145072-CN
+Issued: 2026-12-17
+Address: 4124 PALATINE AVE N
+Contractor: 
+Valuation: 408245.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7145071-cn</guid>
+      <title>[Seattle] Construct southeast one-family dwelling (Establish use as housing for (4) detached dwelling units  per land use code. Construct (4) one-family dwellings  per plan. Review &amp; process for (4) records under 7120513-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145071-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7145071-CN
+Issued: 2026-12-17
+Address: 4122 PALATINE AVE N
+Contractor: 
+Valuation: 401607.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">WA|seattle|7120513-cn</guid>
+      <title>[Seattle] Construct southwest one-family dwelling (Establish use as housing for (4) detached dwelling units  per land use code.  Construct (4) one-family dwellings  per plan.  Review &amp; process for (4) records under 7120513-CN)</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7120513-CN</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 7120513-CN
+Issued: 2026-12-17
+Address: 4120 PALATINE AVE N
+Contractor: 
+Valuation: 396076.0
+Units: 4</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|richland|bldrc-2026-01606</guid>
       <title>[Richland] Single Family Dwelling</title>
       <link>https://selfservice.ci.richland.wa.us/energov_prod/selfservice/#/permit/8e17948d-fe89-4e56-aa53-4f431cf13a9b</link>
@@ -3468,62 +3524,6 @@ Contractor:
 Valuation: 186290.0
 Units: 1</description>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7169032-cn</guid>
-      <title>[Seattle] Construct carport for one family dwelling  subject to field inspection  STFI.</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7169032-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 7169032-CN
-Issued: 2026-10-27
-Address: 7344 44TH AVE SW
-Contractor: 
-Valuation: 9000.0
-Units: </description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7147307-cn</guid>
-      <title>[Seattle] Construct SOUTH one-family dwelling  per plan [Establish use as housing for two (2) detached dwelling units  per land use code. Construct as north and south one-family dwellings  review and process for two records under 7133442-CN].</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7147307-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7147307-CN
-Issued: 2026-10-26
-Address: 3921 43RD AVE S
-Contractor: 
-Valuation: 570665.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7136282-cn</guid>
-      <title>[Seattle] Establish use as housing for one detached dwelling unit  per land use code. Construct one-family dwelling  per plan</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136282-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7136282-CN
-Issued: 2026-10-26
-Address: 8257 41ST AVE NE
-Contractor: 
-Valuation: 641522.0
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7133442-cn</guid>
-      <title>[Seattle] Construct NORTH one-family dwelling  per plan [Establish use as housing for two (2) detached dwelling units  per land use code. Construct as north and south one-family dwellings; review and process for two records under 7133442-CN].</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7133442-CN</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 7133442-CN
-Issued: 2026-10-26
-Address: 3919 43RD AVE S
-Contractor: 
-Valuation: 570665.0
-Units: 2</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

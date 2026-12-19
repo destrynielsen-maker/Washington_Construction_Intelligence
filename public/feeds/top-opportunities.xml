@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Washington_Construction_Intelligence/</link>
     <description>Washington new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">WA|seattle|7159365-cn</guid>
+      <title>[Seattle] Establish use as housing for one detached dwelling unit with attached dwelling unit  per land use code. Construct new two-family dwelling  per plan.</title>
+      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7159365-CN</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 7159365-CN
+Issued: 2026-12-17
+Address: 6026 43RD AVE NE
+Contractor: 
+Valuation: 904919.0
+Units: 2</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">WA|seattle|7153442-cn</guid>
       <title>[Seattle] Construct new East one family dwelling  per plan.  (Establish use as housing for attached and detached dwelling units  per land use code. Construct one and two family dwellings  per plan. Review and processing for two records under 7149589-CN)</title>
       <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7153442-CN</link>
@@ -3490,20 +3504,6 @@ Contractor:
 Valuation: 375243.0
 Units: 1</description>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">WA|seattle|7119434-cn</guid>
-      <title>[Seattle] Construct MIDDLE one-family dwelling  per plan. [[LAND USE DESCRIPTION] Construct alterations to add garage and convert existing one-family dwelling to two-family dwelling and construct new one-family dwellings  per plan. Review and processing for (3) construction records under 7092853-CN. Existing detached accessory garage to be demolished.]</title>
-      <link>https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7119434-CN</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 7119434-CN
-Issued: 2026-07-23
-Address: 12507 PHINNEY AVE N
-Contractor: 
-Valuation: 274536.0
-Units: </description>
-      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
